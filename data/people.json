@@ -14356,11 +14356,13 @@
     "place": "Leicester",
     "placeId": "leicester",
     "sourceIds": [
+     "de-ruvigny-vol5-p59-jhf",
      "oadby-remembers-jhf",
-     "freebmd-john-rupert-family-s51"
+     "freebmd-john-rupert-family-s51",
+     "ancestry-birth-index-8912-jhf"
     ],
     "confidence": "probable",
-    "note": "Birth registered in the September quarter of 1898, Leicester, volume 7a, page 277 (FreeBMD). The day is from Oadby Remembers.",
+    "note": "Birth registered in the September quarter of 1898, Leicester, volume 7a, page 277 (FreeBMD and the Ancestry copy of the index). De Ruvigny's Roll of Honour and Oadby Remembers both give the day, 23 June. A birth on 23 June fits registration in the September quarter.",
     "note_de": "Geburt registriert im Septemberquartal 1898, Leicester, Band 7a, Seite 277 (FreeBMD). Der Tag stammt aus Oadby Remembers."
    },
    "death": {
@@ -14408,7 +14410,8 @@
      "sourceIds": [
       "gazette-1917-30390-jhf",
       "gazette-1918-30513-jhf",
-      "cwgc-jhf-1918"
+      "cwgc-jhf-1918",
+      "de-ruvigny-vol5-p59-jhf"
      ],
      "confidence": "confirmed",
      "title_de": "Leutnant, 6th (Service) Battalion, King's Shropshire Light Infantry",
@@ -14417,8 +14420,8 @@
    ],
    "immigration": null,
    "cardPlace": null,
-   "summary": "Probably the only son of John Rupert FitzMaurice and his first wife Isabel. Born at Leicester in 1898. He served in France with the 6th King's Shropshire Light Infantry, was reported missing near St Quentin on 25 March 1918, and is named on the Pozieres Memorial on the Somme; he was at Shrewsbury School until 1916 and is not shown at the 1916 Battle of the Somme.",
-   "story": "John Herbert's birth was registered at Leicester in the September quarter of 1898.[^freebmd-john-rupert-family-s51] Oadby Remembers gives his birth date as 23 June 1898, his parents as John Rupert Fitzmaurice and Isabel, nee Bennion, and his baptism at St Mary's, Weeford, Staffordshire, on 9 August 1898. It says the family lived in Westcotes Drive, Leicester, in 1901 and at Cliveden, Manor Road, Oadby, by 1911, and that he was at Shrewsbury School from 1912 to 1916.[^oadby-remembers-jhf] His mother died in 1905, and her gravestone at Sutton Coldfield calls him \"her only son\".[^iwm-memorial-68733]\n\nThe London Gazette of 20 November 1917 lists him among the cadets made temporary second lieutenants on 31 October 1917, in the Shropshire Light Infantry,[^gazette-1917-30390-jhf] and that of 7 February 1918 transfers him to a service battalion from the same date.[^gazette-1918-30513-jhf] He was a second lieutenant in the 6th Battalion when he died on active service on 25 March 1918, during the German spring offensive. He has no known grave and is named on the Pozieres Memorial on the Somme. He was at Shrewsbury School from 1912 to 1916 and was commissioned only in 1917, so the records do not show him at the 1916 Battle of the Somme.[^cwgc-jhf-1918] He is also named on the war memorials at Oadby[^iwm-memorial-37741] and at St Mary Magdalene, Knighton.[^iwm-memorial-37773] His officer's file survives at The National Archives.[^tna-wo339-108430]",
+   "summary": "Probably the only son of John Rupert FitzMaurice and his first wife Isabel, daughter of Herbert Bennion of Weeford. Born at Leicester on 23 June 1898, head boy at Shrewsbury School, he served in France with the 6th King's Shropshire Light Infantry, was reported wounded and missing near St Quentin on 25 March 1918, and is named on the Pozieres Memorial on the Somme; he was at Shrewsbury School until 1916 and is not shown at the 1916 Battle of the Somme.",
+   "story": "John Herbert's birth was registered at Leicester in the September quarter of 1898.[^freebmd-john-rupert-family-s51] Oadby Remembers gives his birth date as 23 June 1898, his parents as John Rupert Fitzmaurice and Isabel, nee Bennion, and his baptism at St Mary's, Weeford, Staffordshire, on 9 August 1898. It says the family lived in Westcotes Drive, Leicester, in 1901 and at Cliveden, Manor Road, Oadby, by 1911, and that he was at Shrewsbury School from 1912 to 1916.[^oadby-remembers-jhf] His mother died in 1905, and her gravestone at Sutton Coldfield calls him \"her only son\".[^iwm-memorial-68733]\n\nDe Ruvigny's Roll of Honour (Volume 5, printed page 59) has an entry for him, written from details his family sent in. It calls him the only son of John Rupert Fitzmaurice, of Cliveden, Manor Road, Leicester, by his wife Isabel, daughter of the late Herbert Bennion, of Weeford, near Lichfield.[^de-ruvigny-vol5-p59-jhf] It says he was born at Leicester on 23 June 1898, was head boy on the modern side at Shrewsbury School and a sergeant in the school's Officers' Training Corps, and passed first in England and Wales in the preliminary Chartered Accountants' examination, receiving the society's prize.[^de-ruvigny-vol5-p59-jhf] It says he was gazetted a second lieutenant on 23 November 1917, a day that does not match the Gazette entries described below, which give 31 October, so the day is open. It says he served in France and Flanders from 27 December, and was reported wounded and missing near St Quentin on 25 March 1918 and is now assumed to have been killed in action on or about that date; he was unmarried.[^de-ruvigny-vol5-p59-jhf] These are the family's statements, so they are probable, not proved. The Ancestry copy of the birth index agrees with the Leicester entry but gives no mother's maiden name.[^ancestry-birth-index-8912-jhf]\n\nThe London Gazette of 20 November 1917 lists him among the cadets made temporary second lieutenants on 31 October 1917, in the Shropshire Light Infantry,[^gazette-1917-30390-jhf] and that of 7 February 1918 transfers him to a service battalion from the same date.[^gazette-1918-30513-jhf] He was a second lieutenant in the 6th Battalion when he died on active service on 25 March 1918, during the German spring offensive. He has no known grave and is named on the Pozieres Memorial on the Somme. He was at Shrewsbury School from 1912 to 1916 and was commissioned only in 1917, so the records do not show him at the 1916 Battle of the Somme.[^cwgc-jhf-1918] He is also named on the war memorials at Oadby[^iwm-memorial-37741] and at St Mary Magdalene, Knighton.[^iwm-memorial-37773] His officer's file survives at The National Archives.[^tna-wo339-108430]",
    "timeline": [
     {
      "date": "1898-06-23",
@@ -14458,12 +14461,25 @@
      "event_de": "Zum zeitweiligen Leutnant ernannt, Shropshire Light Infantry."
     },
     {
+     "date": "1917-12-27",
+     "label": "27 Dec 1917",
+     "event": "Goes to France and Flanders with the Expeditionary Force (his family's date).",
+     "sourceIds": [
+      "de-ruvigny-vol5-p59-jhf",
+      "oadby-remembers-jhf"
+     ],
+     "kind": "life",
+     "confidence": "probable",
+     "placeId": "france-ef"
+    },
+    {
      "date": "1918-03-25",
      "label": "25 Mar 1918",
-     "event": "Reported missing near St Quentin, aged 19.",
+     "event": "Reported wounded and missing near St Quentin, aged 19.",
      "sourceIds": [
       "cwgc-jhf-1918",
-      "iwm-memorial-68733"
+      "iwm-memorial-68733",
+      "de-ruvigny-vol5-p59-jhf"
      ],
      "kind": "life",
      "confidence": "confirmed",
@@ -14472,6 +14488,40 @@
     }
    ],
    "facts": [
+    {
+     "label": "School",
+     "value": "Shrewsbury School, 1912 to 1916. De Ruvigny says he was head boy (on the modern side) and a sergeant in the Officers' Training Corps.",
+     "sourceIds": [
+      "de-ruvigny-vol5-p59-jhf",
+      "oadby-remembers-jhf"
+     ],
+     "confidence": "probable"
+    },
+    {
+     "label": "Examination",
+     "value": "De Ruvigny says he passed first in England and Wales in the preliminary Chartered Accountants' examination and received the society's prize. The year is not given.",
+     "sourceIds": [
+      "de-ruvigny-vol5-p59-jhf"
+     ],
+     "confidence": "probable"
+    },
+    {
+     "label": "Marital status",
+     "value": "Unmarried at his death.",
+     "sourceIds": [
+      "de-ruvigny-vol5-p59-jhf"
+     ],
+     "confidence": "probable"
+    },
+    {
+     "label": "Family home",
+     "value": "Cliveden, Manor Road, Leicester (the house in Oadby), his father's address in De Ruvigny's Roll of Honour.",
+     "sourceIds": [
+      "de-ruvigny-vol5-p59-jhf",
+      "oadby-remembers-jhf"
+     ],
+     "confidence": "probable"
+    },
     {
      "label": "Officer's file",
      "value": "The National Archives, WO 339/108430 (not digitised). Medal card WO 372/7/79866.",
@@ -14494,11 +14544,15 @@
    "openQuestions": [
     {
      "question": "Who was his mother, by the official index?",
-     "record": "GRO online birth index, September quarter 1898, Leicester 7a 277 (mother's maiden name)."
+     "record": "GRO online birth index, September quarter 1898, Leicester 7a 277 (mother's maiden name). De Ruvigny says Bennion; the Ancestry copy of the index does not show it."
     },
     {
-     "question": "What does his roll of honour entry say?",
-     "record": "De Ruvigny's Roll of Honour, Part 5, page 62."
+     "question": "On what date was he gazetted a second lieutenant?",
+     "record": "De Ruvigny says 23 November 1917; the Gazette entries seen say 31 October 1917. The London Gazette for late November 1917 and his officer's file, WO 339/108430, should settle it."
+    },
+    {
+     "question": "Was he head boy at Shrewsbury School, and when did he pass the Chartered Accountants' preliminary examination?",
+     "record": "Shrewsbury School archives and The Salopian; the accountancy journals of 1914 to 1917."
     }
    ],
    "relatedPages": [
@@ -14577,8 +14631,8 @@
    "occupations": [],
    "immigration": null,
    "cardPlace": null,
-   "summary": "First wife of John Rupert FitzMaurice, married in 1896, and mother of John Herbert and Mary Isabel. The quarry engine Isabel, delivered in 1897, was named after her. She died in 1905, aged 35.",
-   "story": "John Rupert Fitzmaurice and Isabel Bennion married in the March quarter of 1896, registered in the Lichfield district.[^freebmd-john-rupert-family-s51] [^oadby-remembers-jhf] The Amerton Railway, which keeps the quarry locomotive Isabel, says it was named after John Rupert's wife.[^amerton-isabel] She died on 1 August 1905, aged 35, at Gorleston, and her gravestone at Sutton Coldfield Cemetery reads \"Come unto me and I will give you rest\". Her son's name was added after 1918.[^iwm-memorial-68733] [^iwm-lives-2475555]",
+   "summary": "First wife of John Rupert FitzMaurice, married in 1896, and mother of John Herbert and Mary Isabel. Probably the daughter of Herbert Bennion of Weeford, near Lichfield. The quarry engine Isabel, delivered in 1897, was named after her. She died in 1905, aged 35.",
+   "story": "John Rupert Fitzmaurice and Isabel Bennion married in the March quarter of 1896, registered in the Lichfield district.[^freebmd-john-rupert-family-s51] [^oadby-remembers-jhf] The Amerton Railway, which keeps the quarry locomotive Isabel, says it was named after John Rupert's wife.[^amerton-isabel] De Ruvigny's Roll of Honour calls her the daughter of \"the late Herbert Bennion, of Weeford, near Lichfield\".[^de-ruvigny-vol5-p59-jhf] She died on 1 August 1905, aged 35, at Gorleston, and her gravestone at Sutton Coldfield Cemetery reads \"Come unto me and I will give you rest\". Her son's name was added after 1918.[^iwm-memorial-68733] [^iwm-lives-2475555]",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -14589,7 +14643,9 @@
      "url": "quarry.html"
     }
    ],
-   "parents": [],
+   "parents": [
+    "herbert-bennion"
+   ],
    "children": [
     "john-herbert-fitzmaurice",
     "mary-isabel-fitzmaurice"
@@ -14651,11 +14707,12 @@
     "placeId": "leicester",
     "sourceIds": [
      "freebmd-john-rupert-family-s51",
-     "oadby-remembers-jhf"
+     "oadby-remembers-jhf",
+     "ancestry-birth-index-8912-jhf"
     ],
     "confidence": "probable",
     "dateQualifier": "about",
-    "note": "Birth registered in the December quarter of 1899, Leicester, volume 7a, page 281.",
+    "note": "Birth registered in the December quarter of 1899, Leicester, volume 7a, page 281 (FreeBMD and the Ancestry copy of the index).",
     "note_de": "Geburt registriert im Dezemberquartal 1899, Leicester, Band 7a, Seite 281."
    },
    "death": null,
@@ -14764,6 +14821,72 @@
    "disambiguator_de": "Zweite Ehefrau von John Rupert",
    "summary_de": "Zweite Ehefrau von John Rupert FitzMaurice, geheiratet am 4. Juli 1907 in Petersham, Surrey. Ihr späteres Leben ist nicht erforscht.",
    "story_de": "Oadby Remembers sagt, John Rupert habe Maria Adelaida Wood am 4. Juli 1907 in Petersham, Surrey, geheiratet.[^oadby-remembers-jhf] Der Heiratsindex für das Septemberquartal 1907, Richmond (Surrey) 2a 1057, führt John Rupert Fitzmaurice auf einer Seite zusammen mit Maria Adelaide Wood und einer weiteren Braut, sodass der Index allein keine Entscheidung zulässt.[^freebmd-john-rupert-family-s51]"
+  },
+  {
+   "id": "herbert-bennion",
+   "displayName": "Herbert Bennion",
+   "disambiguator": "Father of Isabel (first wife of John Rupert FitzMaurice)",
+   "givenNames": "Herbert",
+   "surname": "Bennion",
+   "sex": "M",
+   "generation": 14,
+   "nameVariants": [],
+   "confidence": "probable",
+   "birth": null,
+   "death": {
+    "date": null,
+    "display": "Dead by the time of De Ruvigny's Roll of Honour entry (written after March 1918); date and place not known",
+    "place": null,
+    "sourceIds": [
+     "de-ruvigny-vol5-p59-jhf"
+    ],
+    "confidence": "probable",
+    "note": "The roll calls him \"the late Herbert Bennion\"."
+   },
+   "residences": [
+    {
+     "place": "Weeford, near Lichfield, Staffordshire",
+     "address": "Weeford, near Lichfield",
+     "years": "about 1918",
+     "sourceIds": [
+      "de-ruvigny-vol5-p59-jhf"
+     ],
+     "confidence": "probable"
+    }
+   ],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Probably the father of Isabel Bennion, who married John Rupert FitzMaurice in 1896. De Ruvigny's Roll of Honour calls him \"the late Herbert Bennion, of Weeford, near Lichfield\". Nothing else is known about him yet.",
+   "story": "The only record seen that names Herbert Bennion is De Ruvigny's Roll of Honour, in the entry for his grandson John Herbert FitzMaurice: John Herbert's mother Isabel is \"dau. of the late Herbert Bennion, of Weeford, near Lichfield\".[^de-ruvigny-vol5-p59-jhf] That is the family's own statement, so it is probable, not proved. It fits Isabel's marriage, registered in the Lichfield district in 1896, and the baptism of John Herbert at St Mary's, Weeford, in 1898 that Oadby Remembers records.[^freebmd-john-rupert-family-s51] [^oadby-remembers-jhf] His birth, wife, work and death have not been found.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who was Herbert Bennion of Weeford, and when did he die?",
+     "record": "The 1881 and 1891 censuses for Weeford, the probate calendar and the Weeford burial register."
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "The Cliffe Hill quarry",
+     "url": "quarry.html"
+    }
+   ],
+   "parents": [],
+   "children": [
+    "isabel-bennion"
+   ],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 1,
+   "parentLinkConfidence": "probable",
+   "burial": null,
+   "voyages": []
   }
  ]
 }

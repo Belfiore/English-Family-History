@@ -913,6 +913,272 @@
    "changeNote_de": "Das genaue Geburtsdatum von Herbert William ist ergänzt; die Heirat stimmt außerdem mit FreeBMD überein, June quarter 1915, West Ham 4a 305.",
    "imageAlt_de": "Heeresakte von Henry George Andrews, Seite 3, die Zeilen zur Ehe und zu den Kindern eingerahmt",
    "foundBy_de": "Stuart, Genealogie der britischen Familie"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "de-ruvigny-john-herbert-printed-page-59",
+   "personIds": [
+    "john-herbert-fitzmaurice"
+   ],
+   "placeIds": [],
+   "headline": "John Herbert FitzMaurice's entry in De Ruvigny's Roll of Honour has been read. It is on printed page 59 of Volume 5, not page 62 as an earlier index said.",
+   "findType": "correction",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "confirmed",
+   "changeNote": "The page number is corrected and the entry is now transcribed and shown, outlined in red on the page.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-herbert-parents-de-ruvigny",
+   "personIds": [
+    "john-herbert-fitzmaurice",
+    "john-rupert-fitzmaurice",
+    "isabel-bennion"
+   ],
+   "placeIds": [
+    "cliveden-manor-road-oadby"
+   ],
+   "headline": "De Ruvigny's Roll of Honour calls John Herbert FitzMaurice the only son of John Rupert Fitzmaurice, of Cliveden, Manor Road, Leicester, and his wife Isabel, daughter of the late Herbert Bennion of Weeford.",
+   "findType": "connection",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "probable",
+   "changeNote": "His parentage stays probable, but is now backed by a published account that names both parents and his mother's maiden name. It was compiled from details the family sent in, so it is not proof. The official birth index entry with the mother's maiden name would settle it.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-herbert-birth-date-de-ruvigny",
+   "personIds": [
+    "john-herbert-fitzmaurice"
+   ],
+   "placeIds": [
+    "leicester"
+   ],
+   "headline": "John Herbert FitzMaurice was born at Leicester on 23 June 1898, says De Ruvigny's Roll of Honour, as Oadby Remembers also does.",
+   "findType": "record",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "probable",
+   "changeNote": "The birth day is now given by two sources, and fits the registration in the September quarter of 1898.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-herbert-head-boy-shrewsbury",
+   "personIds": [
+    "john-herbert-fitzmaurice"
+   ],
+   "placeIds": [],
+   "headline": "John Herbert FitzMaurice was head boy, on the modern side, at Shrewsbury School, says De Ruvigny's Roll of Honour.",
+   "findType": "record",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "probable",
+   "changeNote": "A new detail about his schooldays, from the family's own account. The school's records have not yet been checked.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-herbert-otc-sergeant",
+   "personIds": [
+    "john-herbert-fitzmaurice"
+   ],
+   "placeIds": [],
+   "headline": "John Herbert FitzMaurice was a sergeant in the Officers' Training Corps at Shrewsbury School, says De Ruvigny's Roll of Honour.",
+   "findType": "record",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "probable",
+   "changeNote": "A new detail about his schooldays, from the family's own account.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-herbert-chartered-accountants-prize",
+   "personIds": [
+    "john-herbert-fitzmaurice"
+   ],
+   "placeIds": [],
+   "headline": "John Herbert FitzMaurice passed first in England and Wales in the preliminary Chartered Accountants' examination and received the society's prize, says De Ruvigny's Roll of Honour.",
+   "findType": "record",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "probable",
+   "changeNote": "A new detail. The year is not given.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-herbert-gazetted-23-november-1917",
+   "personIds": [
+    "john-herbert-fitzmaurice"
+   ],
+   "placeIds": [],
+   "headline": "De Ruvigny's Roll of Honour says John Herbert FitzMaurice was gazetted a second lieutenant in the 6th Shropshire Light Infantry on 23 November 1917.",
+   "findType": "record",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "unverified",
+   "changeNote": "This day does not match the London Gazette entries already on the site, which give 31 October 1917, so the date is an open question until the Gazette for late November 1917 or his officer's file is checked.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-herbert-france-27-december-1917",
+   "personIds": [
+    "john-herbert-fitzmaurice"
+   ],
+   "placeIds": [
+    "france-ef"
+   ],
+   "headline": "John Herbert FitzMaurice went to France and Flanders with the Expeditionary Force on 27 December 1917, say De Ruvigny's Roll of Honour (the day) and Oadby Remembers (the year).",
+   "findType": "record",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "probable",
+   "changeNote": "A date is added to his service; the medal card or war diary could confirm it.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-herbert-wounded-and-missing-1918",
+   "personIds": [
+    "john-herbert-fitzmaurice"
+   ],
+   "placeIds": [
+    "st-quentin-front-1918"
+   ],
+   "headline": "De Ruvigny's Roll of Honour says John Herbert FitzMaurice was reported wounded and missing near St Quentin on 25 March 1918, and was later assumed killed in action on or about that date.",
+   "findType": "record",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "probable",
+   "changeNote": "The date and place already stood on the site; 'wounded' is new, from the family's account.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-herbert-unmarried",
+   "personIds": [
+    "john-herbert-fitzmaurice"
+   ],
+   "placeIds": [],
+   "headline": "De Ruvigny's Roll of Honour records John Herbert FitzMaurice as unmarried.",
+   "findType": "record",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "probable",
+   "changeNote": "He had no wife or children; this fits his age of 19.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-rupert-home-cliveden-manor-road-1918",
+   "personIds": [
+    "john-rupert-fitzmaurice",
+    "john-herbert-fitzmaurice"
+   ],
+   "placeIds": [
+    "cliveden-manor-road-oadby"
+   ],
+   "headline": "De Ruvigny's Roll of Honour gives John Rupert FitzMaurice's address, after March 1918, as Cliveden, Manor Road, Leicester, the house in Oadby that Oadby Remembers places him in by 1911.",
+   "findType": "record",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "probable",
+   "changeNote": "The same house is now named in two sources.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "herbert-bennion-of-weeford",
+   "personIds": [
+    "herbert-bennion",
+    "isabel-bennion"
+   ],
+   "placeIds": [
+    "st-marys-weeford"
+   ],
+   "headline": "Isabel Bennion, John Rupert FitzMaurice's first wife, was the daughter of the late Herbert Bennion of Weeford, near Lichfield, says De Ruvigny's Roll of Honour. Herbert Bennion is now on the tree.",
+   "findType": "person",
+   "source": {
+    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+   },
+   "confidence": "probable",
+   "changeNote": "A new person: Isabel's father, who had died by the time the entry was written. Weeford fits the Lichfield-district marriage of 1896 and the 1898 baptism at Weeford.",
+   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+  },
+  {
+   "found": "2026-12-01",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "john-herbert-birth-index-ancestry-copy",
+   "personIds": [
+    "john-herbert-fitzmaurice",
+    "mary-isabel-fitzmaurice"
+   ],
+   "placeIds": [
+    "leicester"
+   ],
+   "headline": "Ancestry's copy of the birth index agrees with the registrations of John Herbert FitzMaurice (Leicester 7a 277, September quarter 1898) and Mary Isabel FitzMaurice (7a 281, December quarter 1899), but gives no mother's maiden name.",
+   "findType": "record",
+   "source": {
+    "text": "England and Wales Civil Registration Birth Index (Ancestry, collection 8912, records 3467718 and 3467852)",
+    "url": "https://www.ancestry.com/search/collections/8912/records/3467718"
+   },
+   "confidence": "confirmed",
+   "changeNote": "The registrations are checked a second time, and it is now clear this index cannot name the mother. The free GRO online index still can.",
+   "image": "images/records/notebook/1898-q3-birth-index-john-herbert-fitzmaurice-leicester-7a-277.jpg",
+   "imageAlt": "Ancestry's birth index record for John Herbert Fitzmaurice, September quarter 1898, Leicester, volume 7a, page 277, outlined in red"
   }
  ]
 }

@@ -21,12 +21,12 @@
     "home": "index.html",
     "tree": {
       "file": "family-tree.html",
-      "title": "Family Tree | The FitzMaurice & Andrews Heritage",
+      "title": "Family Tree Canvas | The FitzMaurice & Andrews Heritage",
       "description": "An interactive family tree of the FitzMaurice and Andrews families. Grandpa Ron’s family is on the left and Grandma Pat’s on the right.",
       "stylesheets": [
         "styles.css"
       ],
-      "title_de": "Stammbaum | FitzMaurice und Andrews",
+      "title_de": "Stammbaum-Leinwand | FitzMaurice und Andrews",
       "description_de": "Ein interaktiver Stammbaum der Familien FitzMaurice und Andrews. Die Familie von Großvater Ron steht links, die von Großmutter Pat rechts."
     },
     "map": {
@@ -58,11 +58,11 @@
     },
     {
       "href": "family-tree.html",
-      "label": "Family Tree",
+      "label": "Family Tree Canvas",
       "match": [
         "family-tree-classic.html"
       ],
-      "label_de": "Stammbaum"
+      "label_de": "Stammbaum-Leinwand"
     },
     {
       "href": "map.html",
@@ -133,7 +133,6 @@
     },
     "cardPhotos": "set",
     "coupleBlocks": "explicit",
-    "legendNote": "The <a href=\"family-tree-classic.html\">earlier version of this tree</a> is still available.",
     "familyLabel": "FitzMaurice & Andrews family",
     "rootPersonId": "sebastian-belfiore",
     "directLineLabel": "Sebastian's direct line",
@@ -338,7 +337,6 @@
       "fromGen": 16,
       "toGen": 19
     },
-    "legendNote_de": "Die <a href=\"family-tree-classic.html\">frühere Fassung dieses Stammbaums</a> ist noch da.",
     "familyLabel_de": "Familie FitzMaurice und Andrews",
     "directLineLabel_de": "Sebastians direkte Linie",
     "regionKicker_de": "Earls of Orkney (Verbindung nicht nachgewiesen)",

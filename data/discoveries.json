@@ -77,7 +77,8 @@
    "headline_de": "Die Schreiberlisten der Civil Branch des Dubliner Ordnance in Lower Castle Yard, gedruckte Seiten 109 und 110 von Watson's Almanack von 1830, nennen keinen Fitzmaurice.",
    "changeNote_de": "Robert Thomas heiratete 1833 noch als vom Ordnance Office, Dublin. In dieser Schreiberliste von 1830 steht er nicht.",
    "imageAlt_de": "Watson's Almanack von 1830, gedruckte Seite 109, die Überschrift Ordnance, Civil Branch, Office, Lower Castle Yard, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
+   "foundBy_de": "Stuart, Genealogie der britischen Familie",
+   "personIds": []
   },
   {
    "id": "watsons-almanack-1832-dublin-ordnance-no-fitzmaurice",
@@ -96,7 +97,8 @@
    "headline_de": "Watson's Almanack von 1832, gedruckte Seite 110, führt die Schreiber der Civil Branch des Dubliner Ordnance in Lower Castle Yard auf und nennt keinen Fitzmaurice.",
    "changeNote_de": "Das ist zwei Jahre später als die Listen von 1830, die schon auf der Website stehen, und noch vor der Heirat von Robert Thomas im Oktober 1833 als vom Ordnance Office, Dublin. F. A. Jennings steht noch auf der Liste.",
    "imageAlt_de": "Watson's Almanack von 1832, gedruckte Seite 110, die Überschrift Ordnance, Civil Branch, Office, Lower Castle Yard, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
+   "foundBy_de": "Stuart, Genealogie der britischen Familie",
+   "personIds": []
   },
   {
    "id": "sun-fire-1830-john-fitzmaurice-holmes-street",
@@ -1410,8 +1412,7 @@
    "personIds": [
     "herbert-andrews",
     "christina-knight",
-    "mr-hg-andrews",
-    "florence-cecilia-roberts"
+    "mr-hg-andrews"
    ],
    "placeIds": [
     "st-georges-east-ham",
@@ -1702,19 +1703,17 @@
    "foundBy": "Stuart - Genealogy British Family",
    "id": "s60-christina-knight-family",
    "personIds": [
-    "christina-knight",
-    "john-knight-1884",
-    "florence-cecilia-roberts"
+    "christina-knight"
    ],
    "placeIds": [],
-   "headline": "Christina Margaret Knight was born in 1919 at West Ham, mother Roberts; her father John Knight, engineer, probably died in 1932, and her mother Florence Cecilia in 1952.",
+   "headline": "Christina Margaret Knight, Herbert William's wife, was born in 1919 at West Ham and died in 2008.",
    "findType": "record",
    "source": {
     "text": "FreeBMD index searches, session 60 (3 December 2026)",
     "url": "https://www.freebmd.org.uk/cgi/search.pl"
    },
    "confidence": "probable",
-   "changeNote": "New in-law branch from the family tree, checked in FreeBMD. Ledger C0910 to C0912.",
+   "changeNote": "Only Christina is kept; her own family is not part of this family history (Seb, 3 December 2026). Ledger C0910.",
    "image": "images/records/s60/herbert-william-andrews-marriage-1940-entry143-highlighted.jpg",
    "imageAlt": "Marriage entry naming Christina's father"
   },

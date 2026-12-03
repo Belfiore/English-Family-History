@@ -6409,29 +6409,7 @@
    "standsToday": "unknown",
    "standsTodaySource": "Not yet checked against the historic OS maps and Street View. Listed in docs/map-audit.md for checking.",
    "significance": "J. Perriman, Camden Town School of Photography is on the site for the collection: photographed between 1865 and 1878.",
-   "events": [
-    {
-     "id": "pe--perriman-greenland-place--photographed--1865-01-01--unnamed",
-     "type": "photographed",
-     "personIds": [],
-     "date": "between 1865 and 1878",
-     "dateStart": "1865-01-01",
-     "dateEnd": "1878-12-31",
-     "datePrecision": "range",
-     "approximate": false,
-     "factRef": "",
-     "pages": [
-      "index.html"
-     ],
-     "recordCrops": [],
-     "sourceIds": [
-      "perriman-cdv"
-     ],
-     "confidence": "probable",
-     "familyStatement": false,
-     "summary": "The earliest photograph in the collection was taken at J. Perriman's studio near the Mother Red Cap pub in Camden Town. Neither sitter is named."
-    }
-   ],
+   "events": [],
    "status": "published",
    "noProvenLink": false,
    "coordinatePrecision": "point",

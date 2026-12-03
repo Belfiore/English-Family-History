@@ -1883,6 +1883,51 @@
    "confidence": "confirmed",
    "changeNote": "Already FACT in the ledger (C0365, C0366); re-checked 3 December 2026 and now supported by the shared grave. Only the 1891 census is still missing (C0873).",
    "placeIds": []
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-cousins-ancestors-tree",
+   "personIds": [
+    "william-cousins-elder",
+    "edward-cousins-1792",
+    "edward-cousins-1767",
+    "edward-cousins-1744",
+    "margaret-howard",
+    "susan-turner",
+    "mary-a-cousins-1791"
+   ],
+   "placeIds": [],
+   "headline": "The family tree adds six ancestors of William Cousins: Edward Cousins (1744 to 1805) and Margaret Howard, their son Edward (1767 to 1831) with Susan Turner, and Edward (born 1792) with Mary A. Cousins (born 1791).",
+   "findType": "connection",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): names and dates as shown",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/family"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD, tree only. The order of the generations is inferred from the screenshot; check on the Ancestry person pages and in parish registers.",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "imageAlt": "Certificate shown only as a placeholder image"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-hw-photos-more",
+   "personIds": [
+    "herbert-andrews",
+    "ronald-andrews"
+   ],
+   "placeIds": [],
+   "headline": "Five more photographs of Herbert William Andrews are on his page: the 1990 golden wedding portrait, his 90th birthday, and pictures of the Defence Medal, 1939-45 Star and Italy Star from the family tree. The 2001 photo of him with Ron is on both brothers' pages.",
+   "findType": "photo",
+   "source": {
+    "text": "Family photographs in the Christine Ellis family tree on Ancestry (tree 14741613)",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/family"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Corrects an earlier mistake: these were held back as possibly showing living people, but each shows only Herbert William, who has died.",
+   "image": "photos/andrews/herbert-william-andrews-1990.jpg",
+   "imageAlt": "Herbert William Andrews smiling, in glasses and a tie"
   }
  ]
 }

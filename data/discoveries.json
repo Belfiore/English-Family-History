@@ -1928,6 +1928,195 @@
    "changeNote": "Corrects an earlier mistake: these were held back as possibly showing living people, but each shows only Herbert William, who has died.",
    "image": "photos/andrews/herbert-william-andrews-1990.jpg",
    "imageAlt": "Herbert William Andrews smiling, in glasses and a tie"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-christina-death-2008",
+   "personIds": [
+    "christina-knight",
+    "herbert-andrews"
+   ],
+   "placeIds": [],
+   "headline": "Christina Margaret (Peggy) Andrews died on 13 March 2008 at Clacton and District Hospital, aged 88; Herbert William registered her death as her widower. Her death certificate says she was born in Liverpool, but her birth certificate says East Ham on 25 May 1919.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Christina Margaret Andrews, 13 March 2008, Clacton and District Hospital, entry 286",
+    "url": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/4a14fdb3-2e4f-4197-a175-9a8bba7ae9b1?galleryindex=55&sort=-created"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Confirms the tree date (13 March 2008). New conflict on her birthplace; the birth certificate is preferred. Ledger C0918, C0919.",
+   "image": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
+   "imageAlt": "Death certificate with addresses covered"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-andrews-holt-siblings",
+   "personIds": [
+    "mary-andrews-1839",
+    "william-andrews-1845",
+    "levi-andrews-1849",
+    "john-andrews-1854",
+    "rose-andrews-1874",
+    "george-andrews",
+    "james-andrews-1816",
+    "hannah-holt"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "The tree list adds four brothers and sisters of George Andrews (Mary 1839, William about 1845, Levi 1849, John 1854) and a sister of Herbert, Rose (born at Aldenham on 7 August 1874).",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD, placed by dates and places. Mary's birth in 1839 fits the Luton-district marriage of Hannah Holt that year.",
+   "image": "images/records/s60/albert-andrews-birth-1868.jpg",
+   "imageAlt": "Birth certificate of Albert Andrews, a brother of Herbert"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-holt-fowler-families",
+   "personIds": [
+    "john-holt",
+    "hannah-holt",
+    "william-holt",
+    "elizabeth-fowler",
+    "ann-holt-1784",
+    "benjamin-holt-1786",
+    "eleanor-holt-1789",
+    "joseph-holt-1796",
+    "daniel-holt-1798",
+    "william-holt-1807",
+    "thomas-holt-1811",
+    "james-holt-1814",
+    "maria-holt-1826",
+    "sarah-holt-1832"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "Ten Holt brothers and sisters, all born at Totternhoe, join the tree: five in the generation of John Holt (born 1789) and five in the generation of his daughter Hannah (born 1818).",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD. Parents are inferred from dates and place only.",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "imageAlt": "Birth certificate naming Alice formerly Field"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-walter-aldenham-siblings",
+   "personIds": [
+    "robert-walter",
+    "john-walter-1771",
+    "william-walter-1800",
+    "ann-walter-1803",
+    "thomas-walter-1807",
+    "mary-walter-1810",
+    "rachel-walter-1812"
+   ],
+   "placeIds": [
+    "bushey"
+   ],
+   "headline": "Five brothers and sisters of Robert Walter, all born at Aldenham between 1800 and 1812, are in the tree list with full birth dates.",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD. Full birth dates suggest they come from the parish register, but the tree list names no source.",
+   "image": "images/records/s60/lucy-stacey-birth-1865.jpg",
+   "imageAlt": "Birth certificate of Lucy Stacey"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-stacey-siblings",
+   "personIds": [
+    "lucy-andrews",
+    "henry-stacey",
+    "mary-stacey",
+    "maria-stacey-1839",
+    "henry-albert-stacey-1863",
+    "walter-george-stacey-1867",
+    "julia-ann-stacey-1869",
+    "william-stacey-1870",
+    "louisa-stacey-1873",
+    "alfred-james-stacey-1875"
+   ],
+   "placeIds": [],
+   "headline": "Six Stacey children born in the Watford district and at Aldenham from 1863 to 1875 are listed in the tree, probably Lucy's brothers and sisters; William Stacey is shown dying at Bushey on 27 May 1953.",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD, POSSIBLE parents. Lucy's birth certificate names Henry Stacey and Mary, formerly Walter; the other children need their own certificates. Ledger C0920.",
+   "image": "images/records/s60/lucy-stacey-birth-1865.jpg",
+   "imageAlt": "Birth certificate of Lucy Stacey"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-cousins-siblings-hackney",
+   "personIds": [
+    "william-cousins",
+    "william-cousins-elder",
+    "elizabeth-cousins",
+    "amelia-jane-cousins-1858",
+    "edward-cousins-1860",
+    "sophia-cousins-1862",
+    "annie-cousins-1867"
+   ],
+   "placeIds": [
+    "st-john-hackney"
+   ],
+   "headline": "The tree list shows William Cousins (about 1827, Bethnal Green) and Elizabeth A. (about 1827, Hackney), and four children who may be William F Cousins's brothers and sisters: Amelia Jane (1858), Edward (1860), Sophia (1862) and Annie (about 1867).",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD, POSSIBLE parents. Check the 1861 and 1871 censuses. Ledger C0921.",
+   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg",
+   "imageAlt": "Birth certificate of Rosina Maud Cousins"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-field-siblings",
+   "personIds": [
+    "alice-andrews",
+    "charles-field",
+    "elizabeth-field",
+    "james-field-1840",
+    "william-field-1844"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "Two Fields born at Totternhoe, James (1840) and William (about 1844), may be Alice Field's brothers.",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD, POSSIBLE parents. A separate Field family at Great Baddow is held back until Charles Field's own record is found.",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "imageAlt": "Birth certificate naming Alice formerly Field"
   }
  ]
 }

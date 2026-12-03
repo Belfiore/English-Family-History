@@ -2180,6 +2180,34 @@
    "url": "https://www.freebmd.org.uk/cgi/search.pl",
    "note": "One of two candidates for George Andrews's death.",
    "file": "images/records/notebook/freebmd-death-george-andrews-1892q1-watford-3a-472.png"
+  },
+  {
+   "id": "ellis-tree-people",
+   "title": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+   "type": "family tree",
+   "repository": "Ancestry member tree 14741613 (Christine Ellis)",
+   "date": null,
+   "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople",
+   "note": "The list gives names, dates and places, not parents. Everything taken only from it is a LEAD. Where a person is placed as a brother or sister, or as a child of someone, the link is worked out from the dates and places and is shown as a dashed line."
+  },
+  {
+   "id": "cert-death-christina-2008",
+   "title": "Death certificate, Christina Margaret Andrews, 13 March 2008, Clacton and District Hospital, entry 286",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "2008-03",
+   "url": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/4a14fdb3-2e4f-4197-a175-9a8bba7ae9b1?galleryindex=55&sort=-created",
+   "note": "Colchester district, Essex. Informant Herbert Andrews, widower. The addresses are covered on the site copy.",
+   "file": "images/records/s60/christina-margaret-andrews-death-2008.jpg"
+  },
+  {
+   "id": "cert-birth-christina-1919",
+   "title": "Birth certificate, Christina Margaret Knight, 25 May 1919, South East Ham, entry 473",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1919-07-04",
+   "url": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/5a39d586-4500-447b-8e88-3724c5957ca2?galleryindex=56&sort=-created",
+   "note": "West Ham county borough, registered 4 July 1919. Held in the family tree gallery; the image is not shown on the site because it is mainly about her parents, who are not part of this family history."
   }
  ]
 }

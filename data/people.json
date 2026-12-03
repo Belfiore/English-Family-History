@@ -2951,6 +2951,16 @@
      "placeId": "29-haldane-road-east-ham"
     },
     {
+     "date": "2008-03-13",
+     "label": "13 Mar 2008",
+     "event": "His wife Christina dies at Clacton and District Hospital; he registers the death as her widower.",
+     "sourceIds": [
+      "cert-death-christina-2008"
+     ],
+     "kind": "life",
+     "confidence": "confirmed"
+    },
+    {
      "date": "2009-01-12",
      "label": "12 Jan 2009",
      "event": "Dies at Colchester General Hospital, aged 92, a retired company director and a widower.",
@@ -3106,6 +3116,16 @@
      "type": "photo",
      "sourceId": "photos-ellis-tree",
      "alt": "Herbert William Andrews, aged 90, reading a card"
+    },
+    {
+     "id": "death-christina-2008",
+     "file": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
+     "thumb": "images/records/s60/thumbs/christina-margaret-andrews-death-2008.jpg",
+     "caption": "Death certificate of Christina Margaret Andrews, 13 March 2008, Clacton and District Hospital, entry 286. Her husband Herbert William registered the death as her widower. Addresses covered. Ancestry gallery item 55 (shared by ChristineEllis13, 11 Mar 2011).",
+     "type": "document",
+     "sourceId": "cert-death-christina-2008",
+     "alt": "Death certificate, addresses covered",
+     "transcription": "No. 286. Thirteenth March 2008, Clacton and District Hospital, Clacton-on-Sea. Christina Margaret ANDREWS, female, maiden surname Knight. Born 25 May 1919, Liverpool (see conflict). Clerical Assistant for a telecommunications company (retired), wife of Herbert William Andrews, Director for a photographic shop (retired). Informant Herbert Andrews, widower. Cause of death: advanced dementia, certified by H. Brown."
     }
    ],
    "openQuestions": [
@@ -12759,7 +12779,8 @@
    ],
    "parents": [],
    "children": [
-    "henry-stacey"
+    "henry-stacey",
+    "maria-stacey-1839"
    ],
    "spouses": [
     {
@@ -12834,7 +12855,8 @@
    ],
    "parents": [],
    "children": [
-    "henry-stacey"
+    "henry-stacey",
+    "maria-stacey-1839"
    ],
    "spouses": [
     {
@@ -12873,13 +12895,13 @@
    "nameVariants": [],
    "confidence": "probable",
    "birth": {
-    "date": "1809",
-    "display": "about 1808 to 1809",
-    "place": null,
+    "date": "1808-08-17",
+    "display": "17 Aug 1808, Aldenham, Hertfordshire (family tree)",
+    "place": "Aldenham, Hertfordshire",
     "sourceIds": [
-     "census-andrews-stacey"
+     "ellis-tree-people"
     ],
-    "confidence": "probable",
+    "confidence": "unverified",
     "dateQualifier": "about"
    },
    "death": null,
@@ -12963,13 +12985,13 @@
    ],
    "confidence": "probable",
    "birth": {
-    "date": "1808",
-    "display": "about 1808, as aged 33 in 1841",
-    "place": null,
+    "date": "1809",
+    "display": "about 1809, Aldenham, Hertfordshire (family tree)",
+    "place": "Aldenham, Hertfordshire",
     "sourceIds": [
-     "census-andrews-stacey"
+     "ellis-tree-people"
     ],
-    "confidence": "probable",
+    "confidence": "unverified",
     "dateQualifier": "about"
    },
    "death": null,
@@ -12978,7 +13000,7 @@
    "immigration": null,
    "cardPlace": null,
    "summary": "Wife of Robert Walter and mother of Mary Stacey. At Letchmore Heath in 1841, aged 33.",
-   "story": "Mary is the wife of Robert Walter at Letchmore Heath in 1841, aged 33, and the mother named when their daughter Mary was baptised at Aldenham on 4 November 1838.[^parish-aldenham-1838] [^census-andrews-stacey] Her maiden name is not known.",
+   "story": "Mary is the wife of Robert Walter at Letchmore Heath in 1841, aged 33, and the mother named when their daughter Mary was baptised at Aldenham on 4 November 1838.[^parish-aldenham-1838] [^census-andrews-stacey] Her maiden name is not known. The tree calls her Mary East.",
    "timeline": [],
    "facts": [
     {
@@ -13145,7 +13167,13 @@
     "ann-stacey"
    ],
    "children": [
-    "lucy-andrews"
+    "lucy-andrews",
+    "henry-albert-stacey-1863",
+    "walter-george-stacey-1867",
+    "julia-ann-stacey-1869",
+    "william-stacey-1870",
+    "louisa-stacey-1873",
+    "alfred-james-stacey-1875"
    ],
    "spouses": [
     {
@@ -13246,7 +13274,13 @@
     "mary-walter-sr"
    ],
    "children": [
-    "lucy-andrews"
+    "lucy-andrews",
+    "henry-albert-stacey-1863",
+    "walter-george-stacey-1867",
+    "julia-ann-stacey-1869",
+    "william-stacey-1870",
+    "louisa-stacey-1873",
+    "alfred-james-stacey-1875"
    ],
    "spouses": [
     {
@@ -13325,7 +13359,9 @@
    ],
    "parents": [],
    "children": [
-    "alice-andrews"
+    "alice-andrews",
+    "james-field-1840",
+    "william-field-1844"
    ],
    "spouses": [
     {
@@ -13481,7 +13517,8 @@
     "albert-andrews-1868",
     "isabel-andrews-1871",
     "mary-andrews-1878",
-    "lillie-andrews-1882"
+    "lillie-andrews-1882",
+    "rose-andrews-1874"
    ],
    "spouses": [
     {
@@ -13578,7 +13615,8 @@
     "albert-andrews-1868",
     "isabel-andrews-1871",
     "mary-andrews-1878",
-    "lillie-andrews-1882"
+    "lillie-andrews-1882",
+    "rose-andrews-1874"
    ],
    "spouses": [
     {
@@ -14206,7 +14244,16 @@
    "generation": 14,
    "nameVariants": [],
    "confidence": "probable",
-   "birth": null,
+   "birth": {
+    "date": "1827",
+    "display": "about 1827, Bethnal Green, Middlesex (family tree)",
+    "place": "Bethnal Green, Middlesex",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
    "death": null,
    "residences": [
     {
@@ -14270,7 +14317,7 @@
    "immigration": null,
    "cardPlace": "Hackney",
    "summary": "Probably the father of Rosina's father. A porter at the probable 1850 baptism, and a messenger in 1861. The 1871 marriage register calls him a clerk.",
-   "story": "Rosina's father was probably baptised on 1 December 1850 at St John, Hackney, and this William is probably his father. At the baptism he was a porter, and his wife was Elizabeth.[^parish-hackney-1850] In 1861 the family was probably living at Mile End Old Town. He was a messenger, and the children included William and Amelia.[^census-1861-cousins] On 15 January 1871 his son named him on the marriage register as William Cousins, a clerk, and the register does not say he was dead.[^parish-stepney-1871]",
+   "story": "Rosina's father was probably baptised on 1 December 1850 at St John, Hackney, and this William is probably his father. At the baptism he was a porter, and his wife was Elizabeth.[^parish-hackney-1850] In 1861 the family was probably living at Mile End Old Town. He was a messenger, and the children included William and Amelia.[^census-1861-cousins] On 15 January 1871 his son named him on the marriage register as William Cousins, a clerk, and the register does not say he was dead.[^parish-stepney-1871] The tree list gives his birth at Bethnal Green, about 1827. He is William Cousins, father of William F Cousins.",
    "timeline": [
     {
      "date": "1850-12-01",
@@ -14311,7 +14358,11 @@
     "mary-a-cousins-1791"
    ],
    "children": [
-    "william-cousins"
+    "william-cousins",
+    "amelia-jane-cousins-1858",
+    "edward-cousins-1860",
+    "sophia-cousins-1862",
+    "annie-cousins-1867"
    ],
    "spouses": [
     {
@@ -14350,7 +14401,16 @@
    "generation": 14,
    "nameVariants": [],
    "confidence": "probable",
-   "birth": null,
+   "birth": {
+    "date": "1827",
+    "display": "about 1827, Hackney, Middlesex (family tree)",
+    "place": "Hackney, Middlesex",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
    "death": null,
    "residences": [
     {
@@ -14378,7 +14438,7 @@
    "immigration": null,
    "cardPlace": "Hackney",
    "summary": "Probably the wife of William Cousins the elder, and probably the mother of Rosina's father. Named at his baptism in 1850 and in the 1861 household at Mile End Old Town.",
-   "story": "Elizabeth is probably the wife of William Cousins and the mother of Rosina's father. She is named with him at the baptism at St John, Hackney, on 1 December 1850, when he was a porter.[^parish-hackney-1850] In 1861 she was probably with him at Mile End Old Town, where he was a messenger and the children included William and Amelia.[^census-1861-cousins]",
+   "story": "Elizabeth is probably the wife of William Cousins and the mother of Rosina's father. She is named with him at the baptism at St John, Hackney, on 1 December 1850, when he was a porter.[^parish-hackney-1850] In 1861 she was probably with him at Mile End Old Town, where he was a messenger and the children included William and Amelia.[^census-1861-cousins] The tree list gives her birth at Hackney, about 1827, as Elizabeth A. Cousins.",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -14391,7 +14451,11 @@
    ],
    "parents": [],
    "children": [
-    "william-cousins"
+    "william-cousins",
+    "amelia-jane-cousins-1858",
+    "edward-cousins-1860",
+    "sophia-cousins-1862",
+    "annie-cousins-1867"
    ],
    "spouses": [
     {
@@ -15609,30 +15673,43 @@
    "surname": "Knight",
    "sex": "F",
    "generation": 17,
-   "nameVariants": [],
+   "nameVariants": [
+    {
+     "name": "Peggy Andrews",
+     "sourceIds": [
+      "photos-ellis-tree"
+     ]
+    },
+    {
+     "name": "Peggy Knight",
+     "sourceIds": [
+      "photos-ellis-tree"
+     ]
+    }
+   ],
    "confidence": "confirmed",
    "birth": {
-    "date": "1919",
-    "display": "summer 1919, West Ham district",
-    "place": "West Ham",
+    "date": "1919-05-25",
+    "display": "25 May 1919, South East Ham (27 Haldane Road); her death certificate says Liverpool",
+    "place": "East Ham",
     "sourceIds": [
-     "freebmd-s60"
+     "cert-birth-christina-1919",
+     "freebmd-s60",
+     "cert-death-christina-2008"
     ],
-    "confidence": "probable",
-    "dateQualifier": "about",
-    "note": "FreeBMD: Christina M Knight, September quarter 1919, West Ham 4a 389, mother Roberts.",
-    "placeId": "west-ham-registration-district"
+    "confidence": "confirmed",
+    "placeId": "27-haldane-road-east-ham",
+    "note": "CONFLICT: the birth certificate (registered in West Ham, 4 July 1919) puts her birth at East Ham, but the death certificate gives Liverpool, given by her widower. The birth certificate is the better evidence."
    },
    "death": {
-    "date": "2008",
-    "display": "2008 (13 March 2008 in the family tree)",
-    "place": null,
+    "date": "2008-03-13",
+    "display": "13 March 2008, Clacton and District Hospital, Clacton-on-Sea, aged 88",
+    "place": "Clacton and District Hospital",
     "sourceIds": [
-     "cert-death-hw-2009",
-     "ellis-tree-14741613"
+     "cert-death-christina-2008",
+     "cert-death-hw-2009"
     ],
-    "confidence": "probable",
-    "note": "Her husband was a widower when he died in January 2009."
+    "confidence": "confirmed"
    },
    "residences": [
     {
@@ -15658,21 +15735,32 @@
      "confidence": "confirmed"
     },
     {
-     "title": "British Telecom clerical assistant (retired)",
+     "title": "Clerical assistant for a telecommunications company (retired)",
      "employer": null,
      "place": null,
      "years": "to 2008",
      "sourceIds": [
-      "cert-death-hw-2009"
+      "cert-death-christina-2008"
      ],
      "confidence": "confirmed"
     }
    ],
    "immigration": null,
    "cardPlace": null,
-   "summary": "Wife of Herbert William Andrews, married 1940. A typist in 1940 and later a British Telecom clerical assistant. Mother of Christine Ellis.",
-   "story": "Christina Margaret Knight was born in 1919 in the West Ham district.[^freebmd-s60] On 6 July 1940, aged 21 and a typist living at 27 Haldane Road, East Ham, she married Herbert William Andrews at St George's, East Ham.[^cert-marriage-andrews-knight-1940] She later worked as a clerical assistant for British Telecom. She died before her husband, in 2008.[^cert-death-hw-2009] [^ellis-tree-14741613] She is on this site only as Herbert William's wife; her own family is not part of this family history and is not researched here.",
+   "summary": "Wife of Herbert William Andrews, married 1940. Known as Peggy. Born 25 May 1919 at East Ham; a typist in 1940 and later a clerical assistant for a telecommunications company. Died 13 March 2008. Mother of Christine Ellis.",
+   "story": "Christina Margaret Knight, known as Peggy, was born on 25 May 1919 at East Ham and her birth was registered in the West Ham district on 4 July that year.[^cert-birth-christina-1919] [^freebmd-s60] On 6 July 1940, aged 21 and a typist living at 27 Haldane Road, East Ham, she married Herbert William Andrews at St George's, East Ham.[^cert-marriage-andrews-knight-1940] They stayed together for nearly 68 years; photographs from the 1990s show her at their golden wedding anniversary.[^photos-ellis-tree]\n\nShe later worked as a clerical assistant for a telecommunications company. She died on 13 March 2008 at Clacton and District Hospital, and Herbert William registered the death as her widower.[^cert-death-christina-2008] Her death certificate says she was born in Liverpool, which does not agree with her birth certificate; the birth certificate is the better record. Her own family is not part of this family history and is not researched here.",
    "timeline": [
+    {
+     "date": "1919-05-25",
+     "label": "25 May 1919",
+     "event": "Born at East Ham (27 Haldane Road); registered 4 July 1919.",
+     "sourceIds": [
+      "cert-birth-christina-1919"
+     ],
+     "kind": "life",
+     "confidence": "confirmed",
+     "placeId": "27-haldane-road-east-ham"
+    },
     {
      "date": "1940-07-06",
      "label": "6 Jul 1940",
@@ -15683,6 +15771,16 @@
      "kind": "life",
      "confidence": "confirmed",
      "placeId": "st-georges-east-ham"
+    },
+    {
+     "date": "2008-03-13",
+     "label": "13 Mar 2008",
+     "event": "Dies at Clacton and District Hospital, aged 88. Herbert William registers the death.",
+     "sourceIds": [
+      "cert-death-christina-2008"
+     ],
+     "kind": "life",
+     "confidence": "confirmed"
     }
    ],
    "facts": [],
@@ -15705,6 +15803,34 @@
      "type": "document",
      "sourceId": "cert-death-hw-2009",
      "alt": "Certified copy of a death entry, one address covered"
+    },
+    {
+     "id": "death-christina-2008",
+     "file": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
+     "thumb": "images/records/s60/thumbs/christina-margaret-andrews-death-2008.jpg",
+     "caption": "Death certificate of Christina Margaret Andrews, 13 March 2008, Clacton and District Hospital, entry 286. Her husband Herbert William registered the death as her widower. Addresses covered. Ancestry gallery item 55 (shared by ChristineEllis13, 11 Mar 2011).",
+     "type": "document",
+     "sourceId": "cert-death-christina-2008",
+     "alt": "Death certificate, addresses covered",
+     "transcription": "No. 286. Thirteenth March 2008, Clacton and District Hospital, Clacton-on-Sea. Christina Margaret ANDREWS, female, maiden surname Knight. Born 25 May 1919, Liverpool (see conflict). Clerical Assistant for a telecommunications company (retired), wife of Herbert William Andrews, Director for a photographic shop (retired). Informant Herbert Andrews, widower. Cause of death: advanced dementia, certified by H. Brown."
+    },
+    {
+     "id": "photo-christina-1990s",
+     "file": "photos/andrews/christina-margaret-andrews-golden-wedding-1990s.jpg",
+     "thumb": "photos/andrews/thumbs/christina-margaret-andrews-golden-wedding-1990s.jpg",
+     "caption": "Christina Margaret (Peggy) Andrews, from the golden wedding anniversary photographs, 1990s. Ancestry gallery item 87, shared by ChristineEllis13, 22 Jul 2010. Source: https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/8e586763-4781-42dd-9527-85d166d1c385",
+     "type": "photo",
+     "sourceId": "photos-ellis-tree",
+     "alt": "Christina Margaret Andrews, smiling, in a floral blouse and pearls"
+    },
+    {
+     "id": "portrait-christina",
+     "file": "photos/andrews/christina-margaret-andrews-portrait.jpg",
+     "thumb": "photos/andrews/thumbs/christina-margaret-andrews-portrait.jpg",
+     "caption": "Christina Margaret (Peggy) Andrews, a young woman (undated). Ancestry gallery item 88, shared by ChristineEllis13, 22 Jul 2010. Source: https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/1f89a9df-a198-4b17-b4e7-10690a275daf",
+     "type": "photo",
+     "sourceId": "photos-ellis-tree",
+     "alt": "Young woman, head and shoulders, black and white"
     }
    ],
    "openQuestions": [],
@@ -15734,7 +15860,7 @@
     }
    ],
    "isDirectLine": false,
-   "photo": null,
+   "photo": "photos/andrews/thumbs/christina-margaret-andrews-portrait.jpg",
    "portrait": null,
    "isLiving": false,
    "order": 2,
@@ -16648,31 +16774,30 @@
    "confidence": "unverified",
    "birth": {
     "date": "1816",
-    "display": "about 1816 (family tree)",
-    "place": null,
+    "display": "1816, Totternhoe, Bedfordshire (family tree)",
+    "place": "Totternhoe, Bedfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
    },
    "death": {
-    "date": "1890",
-    "display": "1890 (family tree)",
-    "place": null,
+    "date": "1890-10",
+    "display": "Oct 1890, Totternhoe, Bedfordshire (family tree)",
+    "place": "Totternhoe, Bedfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
-    "dateQualifier": "about",
-    "note": "Candidate: FreeBMD death, James Andrews, 74, Luton 3b 274, December quarter 1890."
+    "dateQualifier": "about"
    },
    "residences": [],
    "occupations": [],
    "immigration": null,
    "cardPlace": null,
    "summary": "James Andrews (1816 to 1890). From the family tree; not yet proved.",
-   "story": "James Andrews (1816 to 1890) is shown in the Christine Ellis family tree.[^ellis-tree-14741613] FreeBMD has a James Andrews, aged 74, died in the Luton district in the December quarter of 1890 (3b 274), which fits a birth about 1816. That is a PROBABLE candidate, not proof. Name and dates from the Christine Ellis family tree on Ancestry only. LEAD until a record confirms them.",
+   "story": "James Andrews (1816 to 1890) is shown in the Christine Ellis family tree.[^ellis-tree-14741613] FreeBMD has a James Andrews, aged 74, died in the Luton district in the December quarter of 1890 (3b 274), which fits a birth about 1816. That is a PROBABLE candidate, not proof. Name and dates from the Christine Ellis family tree on Ancestry only. LEAD until a record confirms them. The tree list gives both his birth and his death (October 1890) at Totternhoe, which fits the Luton-district death found in FreeBMD.",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -16688,7 +16813,11 @@
     "sarah-banes"
    ],
    "children": [
-    "george-andrews"
+    "george-andrews",
+    "mary-andrews-1839",
+    "william-andrews-1845",
+    "levi-andrews-1849",
+    "john-andrews-1854"
    ],
    "spouses": [
     {
@@ -16731,20 +16860,20 @@
    "confidence": "unverified",
    "birth": {
     "date": "1818",
-    "display": "about 1818 (family tree)",
-    "place": null,
+    "display": "1818, Totternhoe, Bedfordshire (family tree)",
+    "place": "Totternhoe, Bedfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
    },
    "death": {
-    "date": "1900",
-    "display": "1900 (family tree)",
+    "date": "1900-04",
+    "display": "April 1900 (family tree)",
     "place": null,
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -16770,7 +16899,11 @@
     "elizabeth-fowler"
    ],
    "children": [
-    "george-andrews"
+    "george-andrews",
+    "mary-andrews-1839",
+    "william-andrews-1845",
+    "levi-andrews-1849",
+    "john-andrews-1854"
    ],
    "spouses": [
     {
@@ -16957,20 +17090,20 @@
    "confidence": "unverified",
    "birth": {
     "date": "1789",
-    "display": "about 1789 (family tree)",
-    "place": null,
+    "display": "1789, Totternhoe, Bedfordshire (family tree)",
+    "place": "Totternhoe, Bedfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
    },
    "death": {
-    "date": "1861",
-    "display": "1861 (family tree)",
-    "place": null,
+    "date": "1861-07",
+    "display": "July 1861, Totternhoe, Bedfordshire (family tree)",
+    "place": "Totternhoe, Bedfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -16996,7 +17129,12 @@
     "elizabeth-ashby"
    ],
    "children": [
-    "hannah-holt"
+    "hannah-holt",
+    "william-holt-1807",
+    "thomas-holt-1811",
+    "james-holt-1814",
+    "maria-holt-1826",
+    "sarah-holt-1832"
    ],
    "spouses": [
     {
@@ -17039,20 +17177,20 @@
    "confidence": "unverified",
    "birth": {
     "date": "1793",
-    "display": "about 1793 (family tree)",
-    "place": null,
+    "display": "1793, Totternhoe, Bedfordshire (family tree)",
+    "place": "Totternhoe, Bedfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
    },
    "death": {
-    "date": "1867",
-    "display": "1867 (family tree)",
+    "date": "1867-01",
+    "display": "January 1867 (family tree)",
     "place": null,
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17078,7 +17216,12 @@
     "ann-mead"
    ],
    "children": [
-    "hannah-holt"
+    "hannah-holt",
+    "william-holt-1807",
+    "thomas-holt-1811",
+    "james-holt-1814",
+    "maria-holt-1826",
+    "sarah-holt-1832"
    ],
    "spouses": [
     {
@@ -17114,10 +17257,10 @@
    "confidence": "unverified",
    "birth": {
     "date": "1765",
-    "display": "about 1765 (family tree)",
-    "place": null,
+    "display": "about 1765, Totternhoe, Bedfordshire (family tree)",
+    "place": "Totternhoe, Bedfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17141,7 +17284,12 @@
    ],
    "parents": [],
    "children": [
-    "john-holt"
+    "john-holt",
+    "ann-holt-1784",
+    "benjamin-holt-1786",
+    "eleanor-holt-1789",
+    "joseph-holt-1796",
+    "daniel-holt-1798"
    ],
    "spouses": [
     {
@@ -17184,10 +17332,10 @@
    "confidence": "unverified",
    "birth": {
     "date": "1765",
-    "display": "about 1765 (family tree)",
-    "place": null,
+    "display": "1765, Totternhoe, Bedfordshire (family tree)",
+    "place": "Totternhoe, Bedfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17211,7 +17359,12 @@
    ],
    "parents": [],
    "children": [
-    "john-holt"
+    "john-holt",
+    "ann-holt-1784",
+    "benjamin-holt-1786",
+    "eleanor-holt-1789",
+    "joseph-holt-1796",
+    "daniel-holt-1798"
    ],
    "spouses": [
     {
@@ -17247,10 +17400,10 @@
    "confidence": "unverified",
    "birth": {
     "date": "1760",
-    "display": "about 1760 (family tree)",
-    "place": null,
+    "display": "1760, Totternhoe, Bedfordshire (family tree)",
+    "place": "Totternhoe, Bedfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17317,10 +17470,10 @@
    "confidence": "unverified",
    "birth": {
     "date": "1760",
-    "display": "about 1760 (family tree)",
-    "place": null,
+    "display": "1760, Totternhoe, Bedfordshire (family tree)",
+    "place": "Totternhoe, Bedfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17380,20 +17533,20 @@
    "confidence": "unverified",
    "birth": {
     "date": "1805",
-    "display": "about 1805 (family tree)",
-    "place": null,
+    "display": "about 1805, Great Baddow, Essex (family tree)",
+    "place": "Great Baddow, Essex",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
    },
    "death": {
-    "date": "1876",
-    "display": "1876 (family tree)",
-    "place": null,
+    "date": "1876-03-03",
+    "display": "3 Mar 1876, Great Baddow, Essex (family tree)",
+    "place": "Great Baddow, Essex",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17403,7 +17556,7 @@
    "immigration": null,
    "cardPlace": null,
    "summary": "Charles Field (1805 to 1876). From the family tree; not yet proved.",
-   "story": "Charles Field (1805 to 1876) is shown in the Christine Ellis family tree.[^ellis-tree-14741613] The tree says he died at Great Baddow, Essex. FreeBMD has a Charles Field, 41, dying at Luton in 1874, who is too young; the Great Baddow death (Chelmsford district) has not been found in FreeBMD yet. LEAD. Name and dates from the Christine Ellis family tree on Ancestry only. LEAD until a record confirms them.",
+   "story": "Charles Field (1805 to 1876) is shown in the Christine Ellis family tree.[^ellis-tree-14741613] The tree says he died at Great Baddow, Essex. FreeBMD has a Charles Field, 41, dying at Luton in 1874, who is too young; the Great Baddow death (Chelmsford district) has not been found in FreeBMD yet. LEAD. Name and dates from the Christine Ellis family tree on Ancestry only. LEAD until a record confirms them. The tree list gives his birth and death (3 March 1876) at Great Baddow.",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -17419,7 +17572,9 @@
     "ann-field-1771"
    ],
    "children": [
-    "alice-andrews"
+    "alice-andrews",
+    "james-field-1840",
+    "william-field-1844"
    ],
    "spouses": [
     {
@@ -17509,10 +17664,10 @@
    "confidence": "unverified",
    "birth": {
     "date": "1771",
-    "display": "about 1771 (family tree)",
+    "display": "1771 (family tree)",
     "place": null,
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17522,7 +17677,7 @@
     "display": "1851 (family tree)",
     "place": null,
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17580,11 +17735,11 @@
    "nameVariants": [],
    "confidence": "unverified",
    "birth": {
-    "date": "1771",
-    "display": "about 1771 (family tree)",
-    "place": null,
+    "date": "1767",
+    "display": "BET 1767 AND 1771, Hertfordshire (family tree)",
+    "place": "Hertfordshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17608,7 +17763,12 @@
    ],
    "parents": [],
    "children": [
-    "robert-walter"
+    "robert-walter",
+    "william-walter-1800",
+    "ann-walter-1803",
+    "thomas-walter-1807",
+    "mary-walter-1810",
+    "rachel-walter-1812"
    ],
    "spouses": [
     {
@@ -17662,7 +17822,12 @@
    ],
    "parents": [],
    "children": [
-    "robert-walter"
+    "robert-walter",
+    "william-walter-1800",
+    "ann-walter-1803",
+    "thomas-walter-1807",
+    "mary-walter-1810",
+    "rachel-walter-1812"
    ],
    "spouses": [
     {
@@ -17899,11 +18064,11 @@
    "nameVariants": [],
    "confidence": "unverified",
    "birth": {
-    "date": "1744",
-    "display": "about 1744 (family tree)",
-    "place": null,
+    "date": "1744-03",
+    "display": "Mar 1744, Little Paxton, Huntingdonshire (family tree)",
+    "place": "Little Paxton, Huntingdonshire",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17913,7 +18078,7 @@
     "display": "1805 (family tree)",
     "place": null,
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -17923,7 +18088,7 @@
    "immigration": null,
    "cardPlace": null,
    "summary": "Edward Cousins (1744 to 1805). From the family tree; not yet proved.",
-   "story": "Edward Cousins (1744 to 1805) is shown in the Christine Ellis family tree on Ancestry as an ancestor of William Cousins.[^ellis-tree-14741613] He is the earliest Cousins in the tree. Name and dates are from the tree only, so this is a LEAD until a parish record confirms them.",
+   "story": "Edward Cousins (1744 to 1805) is shown in the Christine Ellis family tree on Ancestry as an ancestor of William Cousins.[^ellis-tree-14741613] He is the earliest Cousins in the tree. Name and dates are from the tree only, so this is a LEAD until a parish record confirms them. The tree list gives his birth at Little Paxton in Huntingdonshire in March 1744.",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -17982,14 +18147,32 @@
     }
    ],
    "confidence": "unverified",
-   "birth": null,
-   "death": null,
+   "birth": {
+    "date": "1750",
+    "display": "1750, Little Paxton, Huntingdonshire (family tree)",
+    "place": "Little Paxton, Huntingdonshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": {
+    "date": "1805",
+    "display": "1805 (family tree)",
+    "place": null,
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
    "residences": [],
    "occupations": [],
    "immigration": null,
    "cardPlace": null,
    "summary": "Margaret Cousins (nee Howard) (? to ?). From the family tree; not yet proved.",
-   "story": "Margaret Cousins (nee Howard) is shown in the Christine Ellis family tree on Ancestry as an ancestor of William Cousins.[^ellis-tree-14741613] She is shown as the wife of Edward Cousins (1744 to 1805). Name and dates are from the tree only, so this is a LEAD until a parish record confirms them.",
+   "story": "Margaret Cousins (nee Howard) is shown in the Christine Ellis family tree on Ancestry as an ancestor of William Cousins.[^ellis-tree-14741613] She is shown as the wife of Edward Cousins (1744 to 1805). Name and dates are from the tree only, so this is a LEAD until a parish record confirms them. The tree list gives her birth at Little Paxton in 1750 and her death in 1805, the same year as Edward.",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -18128,7 +18311,16 @@
     }
    ],
    "confidence": "unverified",
-   "birth": null,
+   "birth": {
+    "date": "1770",
+    "display": "about 1770 (family tree)",
+    "place": null,
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
    "death": null,
    "residences": [],
    "occupations": [],
@@ -18189,10 +18381,10 @@
    "confidence": "unverified",
    "birth": {
     "date": "1792",
-    "display": "about 1792 (family tree)",
-    "place": null,
+    "display": "about 1792, Epping, Essex (family tree)",
+    "place": "Epping, Essex",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -18203,7 +18395,7 @@
    "immigration": null,
    "cardPlace": null,
    "summary": "Edward Cousins (1792 to ?). From the family tree; not yet proved.",
-   "story": "Edward Cousins (1792 to ?) is shown in the Christine Ellis family tree on Ancestry as an ancestor of William Cousins.[^ellis-tree-14741613]  Name and dates are from the tree only, so this is a LEAD until a parish record confirms them.",
+   "story": "Edward Cousins (1792 to ?) is shown in the Christine Ellis family tree on Ancestry as an ancestor of William Cousins.[^ellis-tree-14741613]  Name and dates are from the tree only, so this is a LEAD until a parish record confirms them. The tree list gives his birth at Epping, Essex.",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -18260,10 +18452,10 @@
    "confidence": "unverified",
    "birth": {
     "date": "1791",
-    "display": "about 1791 (family tree)",
-    "place": null,
+    "display": "about 1791, Shoreditch, Middlesex (family tree)",
+    "place": "Shoreditch, Middlesex",
     "sourceIds": [
-     "ellis-tree-14741613"
+     "ellis-tree-people"
     ],
     "confidence": "unverified",
     "dateQualifier": "about"
@@ -18274,7 +18466,7 @@
    "immigration": null,
    "cardPlace": null,
    "summary": "Mary A. Cousins (1791 to ?). From the family tree; not yet proved.",
-   "story": "Mary A. Cousins (1791 to ?) is shown in the Christine Ellis family tree on Ancestry as an ancestor of William Cousins.[^ellis-tree-14741613] Her surname before marriage is not shown. Name and dates are from the tree only, so this is a LEAD until a parish record confirms them.",
+   "story": "Mary A. Cousins (1791 to ?) is shown in the Christine Ellis family tree on Ancestry as an ancestor of William Cousins.[^ellis-tree-14741613] Her surname before marriage is not shown. Name and dates are from the tree only, so this is a LEAD until a parish record confirms them. The tree list gives her birth at Shoreditch.",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -18315,6 +18507,1935 @@
    "order": 1,
    "burial": null,
    "voyages": []
+  },
+  {
+   "id": "mary-andrews-1839",
+   "displayName": "Mary Andrews",
+   "disambiguator": "1839, family tree, LEAD",
+   "givenNames": "Mary",
+   "surname": "Andrews",
+   "sex": "F",
+   "generation": 14,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1839",
+    "display": "10 July 1839 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Mary Andrews (10 July 1839). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Mary Andrews is listed in the Christine Ellis family tree (10 July 1839).[^ellis-tree-people] She was born in the same year Hannah Holt married, so she is probably George's elder sister. The tree list does not name the parents; Mary is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/728790837"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "james-andrews-1816",
+    "hannah-holt"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "william-andrews-1845",
+   "displayName": "William Andrews",
+   "disambiguator": "1845 to 1894, family tree, LEAD",
+   "givenNames": "William",
+   "surname": "Andrews",
+   "sex": "M",
+   "generation": 14,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1845",
+    "display": "about 1845 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": {
+    "date": "1894-04",
+    "display": "April 1894 (family tree)",
+    "place": null,
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified"
+   },
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "William Andrews (about 1845 to April 1894). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "William Andrews is listed in the Christine Ellis family tree (about 1845 to April 1894).[^ellis-tree-people] He died in Bedfordshire in April 1894. The tree list does not name the parents; William is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/728790841"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "james-andrews-1816",
+    "hannah-holt"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "levi-andrews-1849",
+   "displayName": "Levi Andrews",
+   "disambiguator": "1849 to 1849, family tree, LEAD",
+   "givenNames": "Levi",
+   "surname": "Andrews",
+   "sex": "M",
+   "generation": 14,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1849",
+    "display": "24 March 1849 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": {
+    "date": "1849-06",
+    "display": "June 1849 (family tree)",
+    "place": null,
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified"
+   },
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Levi Andrews (24 March 1849 to June 1849). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Levi Andrews is listed in the Christine Ellis family tree (24 March 1849 to June 1849).[^ellis-tree-people] He lived only a few months. The tree list does not name the parents; Levi is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/728790843"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "james-andrews-1816",
+    "hannah-holt"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "john-andrews-1854",
+   "displayName": "John Andrews",
+   "disambiguator": "1854, family tree, LEAD",
+   "givenNames": "John",
+   "surname": "Andrews",
+   "sex": "M",
+   "generation": 14,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1854",
+    "display": "1854 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "John Andrews (1854). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "John Andrews is listed in the Christine Ellis family tree (1854).[^ellis-tree-people]  The tree list does not name the parents; John is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/728790845"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "james-andrews-1816",
+    "hannah-holt"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "rose-andrews-1874",
+   "displayName": "Rose Andrews",
+   "disambiguator": "1874, family tree, LEAD",
+   "givenNames": "Rose",
+   "surname": "Andrews",
+   "sex": "F",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1874-08-07",
+    "display": "7 August 1874 (family tree)",
+    "place": "Aldenham, Hertfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Rose Andrews (7 August 1874). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Rose Andrews is listed in the Christine Ellis family tree (7 August 1874).[^ellis-tree-people] She was born at Aldenham between Isabel (1871) and Mary (1878), the years and parish of George and Alice's other children. The tree list does not name the parents; Rose is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/164958033"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "george-andrews",
+    "alice-andrews"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "james-field-1840",
+   "displayName": "James Field",
+   "disambiguator": "1840, family tree, LEAD",
+   "givenNames": "James",
+   "surname": "Field",
+   "sex": "M",
+   "generation": 14,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1840",
+    "display": "1840 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "James Field (1840). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "James Field is listed in the Christine Ellis family tree (1840).[^ellis-tree-people] He was born at Totternhoe a few years after Alice Field (1837). The tree list does not name the parents; James is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/287461943"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "charles-field",
+    "elizabeth-field"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "william-field-1844",
+   "displayName": "William Field",
+   "disambiguator": "1844, family tree, LEAD",
+   "givenNames": "William",
+   "surname": "Field",
+   "sex": "M",
+   "generation": 14,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1844",
+    "display": "about 1844 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "William Field (about 1844). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "William Field is listed in the Christine Ellis family tree (about 1844).[^ellis-tree-people] He was born at Totternhoe a few years after Alice Field (1837). The tree list does not name the parents; William is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1086424699"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "charles-field",
+    "elizabeth-field"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "ann-holt-1784",
+   "displayName": "Ann Holt",
+   "disambiguator": "1784, family tree, LEAD",
+   "givenNames": "Ann",
+   "surname": "Holt",
+   "sex": "F",
+   "generation": 12,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1784",
+    "display": "1784 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Ann Holt (1784). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Ann Holt is listed in the Christine Ellis family tree (1784).[^ellis-tree-people] Born at Totternhoe in the years when John Holt's parents, William and Elizabeth, were having children. The tree list does not name the parents; Ann is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1222686808"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "william-holt",
+    "elizabeth-ashby"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "benjamin-holt-1786",
+   "displayName": "Benjamin Holt",
+   "disambiguator": "1786, family tree, LEAD",
+   "givenNames": "Benjamin",
+   "surname": "Holt",
+   "sex": "M",
+   "generation": 12,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1786",
+    "display": "1786 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Benjamin Holt (1786). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Benjamin Holt is listed in the Christine Ellis family tree (1786).[^ellis-tree-people] Born at Totternhoe in the years when John Holt's parents, William and Elizabeth, were having children. The tree list does not name the parents; Benjamin is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1222686809"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "william-holt",
+    "elizabeth-ashby"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "eleanor-holt-1789",
+   "displayName": "Eleanor Holt",
+   "disambiguator": "1789, family tree, LEAD",
+   "givenNames": "Eleanor",
+   "surname": "Holt",
+   "sex": "F",
+   "generation": 12,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1789",
+    "display": "1789 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Eleanor Holt (1789). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Eleanor Holt is listed in the Christine Ellis family tree (1789).[^ellis-tree-people] Born at Totternhoe in the years when John Holt's parents, William and Elizabeth, were having children. The tree list does not name the parents; Eleanor is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1222686811"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "william-holt",
+    "elizabeth-ashby"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "joseph-holt-1796",
+   "displayName": "Joseph Holt",
+   "disambiguator": "1796, family tree, LEAD",
+   "givenNames": "Joseph",
+   "surname": "Holt",
+   "sex": "M",
+   "generation": 12,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1796",
+    "display": "1796 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Joseph Holt (1796). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Joseph Holt is listed in the Christine Ellis family tree (1796).[^ellis-tree-people] Born at Totternhoe in the years when John Holt's parents, William and Elizabeth, were having children. The tree list does not name the parents; Joseph is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1222686813"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "william-holt",
+    "elizabeth-ashby"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "daniel-holt-1798",
+   "displayName": "Daniel Holt",
+   "disambiguator": "1798, family tree, LEAD",
+   "givenNames": "Daniel",
+   "surname": "Holt",
+   "sex": "M",
+   "generation": 12,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1798",
+    "display": "1798 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Daniel Holt (1798). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Daniel Holt is listed in the Christine Ellis family tree (1798).[^ellis-tree-people] Born at Totternhoe in the years when John Holt's parents, William and Elizabeth, were having children. The tree list does not name the parents; Daniel is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1222686814"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "william-holt",
+    "elizabeth-ashby"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "william-holt-1807",
+   "displayName": "William Holt",
+   "disambiguator": "1807, family tree, LEAD",
+   "givenNames": "William",
+   "surname": "Holt",
+   "sex": "M",
+   "generation": 13,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1807",
+    "display": "1807 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "William Holt (1807). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "William Holt is listed in the Christine Ellis family tree (1807).[^ellis-tree-people] Born at Totternhoe in the years when John Holt and Elizabeth Fowler were raising their family; Hannah Holt was born in 1818. The tree list does not name the parents; William is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1222686815"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "john-holt",
+    "elizabeth-fowler"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "thomas-holt-1811",
+   "displayName": "Thomas Holt",
+   "disambiguator": "1811 to 1812, family tree, LEAD",
+   "givenNames": "Thomas",
+   "surname": "Holt",
+   "sex": "M",
+   "generation": 13,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1811",
+    "display": "1811 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": {
+    "date": "1812-02-18",
+    "display": "18 Feb 1812 (family tree)",
+    "place": null,
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified"
+   },
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Thomas Holt (1811 to 18 Feb 1812). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Thomas Holt is listed in the Christine Ellis family tree (1811 to 18 Feb 1812).[^ellis-tree-people] Born at Totternhoe in the years when John Holt and Elizabeth Fowler were raising their family; Hannah Holt was born in 1818. The tree list does not name the parents; Thomas is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/255734915"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "john-holt",
+    "elizabeth-fowler"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "james-holt-1814",
+   "displayName": "James Holt",
+   "disambiguator": "1814, family tree, LEAD",
+   "givenNames": "James",
+   "surname": "Holt",
+   "sex": "M",
+   "generation": 13,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1814",
+    "display": "1814 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "James Holt (1814). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "James Holt is listed in the Christine Ellis family tree (1814).[^ellis-tree-people] Born at Totternhoe in the years when John Holt and Elizabeth Fowler were raising their family; Hannah Holt was born in 1818. The tree list does not name the parents; James is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/255735339"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "john-holt",
+    "elizabeth-fowler"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "maria-holt-1826",
+   "displayName": "Maria Holt",
+   "disambiguator": "1826 to 1877, family tree, LEAD",
+   "givenNames": "Maria",
+   "surname": "Holt",
+   "sex": "F",
+   "generation": 13,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1826",
+    "display": "1826 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": {
+    "date": "1877-01",
+    "display": "January 1877 (family tree)",
+    "place": null,
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified"
+   },
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Maria Holt (1826 to January 1877). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Maria Holt is listed in the Christine Ellis family tree (1826 to January 1877).[^ellis-tree-people] Born at Totternhoe in the years when John Holt and Elizabeth Fowler were raising their family; Hannah Holt was born in 1818. The tree list does not name the parents; Maria is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/255733703"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "john-holt",
+    "elizabeth-fowler"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "sarah-holt-1832",
+   "displayName": "Sarah Holt",
+   "disambiguator": "1832 to 1906, family tree, LEAD",
+   "givenNames": "Sarah",
+   "surname": "Holt",
+   "sex": "F",
+   "generation": 13,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1832",
+    "display": "1832 (family tree)",
+    "place": "Totternhoe, Bedfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": {
+    "date": "1906-12-05",
+    "display": "5 Dec 1906 (family tree)",
+    "place": null,
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified"
+   },
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Sarah Holt (1832 to 5 Dec 1906). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Sarah Holt is listed in the Christine Ellis family tree (1832 to 5 Dec 1906).[^ellis-tree-people] Born at Totternhoe in the years when John Holt and Elizabeth Fowler were raising their family; Hannah Holt was born in 1818. The tree list does not name the parents; Sarah is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/735574382"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "john-holt",
+    "elizabeth-fowler"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "william-walter-1800",
+   "displayName": "William Walter",
+   "disambiguator": "1800, family tree, LEAD",
+   "givenNames": "William",
+   "surname": "Walter",
+   "sex": "M",
+   "generation": 13,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1800-09-15",
+    "display": "15 September 1800 (family tree)",
+    "place": "Aldenham, Hertfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "William Walter (15 September 1800). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "William Walter is listed in the Christine Ellis family tree (15 September 1800).[^ellis-tree-people] Born at Aldenham, with a full birth date in the tree, in the years when John Walter's family was growing; Robert Walter was born there on 17 August 1808. The tree list does not name the parents; William is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1572522478"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "john-walter-1771",
+    "elizabeth-walter"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "ann-walter-1803",
+   "displayName": "Ann Walter",
+   "disambiguator": "1803, family tree, LEAD",
+   "givenNames": "Ann",
+   "surname": "Walter",
+   "sex": "F",
+   "generation": 13,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1803-05-25",
+    "display": "25 May 1803 (family tree)",
+    "place": "Aldenham, Hertfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Ann Walter (25 May 1803). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Ann Walter is listed in the Christine Ellis family tree (25 May 1803).[^ellis-tree-people] Born at Aldenham, with a full birth date in the tree, in the years when John Walter's family was growing; Robert Walter was born there on 17 August 1808. The tree list does not name the parents; Ann is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1572522480"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "john-walter-1771",
+    "elizabeth-walter"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "thomas-walter-1807",
+   "displayName": "Thomas Walter",
+   "disambiguator": "1807, family tree, LEAD",
+   "givenNames": "Thomas",
+   "surname": "Walter",
+   "sex": "M",
+   "generation": 13,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1807-01-26",
+    "display": "26 January 1807 (family tree)",
+    "place": "Aldenham, Hertfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Thomas Walter (26 January 1807). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Thomas Walter is listed in the Christine Ellis family tree (26 January 1807).[^ellis-tree-people] Born at Aldenham, with a full birth date in the tree, in the years when John Walter's family was growing; Robert Walter was born there on 17 August 1808. The tree list does not name the parents; Thomas is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1572522482"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "john-walter-1771",
+    "elizabeth-walter"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "mary-walter-1810",
+   "displayName": "Mary Walter",
+   "disambiguator": "1810, family tree, LEAD",
+   "givenNames": "Mary",
+   "surname": "Walter",
+   "sex": "F",
+   "generation": 13,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1810-08-18",
+    "display": "18 August 1810 (family tree)",
+    "place": "Aldenham, Hertfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Mary Walter (18 August 1810). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Mary Walter is listed in the Christine Ellis family tree (18 August 1810).[^ellis-tree-people] Born at Aldenham, with a full birth date in the tree, in the years when John Walter's family was growing; Robert Walter was born there on 17 August 1808. The tree list does not name the parents; Mary is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1572522486"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "john-walter-1771",
+    "elizabeth-walter"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "rachel-walter-1812",
+   "displayName": "Rachel Walter",
+   "disambiguator": "1812, family tree, LEAD",
+   "givenNames": "Rachel",
+   "surname": "Walter",
+   "sex": "F",
+   "generation": 13,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1812-08-07",
+    "display": "7 August 1812 (family tree)",
+    "place": "Aldenham, Hertfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Rachel Walter (7 August 1812). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Rachel Walter is listed in the Christine Ellis family tree (7 August 1812).[^ellis-tree-people] Born at Aldenham, with a full birth date in the tree, in the years when John Walter's family was growing; Robert Walter was born there on 17 August 1808. The tree list does not name the parents; Rachel is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1572522491"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "john-walter-1771",
+    "elizabeth-walter"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "henry-albert-stacey-1863",
+   "displayName": "Henry Albert Stacey",
+   "disambiguator": "1863, family tree, LEAD",
+   "givenNames": "Henry Albert",
+   "surname": "Stacey",
+   "sex": "M",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1863",
+    "display": "September quarter 1863 (family tree)",
+    "place": "Watford district",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Henry Albert Stacey (September quarter 1863). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Henry Albert Stacey is listed in the Christine Ellis family tree (September quarter 1863).[^ellis-tree-people] Born in the Watford district or at Aldenham, the places where Henry Stacey and Mary lived while Lucy (born 1865) was growing up. The tree list does not name the parents; Henry is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/659074861"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "henry-stacey",
+    "mary-stacey"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "walter-george-stacey-1867",
+   "displayName": "Walter George Stacey",
+   "disambiguator": "1867, family tree, LEAD",
+   "givenNames": "Walter George",
+   "surname": "Stacey",
+   "sex": "M",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1867-01-26",
+    "display": "26 January 1867 (family tree)",
+    "place": "Watford district",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Walter George Stacey (26 January 1867). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Walter George Stacey is listed in the Christine Ellis family tree (26 January 1867).[^ellis-tree-people] Born in the Watford district or at Aldenham, the places where Henry Stacey and Mary lived while Lucy (born 1865) was growing up. The tree list does not name the parents; Walter is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/659075446"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "henry-stacey",
+    "mary-stacey"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "julia-ann-stacey-1869",
+   "displayName": "Julia Ann Stacey",
+   "disambiguator": "1869, family tree, LEAD",
+   "givenNames": "Julia Ann",
+   "surname": "Stacey",
+   "sex": "F",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1869",
+    "display": "March quarter 1869 (family tree)",
+    "place": "Aldenham, Hertfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Julia Ann Stacey (March quarter 1869). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Julia Ann Stacey is listed in the Christine Ellis family tree (March quarter 1869).[^ellis-tree-people] Born in the Watford district or at Aldenham, the places where Henry Stacey and Mary lived while Lucy (born 1865) was growing up. The tree list does not name the parents; Julia is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/659076028"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "henry-stacey",
+    "mary-stacey"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "william-stacey-1870",
+   "displayName": "William Stacey",
+   "disambiguator": "1870 to 1953, family tree, LEAD",
+   "givenNames": "William",
+   "surname": "Stacey",
+   "sex": "M",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1870",
+    "display": "December quarter 1870 (family tree)",
+    "place": "Aldenham, Hertfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": {
+    "date": "1953-05-27",
+    "display": "27 May 1953, Bushey (family tree)",
+    "place": "Bushey",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified"
+   },
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "William Stacey (December quarter 1870). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "William Stacey is listed in the Christine Ellis family tree (December quarter 1870).[^ellis-tree-people] Born in the Watford district or at Aldenham, the places where Henry Stacey and Mary lived while Lucy (born 1865) was growing up. The tree list does not name the parents; William is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/659076540"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "henry-stacey",
+    "mary-stacey"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "louisa-stacey-1873",
+   "displayName": "Louisa Stacey",
+   "disambiguator": "1873, family tree, LEAD",
+   "givenNames": "Louisa",
+   "surname": "Stacey",
+   "sex": "F",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1873",
+    "display": "June quarter 1873 (family tree)",
+    "place": "Aldenham, Hertfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Louisa Stacey (June quarter 1873). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Louisa Stacey is listed in the Christine Ellis family tree (June quarter 1873).[^ellis-tree-people] Born in the Watford district or at Aldenham, the places where Henry Stacey and Mary lived while Lucy (born 1865) was growing up. The tree list does not name the parents; Louisa is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/659077017"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "henry-stacey",
+    "mary-stacey"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "alfred-james-stacey-1875",
+   "displayName": "Alfred James Stacey",
+   "disambiguator": "1875, family tree, LEAD",
+   "givenNames": "Alfred James",
+   "surname": "Stacey",
+   "sex": "M",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1875",
+    "display": "June quarter 1875 (family tree)",
+    "place": "Aldenham, Hertfordshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Alfred James Stacey (June quarter 1875). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Alfred James Stacey is listed in the Christine Ellis family tree (June quarter 1875).[^ellis-tree-people] Born in the Watford district or at Aldenham, the places where Henry Stacey and Mary lived while Lucy (born 1865) was growing up. The tree list does not name the parents; Alfred is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/659079697"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "henry-stacey",
+    "mary-stacey"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "maria-stacey-1839",
+   "displayName": "Maria Stacey",
+   "disambiguator": "1839, family tree, LEAD",
+   "givenNames": "Maria",
+   "surname": "Stacey",
+   "sex": "F",
+   "generation": 14,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1839",
+    "display": "about 1839 (family tree)",
+    "place": "Denham, Buckinghamshire",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Maria Stacey (about 1839). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Maria Stacey is listed in the Christine Ellis family tree (about 1839).[^ellis-tree-people] Born at Denham, where Henry Stacey (born 1834) was also born. The tree list does not name the parents; Maria is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/728776093"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "Andrews, Stacey and Walter",
+     "url": "andrews-roots.html"
+    }
+   ],
+   "parents": [
+    "henry-stacey-elder",
+    "ann-stacey"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "amelia-jane-cousins-1858",
+   "displayName": "Amelia Jane Cousins",
+   "disambiguator": "1858, family tree, LEAD",
+   "givenNames": "Amelia Jane",
+   "surname": "Cousins",
+   "sex": "F",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1858-01-24",
+    "display": "24 January 1858 (family tree)",
+    "place": "Hackney, Middlesex",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Amelia Jane Cousins (24 January 1858). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Amelia Jane Cousins is listed in the Christine Ellis family tree (24 January 1858).[^ellis-tree-people] Born at Hackney or Stepney, where William F Cousins (born at Hackney in 1850) grew up. The tree list does not name the parents; Amelia is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/890078244"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "The Cousins family and Auntie May",
+     "url": "cousins.html"
+    }
+   ],
+   "parents": [
+    "william-cousins-elder",
+    "elizabeth-cousins"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "edward-cousins-1860",
+   "displayName": "Edward Cousins",
+   "disambiguator": "1860, family tree, LEAD",
+   "givenNames": "Edward",
+   "surname": "Cousins",
+   "sex": "M",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1860",
+    "display": "March quarter 1860 (family tree)",
+    "place": "Stepney, Middlesex",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Edward Cousins (March quarter 1860). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Edward Cousins is listed in the Christine Ellis family tree (March quarter 1860).[^ellis-tree-people] Born at Hackney or Stepney, where William F Cousins (born at Hackney in 1850) grew up. The tree list does not name the parents; Edward is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/825029419"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "The Cousins family and Auntie May",
+     "url": "cousins.html"
+    }
+   ],
+   "parents": [
+    "william-cousins-elder",
+    "elizabeth-cousins"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "sophia-cousins-1862",
+   "displayName": "Sophia Cousins",
+   "disambiguator": "1862, family tree, LEAD",
+   "givenNames": "Sophia",
+   "surname": "Cousins",
+   "sex": "F",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1862",
+    "display": "about 1862 (family tree)",
+    "place": "Stepney, Middlesex",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Sophia Cousins (about 1862). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Sophia Cousins is listed in the Christine Ellis family tree (about 1862).[^ellis-tree-people] Born at Hackney or Stepney, where William F Cousins (born at Hackney in 1850) grew up. The tree list does not name the parents; Sophia is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/890135507"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "The Cousins family and Auntie May",
+     "url": "cousins.html"
+    }
+   ],
+   "parents": [
+    "william-cousins-elder",
+    "elizabeth-cousins"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
+  },
+  {
+   "id": "annie-cousins-1867",
+   "displayName": "Annie Cousins",
+   "disambiguator": "1867, family tree, LEAD",
+   "givenNames": "Annie",
+   "surname": "Cousins",
+   "sex": "F",
+   "generation": 15,
+   "nameVariants": [],
+   "confidence": "unverified",
+   "birth": {
+    "date": "1867",
+    "display": "about 1867 (family tree)",
+    "place": "Stepney, Middlesex",
+    "sourceIds": [
+     "ellis-tree-people"
+    ],
+    "confidence": "unverified",
+    "dateQualifier": "about"
+   },
+   "death": null,
+   "residences": [],
+   "occupations": [],
+   "immigration": null,
+   "cardPlace": null,
+   "summary": "Annie Cousins (about 1867). In the family tree; the parents are worked out from dates and places, not stated.",
+   "story": "Annie Cousins is listed in the Christine Ellis family tree (about 1867).[^ellis-tree-people] Born at Hackney or Stepney, where William F Cousins (born at Hackney in 1850) grew up. The tree list does not name the parents; Annie is placed here because of the dates and the place. That link is POSSIBLE only, and it is drawn as a dashed line until a baptism or birth record names the parents.",
+   "timeline": [],
+   "facts": [],
+   "media": [],
+   "openQuestions": [
+    {
+     "question": "Who were the parents, and which record shows this?",
+     "record": "The baptism or birth registration, and the person page on Ancestry: https://www.ancestry.com/family-tree/person/tree/14741613/person/1086417781"
+    }
+   ],
+   "relatedPages": [
+    {
+     "title": "The Cousins family and Auntie May",
+     "url": "cousins.html"
+    }
+   ],
+   "parents": [
+    "william-cousins-elder",
+    "elizabeth-cousins"
+   ],
+   "children": [],
+   "spouses": [],
+   "isDirectLine": false,
+   "photo": null,
+   "portrait": null,
+   "isLiving": false,
+   "order": 2,
+   "burial": null,
+   "voyages": [],
+   "parentLinkConfidence": "unverified"
   }
  ]
 }

@@ -72,15 +72,45 @@
     {
       "href": "branches.html",
       "label": "Branches",
-      "match": [
-        "falcke.html",
-        "reg-sisters.html",
-        "bennett.html",
-        "andrews-roots.html",
-        "cousins.html",
-        "quarry.html"
-      ],
-      "label_de": "Zweige"
+      "label_de": "Zweige",
+      "section": "branches",
+      "overview": true
+    },
+    {
+      "href": "falcke.html",
+      "label": "Falcke and FitzMaurice",
+      "label_de": "Falcke und FitzMaurice",
+      "section": "branches"
+    },
+    {
+      "href": "reg-sisters.html",
+      "label": "Reg's brother and sisters",
+      "label_de": "Regs Bruder und Schwestern",
+      "section": "branches"
+    },
+    {
+      "href": "bennett.html",
+      "label": "The Bennetts of Bodmin",
+      "label_de": "Die Bennetts aus Bodmin",
+      "section": "branches"
+    },
+    {
+      "href": "andrews-roots.html",
+      "label": "Andrews, Stacey and Walter",
+      "label_de": "Andrews, Stacey und Walter",
+      "section": "branches"
+    },
+    {
+      "href": "cousins.html",
+      "label": "The Cousins family",
+      "label_de": "Die Familie Cousins",
+      "section": "branches"
+    },
+    {
+      "href": "quarry.html",
+      "label": "The Cliffe Hill quarry",
+      "label_de": "Der Steinbruch Cliffe Hill",
+      "section": "branches"
     },
     {
       "comment": "Family Crest is switched off for now. Restore this link to bring it back: <a href=\"family-crest.html\">Family Crest</a>"
@@ -88,12 +118,14 @@
     {
       "href": "ron-egypt.html",
       "label": "Ron in WWII",
-      "label_de": "Ron im Zweiten Weltkrieg"
+      "label_de": "Ron im Zweiten Weltkrieg",
+      "section": "stories"
     },
     {
       "href": "wedding.html",
       "label": "Wedding",
-      "label_de": "Hochzeit"
+      "label_de": "Hochzeit",
+      "section": "stories"
     },
     {
       "href": "sources.html",
@@ -667,5 +699,8 @@
     "lead_de": "Sagen Sie, wer Sie sind, und der Stammbaum öffnet sich von Ihrem Platz in den Familien FitzMaurice und Andrews.",
     "skipLabel": "Just looking",
     "skipLabel_de": "Ich schaue nur"
+  },
+  "media": {
+    "viewer": true
   }
 }

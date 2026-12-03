@@ -1,1184 +1,1889 @@
 {
- "discoveries": [
-  {
-   "id": "royal-kalendar-1841-john-junior-clerk",
-   "personIds": [
-    "john-fitzmaurice"
-   ],
-   "found": "2026-11-26",
-   "headline": "The 1841 Royal Kalendar, printed page 212, lists John Fitzmaurice as a Junior Clerk under the Surveyor General, between Hy. King and Anty. Harvey.",
-   "findType": "record",
-   "foundBy": "Stuart - Genealogy British Family",
-   "source": {
-    "text": "The Royal Kalendar, 1841, printed page 212, Internet Archive identifier royal-kalendar-1841",
-    "url": "https://archive.org/details/royal-kalendar-1841/page/212/mode/1up"
-   },
-   "confidence": "confirmed",
-   "image": "images/records/notebook/1841-royal-kalendar-p212-john-fitzmaurice-junior-clerk-zoom.jpg",
-   "imageAlt": "1841 Royal Kalendar, printed page 212, Junior Clerks under the Surveyor General, with the name John Fitzmaurice boxed",
-   "changeNote": "The 1841 appearance had been read only from the scanned text. The page image confirms it.",
-   "headline_de": "Der Royal Kalendar von 1841, gedruckte Seite 212, führt John Fitzmaurice als Junior Clerk unter dem Surveyor General auf, zwischen Hy. King und Anty. Harvey.",
-   "changeNote_de": "Die Nennung von 1841 war nur aus dem gescannten Text gelesen worden. Das Seitenbild bestätigt sie.",
-   "imageAlt_de": "Royal Kalendar von 1841, gedruckte Seite 212, Junior Clerks unter dem Surveyor General, mit dem Namen John Fitzmaurice eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "id": "freebmd-john-fitzmaurice-deaths-1841-1842-none",
-   "personIds": [
-    "john-fitzmaurice"
-   ],
-   "found": "2026-11-26",
-   "headline": "The GRO death index on FreeBMD has no John Fitzmaurice death registered in 1841 or 1842.",
-   "findType": "record",
-   "foundBy": "Stuart - Genealogy British Family",
-   "source": {
-    "text": "FreeBMD transcription of the GRO death index, searched 26 November 2026",
-    "url": "https://www.freebmd.org.uk/cgi/search.pl"
-   },
-   "confidence": "confirmed",
-   "changeNote": "Those are the years in which he left the Surveyor General clerk list, between the 1841 and 1842 Royal Kalendars.",
-   "headline_de": "Der GRO-Sterbeindex auf FreeBMD verzeichnet keinen Tod eines John Fitzmaurice in den Jahren 1841 oder 1842.",
-   "changeNote_de": "Das sind die Jahre, in denen er von der Schreiberliste des Surveyor General verschwand, zwischen den Royal Kalendars von 1841 und 1842.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "id": "freebmd-john-fitzmaurice-death-bloomsbury-1840",
-   "personIds": [
-    "john-fitzmaurice"
-   ],
-   "found": "2026-11-26",
-   "headline": "A John Fitzmaurice death was registered in the December quarter of 1840 at Bloomsbury, volume 1, page 74. No age is in the index.",
-   "findType": "record",
-   "foundBy": "Stuart - Genealogy British Family",
-   "source": {
-    "text": "FreeBMD, Deaths December quarter 1840, Fitzmaurice, John, Bloomsbury 1 74",
-    "url": "https://www.freebmd.org.uk/cgi/search.pl"
-   },
-   "confidence": "unverified",
-   "changeNote": "This may be John the Ordnance clerk if the 1841 Kalendar was compiled before December 1840. It is not proved.",
-   "headline_de": "Ein Tod von John Fitzmaurice wurde im Dezemberquartal 1840 in Bloomsbury registriert, volume 1, page 74. Im Index steht kein Alter.",
-   "changeNote_de": "Das könnte John, der Schreiber des Ordnance, sein, wenn der Kalendar von 1841 vor Dezember 1840 zusammengestellt wurde. Bewiesen ist es nicht.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "id": "watsons-almanack-1830-dublin-ordnance-no-fitzmaurice",
-   "found": "2026-11-26",
-   "headline": "The 1830 Dublin Ordnance Civil Branch clerk lists at Lower Castle Yard, printed pages 109 and 110 of Watson's Almanack, name no Fitzmaurice.",
-   "findType": "record",
-   "foundBy": "Stuart - Genealogy British Family",
-   "source": {
-    "text": "Watson's Gentleman's and Citizen's Almanack, 1830, printed pages 109 and 110, Internet Archive identifier gentlemanscitize00wats_0",
-    "url": "https://archive.org/details/gentlemanscitize00wats_0/page/109/mode/1up"
-   },
-   "confidence": "confirmed",
-   "image": "images/records/notebook/1830-watsons-almanack-p109-ordnance-civil-branch-dublin.jpg",
-   "imageAlt": "1830 Watson's Almanack, printed page 109, the heading Ordnance, Civil Branch, Office, Lower Castle Yard, boxed",
-   "changeNote": "Robert Thomas still married in 1833 as of the Ordnance Office, Dublin. He is not in this 1830 clerk list.",
-   "headline_de": "Die Schreiberlisten der Civil Branch des Dubliner Ordnance in Lower Castle Yard, gedruckte Seiten 109 und 110 von Watson's Almanack von 1830, nennen keinen Fitzmaurice.",
-   "changeNote_de": "Robert Thomas heiratete 1833 noch als vom Ordnance Office, Dublin. In dieser Schreiberliste von 1830 steht er nicht.",
-   "imageAlt_de": "Watson's Almanack von 1830, gedruckte Seite 109, die Überschrift Ordnance, Civil Branch, Office, Lower Castle Yard, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "id": "watsons-almanack-1832-dublin-ordnance-no-fitzmaurice",
-   "found": "2026-11-27",
-   "headline": "The 1832 Watson's Almanack, printed page 110, lists the Dublin Ordnance Civil Branch clerks at Lower Castle Yard and names no Fitzmaurice.",
-   "findType": "record",
-   "foundBy": "Stuart - Genealogy British Family",
-   "source": {
-    "text": "Watson's Gentleman's and Citizen's Almanack, 1832, printed page 110, Internet Archive identifier gentlemanscitize00wats_1",
-    "url": "https://archive.org/details/gentlemanscitize00wats_1/page/110/mode/1up"
-   },
-   "confidence": "confirmed",
-   "image": "images/records/notebook/1832-watsons-almanack-p110-ordnance-civil-branch-dublin.jpg",
-   "imageAlt": "1832 Watson's Almanack, printed page 110, the heading Ordnance, Civil Branch, Office, Lower Castle Yard, boxed",
-   "changeNote": "This is two years later than the 1830 lists already on the site, and still before Robert Thomas married in October 1833 as of the Ordnance Office, Dublin. F. A. Jennings is still on the list.",
-   "headline_de": "Watson's Almanack von 1832, gedruckte Seite 110, führt die Schreiber der Civil Branch des Dubliner Ordnance in Lower Castle Yard auf und nennt keinen Fitzmaurice.",
-   "changeNote_de": "Das ist zwei Jahre später als die Listen von 1830, die schon auf der Website stehen, und noch vor der Heirat von Robert Thomas im Oktober 1833 als vom Ordnance Office, Dublin. F. A. Jennings steht noch auf der Liste.",
-   "imageAlt_de": "Watson's Almanack von 1832, gedruckte Seite 110, die Überschrift Ordnance, Civil Branch, Office, Lower Castle Yard, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "id": "sun-fire-1830-john-fitzmaurice-holmes-street",
-   "personIds": [
-    "john-fitzmaurice"
-   ],
-   "found": "2026-11-27",
-   "headline": "A Sun Fire Office catalogue entry dated 25 November 1830 names John Fitzmaurice, gentleman, of 33 Holmes Street, Charles Street, Commercial Road.",
-   "findType": "record",
-   "foundBy": "Stuart - Genealogy British Family",
-   "source": {
-    "text": "The London Archives, Sun Fire Office policy register, MS 11936/524/1115343, catalogue entry only, not digitised",
-    "url": "https://discovery.nationalarchives.gov.uk/details/r/c2fe7445-9505-441e-9c4a-41b7b58b7fba"
-   },
-   "confidence": "unverified",
-   "changeNote": "The original policy book has not been seen. The address fits the Mile End and Whitechapel area where John's children were baptised. Identification with the Ordnance clerk is probable, not proved.",
-   "headline_de": "Ein Katalogeintrag der Sun Fire Office vom 25. November 1830 nennt John Fitzmaurice, Gentleman, von 33 Holmes Street, Charles Street, Commercial Road.",
-   "changeNote_de": "Das ursprüngliche Policenbuch ist nicht eingesehen worden. Die Adresse passt zum Gebiet von Mile End und Whitechapel, wo Johns Kinder getauft wurden. Die Gleichsetzung mit dem Schreiber des Ordnance ist wahrscheinlich, nicht bewiesen.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "id": "sun-fire-1834-john-fitzmaurice-old-mint",
-   "personIds": [
-    "john-fitzmaurice"
-   ],
-   "found": "2026-11-27",
-   "headline": "A Sun Fire Office catalogue entry dated 21 January 1834 names John Fitzmaurice, gentleman, of 27 Old Mint, opposite the Irish Barracks, Tower Hill.",
-   "findType": "record",
-   "foundBy": "Stuart - Genealogy British Family",
-   "source": {
-    "text": "The London Archives, Sun Fire Office policy register, MS 11936/536/1168890, catalogue entry only, not digitised",
-    "url": "https://discovery.nationalarchives.gov.uk/details/r/48737f0c-89c0-4f91-9544-1bbe8735a5c4"
-   },
-   "confidence": "unverified",
-   "changeNote": "The original policy book has not been seen. Tower Hill stands next to the Board of Ordnance at the Tower, where John was a clerk. Identification with him is probable, not proved.",
-   "headline_de": "Ein Katalogeintrag der Sun Fire Office vom 21. Januar 1834 nennt John Fitzmaurice, Gentleman, von 27 Old Mint, gegenüber den Irish Barracks, Tower Hill.",
-   "changeNote_de": "Das ursprüngliche Policenbuch ist nicht eingesehen worden. Tower Hill liegt neben dem Board of Ordnance am Tower, wo John Schreiber war. Die Gleichsetzung mit ihm ist wahrscheinlich, nicht bewiesen.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "id": "baptism-1904-baron-reginald-ascension-balham-hill",
-   "personIds": [
-    "reg-fitzmaurice",
-    "edward-dixon-fitzmaurice",
-    "edith-madeleine-fitzmaurice"
-   ],
-   "found": "2026-11-27",
-   "headline": "The 1904 baptism register of the Ascension, Balham Hill, names Baron Reginald as the son of Edward Dixon and Edith Madeline Fitzmaurice, of 29 Cathles Road.",
-   "findType": "record",
-   "foundBy": "Stuart - Genealogy British Family",
-   "source": {
-    "text": "Parish of the Ascension, Balham Hill, baptism register, page 76, entry 604, 21 August 1904. Ancestry collection 1558, image 101 of 270.",
-    "url": "https://www.ancestry.com/imageviewer/collections/1558/images/31280_199311-00215"
-   },
-   "confidence": "confirmed",
-   "image": "images/records/notebook/1904-08-21-baptism-baron-reginald-fitzmaurice-ascension-balham-hill-entry604-full-page.jpg",
-   "imageAlt": "Baptism register of the Ascension, Balham Hill, page 76, image 101 of 270, entry 604 Baron Reginald Fitzmaurice boxed",
-   "changeNote": "The father is described as a civil engineer. No date of birth is written. With the 1911 census, this raises the link from Edward Dixon to Reg from probable to fact.",
-   "headline_de": "Das Taufregister der Ascension, Balham Hill, von 1904 nennt Baron Reginald als Sohn von Edward Dixon und Edith Madeline Fitzmaurice, von 29 Cathles Road.",
-   "changeNote_de": "Der Vater wird als Bauingenieur bezeichnet. Ein Geburtsdatum ist nicht eingetragen. Zusammen mit der Volkszählung von 1911 stuft dies die Verbindung von Edward Dixon zu Reg von wahrscheinlich auf Tatsache herauf.",
-   "imageAlt_de": "Taufregister der Ascension, Balham Hill, Seite 76, Bild 101 von 270, Eintrag 604 Baron Reginald Fitzmaurice eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "id": "burial-1840-john-fitzmaurice-st-giles-infant",
-   "personIds": [
-    "john-fitzmaurice"
-   ],
-   "found": "2026-11-27",
-   "headline": "A John Fitzmaurice, aged one and a half, was buried at St Giles in the Fields on 15 December 1840, so the December 1840 Bloomsbury death is not the Ordnance clerk.",
-   "findType": "record",
-   "foundBy": "Stuart - Genealogy British Family",
-   "source": {
-    "text": "Bishop's Transcript, burials, St Giles in the Fields, page 138, entry 1098. Ancestry collection 1559, image 358 of 365.",
-    "url": "https://www.ancestry.com/imageviewer/collections/1559/images/32184_218910-00518"
-   },
-   "confidence": "confirmed",
-   "image": "images/records/notebook/1840-12-15-burial-john-fitzmaurice-st-giles-in-the-fields-entry1098-full-page.jpg",
-   "imageAlt": "Burial register of St Giles in the Fields, page 138, image 358 of 365, entry 1098 John Fitzmaurice, aged one and a half, boxed",
-   "changeNote": "St Giles and St George Bloomsbury were in the same registration district, so this infant is almost certainly the December quarter 1840 Bloomsbury entry (C0741). The GRO certificate for that entry is now a weaker suggestion, because the age is already in the burial register.",
-   "headline_de": "Ein John Fitzmaurice, eineinhalb Jahre alt, wurde am 15. Dezember 1840 in St Giles in the Fields begraben; der Bloomsbury-Tod vom Dezember 1840 ist daher nicht der Schreiber des Ordnance.",
-   "changeNote_de": "St Giles und St George Bloomsbury lagen im selben Registrierungsbezirk, daher ist dieser Säugling fast sicher der Eintrag Bloomsbury aus dem Dezemberquartal 1840 (C0741). Die GRO-Urkunde zu diesem Eintrag ist nun ein schwächerer Vorschlag, weil das Alter schon im Beerdigungsregister steht.",
-   "imageAlt_de": "Beerdigungsregister von St Giles in the Fields, Seite 138, Bild 358 von 365, Eintrag 1098 John Fitzmaurice, eineinhalb Jahre alt, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "kelly-1879-jones-fitzmaurice-stone-merchants-tindal-street",
-   "personIds": [
-    "robert-william-fitzmaurice"
-   ],
-   "placeIds": [
-    "tindal-street-ladywood"
-   ],
-   "headline": "Kelly's 1879 Birmingham directory lists Jones and Fitzmaurice, stone merchants, of Tindal Street, Ladywood, and Robert William Fitzmaurice as a stone merchant of that firm.",
-   "findType": "record",
-   "source": {
-    "text": "Kelly's Post Office Directory of Birmingham, 1879, printed pages 150, 320 and 592 (Internet Archive bub_gb_dO8NAAAAQAAJ, scan leaves n175, n345, n617)",
-    "url": "https://archive.org/details/bub_gb_dO8NAAAAQAAJ/page/n617/mode/1up"
-   },
-   "confidence": "probable",
-   "image": "images/records/notebook/1879-kelly-birmingham-p592-stone-merchants-jones-and-fitzmaurice.jpg",
-   "imageAlt": "Kelly's 1879 Birmingham directory, page 592, Stone merchants, with Jones and Fitzmaurice, Tindal Street, Ladywood boxed",
-   "changeNote": "The entries had been read only from the scanned text (C0745). The page images confirm them; that this Robert William is our ancestor is probable.",
-   "headline_de": "Kellys Verzeichnis von Birmingham von 1879 führt Jones and Fitzmaurice, Steinhändler, von Tindal Street, Ladywood, auf, und Robert William Fitzmaurice als Steinhändler dieser Firma.",
-   "changeNote_de": "Die Einträge waren nur aus dem gescannten Text gelesen worden (C0745). Die Seitenbilder bestätigen sie; dass dieser Robert William unser Vorfahr ist, ist wahrscheinlich.",
-   "imageAlt_de": "Kellys Verzeichnis von Birmingham von 1879, Seite 592, Stone merchants, mit Jones and Fitzmaurice, Tindal Street, Ladywood, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "kelly-1879-robert-william-fitzmaurice-norlands-erdington",
-   "personIds": [
-    "robert-william-fitzmaurice"
-   ],
-   "placeIds": [
-    "erdington"
-   ],
-   "headline": "The same 1879 directory lists Robert William Fitzmaurice among the private residents of Erdington, at a house called Norlands.",
-   "findType": "record",
-   "source": {
-    "text": "Kelly's Post Office Directory of Birmingham, 1879, printed page 174, Erdington, private residents (scan leaf n199)",
-    "url": "https://archive.org/details/bub_gb_dO8NAAAAQAAJ/page/n199/mode/1up"
-   },
-   "confidence": "probable",
-   "image": "images/records/notebook/1879-kelly-birmingham-p174-erdington-robert-william-fitzmaurice-norlands.jpg",
-   "imageAlt": "Kelly's 1879 Birmingham directory, page 174, Erdington private residents, with Fitzmaurice Robert William, Norlands boxed",
-   "changeNote": "A new home for Robert William between the 1871 and 1881 censuses. His widow Fanny Mary later died at Erdington, in 1917.",
-   "headline_de": "Dasselbe Verzeichnis von 1879 führt Robert William Fitzmaurice unter den privaten Einwohnern von Erdington auf, in einem Haus namens Norlands.",
-   "changeNote_de": "Ein neues Zuhause für Robert William zwischen den Volkszählungen von 1871 und 1881. Seine Witwe Fanny Mary starb später, 1917, in Erdington.",
-   "imageAlt_de": "Kellys Verzeichnis von Birmingham von 1879, Seite 174, Erdington private residents, mit Fitzmaurice Robert William, Norlands, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "cliffe-hill-quarry-jones-and-fitzmaurice-1870s",
-   "personIds": [
-    "robert-william-fitzmaurice"
-   ],
-   "placeIds": [
-    "old-cliffe-hill-quarry-markfield"
-   ],
-   "headline": "Published histories of the Cliffe Hill granite quarry at Markfield, Leicestershire, say it was first worked in the 1870s by Jones and Fitzmaurice of Birmingham, who stopped in 1881.",
-   "findType": "connection",
-   "source": {
-    "text": "MQP, The History of Cliffe Hill (time line); Annette McGrath, The Rock Quarries of Charnwood Forest, Mercian Geologist 16 (4), page 253",
-    "url": "https://www.mqp.co.uk/en/about/history"
-   },
-   "confidence": "probable",
-   "image": "photos/quarry/cliffe-hill-granite-quarry-about-1940s-commons.jpg",
-   "imageAlt": "Cliffe Hill Granite Quarry, about 1940 to 1948 (Wikimedia Commons, public domain)",
-   "changeNote": "The Fitzmaurice partner was probably Robert William, the stone merchant of Jones and Fitzmaurice in 1879.",
-   "headline_de": "Veröffentlichte Geschichten des Granitsteinbruchs Cliffe Hill in Markfield, Leicestershire, sagen, er sei in den 1870er Jahren zuerst von Jones and Fitzmaurice aus Birmingham betrieben worden, die 1881 aufhörten.",
-   "changeNote_de": "Der Teilhaber Fitzmaurice war wahrscheinlich Robert William, der Steinhändler der Firma Jones and Fitzmaurice im Jahr 1879.",
-   "imageAlt_de": "Cliffe Hill Granite Quarry, etwa 1940 bis 1948 (Wikimedia Commons, gemeinfrei)",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "cliffe-hill-quarry-john-rupert-1891",
-   "personIds": [
-    "john-rupert-fitzmaurice",
-    "robert-william-fitzmaurice"
-   ],
-   "placeIds": [
-    "old-cliffe-hill-quarry-markfield"
-   ],
-   "headline": "John Rupert FitzMaurice acquired the Cliffe Hill quarry from his father on 9 May 1891 and reopened it, with Peter Preston as manager.",
-   "findType": "connection",
-   "source": {
-    "text": "Annette McGrath, The Rock Quarries of Charnwood Forest, Mercian Geologist 16 (4), page 253, citing M. H. Billington, Cliffe Hill Mineral Railway (1974); MQP, The History of Cliffe Hill",
-    "url": "https://www.emgs.org.uk/uploads/1/4/9/1/149143154/mg16_4_2007_241_mcgrath_the_rock_quarries_of_charnwood_forest_1.pdf"
-   },
-   "confidence": "probable",
-   "changeNote": "Explains why John Rupert was a quarry owner when he proved his father's will in 1895.",
-   "headline_de": "John Rupert FitzMaurice erwarb den Steinbruch Cliffe Hill am 9. Mai 1891 von seinem Vater und eröffnete ihn wieder, mit Peter Preston als Betriebsleiter.",
-   "changeNote_de": "Erklärt, warum John Rupert Steinbruchbesitzer war, als er 1895 das Testament seines Vaters bestätigte.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "cliffe-hill-granite-company-1894",
-   "personIds": [
-    "john-rupert-fitzmaurice"
-   ],
-   "placeIds": [
-    "old-cliffe-hill-quarry-markfield"
-   ],
-   "headline": "The Cliffe Hill Granite Company Ltd, of Cliffe Hill, Markfield, was registered on 1 November 1894.",
-   "findType": "record",
-   "source": {
-    "text": "Grace's Guide, Cliffe Hill Granite Co, citing The Stock Exchange Year Book 1908; McGrath 2007, page 253",
-    "url": "https://www.gracesguide.co.uk/Cliffe_Hill_Granite_Co"
-   },
-   "confidence": "confirmed",
-   "changeNote": "Two independent published sources give the same date.",
-   "headline_de": "Die Cliffe Hill Granite Company Ltd von Cliffe Hill, Markfield, wurde am 1. November 1894 eingetragen.",
-   "changeNote_de": "Zwei voneinander unabhängige veröffentlichte Quellen nennen dasselbe Datum.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "cliffe-hill-freehold-1935-and-founder-death-1949",
-   "personIds": [
-    "john-rupert-fitzmaurice"
-   ],
-   "placeIds": [
-    "old-cliffe-hill-quarry-markfield"
-   ],
-   "headline": "The Cliffe Hill Granite Company bought the freehold of the quarry from its founder, J. R. Fitzmaurice, in 1935, and the company history records his death in 1949.",
-   "findType": "record",
-   "source": {
-    "text": "MQP, The History of Cliffe Hill, time line entries for 1935 and 1949",
-    "url": "https://www.mqp.co.uk/en/about/history"
-   },
-   "confidence": "probable",
-   "changeNote": "The 1949 death agrees with the GRO index and probate calendar already on the site (died 21 September 1949, Leicester).",
-   "headline_de": "Die Cliffe Hill Granite Company kaufte 1935 das Grundeigentum des Steinbruchs von ihrem Gründer J. R. Fitzmaurice, und die Firmengeschichte verzeichnet seinen Tod 1949.",
-   "changeNote_de": "Der Tod 1949 stimmt mit dem GRO-Index und dem Nachlasskalender überein, die schon auf der Website stehen (gestorben am 21. September 1949, Leicester).",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "cliffe-hill-quarry-today",
-   "personIds": [
-    "john-rupert-fitzmaurice"
-   ],
-   "placeIds": [
-    "old-cliffe-hill-quarry-markfield"
-   ],
-   "headline": "Cliffe Hill is still a working quarry: Tarmac bought the company in 1965, and today MQP produces up to 4.5 million tonnes of granite aggregate a year there.",
-   "findType": "place",
-   "source": {
-    "text": "MQP, Cliffe Hill Quarry and Asphalt Plant; MQP, The History of Cliffe Hill; Leicestershire and Rutland HER MLE21759",
-    "url": "https://www.mqp.co.uk/en/locations/cliffe-hill-quarry-and-asphalt-plant"
-   },
-   "confidence": "probable",
-   "changeNote": "Answers what became of the family business.",
-   "headline_de": "Cliffe Hill ist noch ein arbeitender Steinbruch: Tarmac kaufte das Unternehmen 1965, und MQP fördert dort heute bis zu 4,5 Millionen Tonnen Granit-Zuschlagstoff im Jahr.",
-   "changeNote_de": "Beantwortet, was aus dem Familienunternehmen wurde.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "cliffe-hill-granite-lorry-photographs-delcampe",
-   "personIds": [
-    "john-rupert-fitzmaurice"
-   ],
-   "placeIds": [
-    "old-cliffe-hill-quarry-markfield"
-   ],
-   "headline": "Original photographs of Cliffe Hill Granite Co. Ltd lorries and the quarry, by Leicester photographers, were found for sale on Delcampe.",
-   "findType": "photo",
-   "source": {
-    "text": "Delcampe listings 2519731289, 2563308122 and 2563273214, seen 27 November 2026 (nothing bought)",
-    "url": "https://www.delcampe.net/en_GB/collectables/photography/photographs/photographs-originals/places/4-photos-r-jordan-leicester-ansicht-leicester-lastwagen-morris-steinbruch-cliffe-hill-granite-co-ltd-lkw-2519731289.html"
-   },
-   "confidence": "probable",
-   "changeNote": "The company name on the lorries is certain; that it is the family firm is probable. No family member is shown.",
-   "headline_de": "Originalfotos von Lastwagen der Cliffe Hill Granite Co. Ltd und vom Steinbruch, von Fotografen aus Leicester, wurden bei Delcampe zum Verkauf gefunden.",
-   "changeNote_de": "Der Firmenname auf den Lastwagen ist sicher; dass es die Familienfirma ist, ist wahrscheinlich. Kein Familienmitglied ist abgebildet.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "holmes-street-renamed-exmouth-street",
-   "personIds": [
-    "john-fitzmaurice"
-   ],
-   "placeIds": [
-    "holmes-street-commercial-road"
-   ],
-   "headline": "Holmes Street, off Commercial Road, where John FitzMaurice probably insured a house in 1830, was renamed Exmouth Street in 1867 and has since gone.",
-   "findType": "place",
-   "source": {
-    "text": "The Underground Map, Exmouth Street, E1",
-    "url": "http://www.theundergroundmap.com/article.html?id=100780"
-   },
-   "confidence": "probable",
-   "changeNote": "Lets the 1830 address go on the map as an area circle.",
-   "headline_de": "Holmes Street, eine Seitenstraße der Commercial Road, wo John FitzMaurice 1830 wahrscheinlich ein Haus versicherte, wurde 1867 in Exmouth Street umbenannt und ist seither verschwunden.",
-   "changeNote_de": "So lässt sich die Adresse von 1830 als Gebietskreis auf die Karte setzen.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "old-mint-opposite-irish-barracks-inside-tower",
-   "personIds": [
-    "john-fitzmaurice"
-   ],
-   "placeIds": [
-    "old-mint-tower-of-london"
-   ],
-   "headline": "The Irish Barracks stood in the old Mint inside the Tower of London, so John FitzMaurice's 1834 house at 27 Old Mint was probably within the Tower walls.",
-   "findType": "place",
-   "source": {
-    "text": "Historic England research record, Irish Barracks, Tower of London (1109413)",
-    "url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/24e55d64-a222-49e9-b315-610d4fc0c183"
-   },
-   "confidence": "probable",
-   "changeNote": "Puts the clerk's 1834 home a few steps from the Ordnance offices where he worked.",
-   "headline_de": "Die Irish Barracks standen in der alten Mint innerhalb des Tower of London, daher lag das Haus von John FitzMaurice von 1834, 27 Old Mint, wahrscheinlich innerhalb der Mauern des Tower.",
-   "changeNote_de": "Setzt das Zuhause des Schreibers von 1834 wenige Schritte von den Ordnance-Büros entfernt, in denen er arbeitete.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-son-of-john-rupert",
-   "personIds": [
-    "john-herbert-fitzmaurice",
-    "john-rupert-fitzmaurice",
-    "isabel-bennion"
-   ],
-   "placeIds": [],
-   "headline": "John Rupert FitzMaurice had a son, John Herbert, born at Leicester in 1898, whose mother was Isabel Bennion.",
-   "findType": "person",
-   "source": {
-    "text": "Oadby Remembers, J.H. Fitzmaurice; Isabel Fitzmaurice gravestone, Sutton Coldfield; FreeBMD indexes",
-    "url": "https://www.oadbyremembers.org.uk/roll-of-honour/j-h-fitzmaurice/"
-   },
-   "confidence": "probable",
-   "changeNote": "Adds a new branch: Reg FitzMaurice's first cousin, who died in the First World War.",
-   "headline_de": "John Rupert FitzMaurice hatte einen Sohn, John Herbert, 1898 in Leicester geboren, dessen Mutter Isabel Bennion war.",
-   "changeNote_de": "Ergänzt einen neuen Zweig: den Cousin ersten Grades von Reg FitzMaurice, der im Ersten Weltkrieg starb.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-birth-1898",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [
-    "leicester"
-   ],
-   "headline": "John Herbert FitzMaurice's birth was registered at Leicester in the summer of 1898.",
-   "findType": "record",
-   "source": {
-    "text": "FreeBMD, births, September quarter 1898, Leicester 7a 277",
-    "url": "https://www.freebmd.org.uk/cgi/search.pl"
-   },
-   "confidence": "confirmed",
-   "changeNote": "The index entry for the birth.",
-   "headline_de": "Die Geburt von John Herbert FitzMaurice wurde im Sommer 1898 in Leicester registriert.",
-   "changeNote_de": "Der Indexeintrag zur Geburt.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-baptism-weeford",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [
-    "st-marys-weeford"
-   ],
-   "headline": "John Herbert FitzMaurice was probably baptised at St Mary's, Weeford, Staffordshire, on 9 August 1898.",
-   "findType": "record",
-   "source": {
-    "text": "Oadby Remembers, J.H. Fitzmaurice",
-    "url": "https://www.oadbyremembers.org.uk/roll-of-honour/j-h-fitzmaurice/"
-   },
-   "confidence": "probable",
-   "changeNote": "A new church for the map; the register has not been seen.",
-   "headline_de": "John Herbert FitzMaurice wurde wahrscheinlich am 9. August 1898 in St Mary's, Weeford, Staffordshire, getauft.",
-   "changeNote_de": "Eine neue Kirche für die Karte; das Register ist nicht eingesehen worden.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-commissioned-1917",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "The London Gazette of 20 November 1917 names John Herbert Fitzmaurice as a cadet made a temporary second lieutenant in the Shropshire Light Infantry on 31 October 1917.",
-   "findType": "record",
-   "source": {
-    "text": "London Gazette, Supplement 30390, page 11990",
-    "url": "https://www.thegazette.co.uk/London/issue/30390/supplement/11990"
-   },
-   "confidence": "confirmed",
-   "changeNote": "His commission, read from the Gazette page and boxed.",
-   "image": "images/records/notebook/1917-london-gazette-30390-p11990-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "London Gazette, 20 November 1917, with the line Shrops. L.I., John Herbert Fitzmaurice, boxed",
-   "headline_de": "Die London Gazette vom 20. November 1917 nennt John Herbert Fitzmaurice als Kadetten, der am 31. Oktober 1917 zum temporary Second Lieutenant in der Shropshire Light Infantry ernannt wurde.",
-   "changeNote_de": "Seine Ernennung, von der Gazette-Seite gelesen und eingerahmt.",
-   "imageAlt_de": "London Gazette, 20. November 1917, mit der Zeile Shrops. L.I., John Herbert Fitzmaurice, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-service-battalion-1918",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "The London Gazette of 7 February 1918 transfers 2nd Lt J. H. FitzMaurice to a service battalion of the Shropshire Light Infantry from 31 October 1917.",
-   "findType": "record",
-   "source": {
-    "text": "London Gazette, Supplement 30513, page 1794",
-    "url": "https://www.thegazette.co.uk/London/issue/30513/supplement/1794"
-   },
-   "confidence": "confirmed",
-   "changeNote": "Explains why he served with the 6th (Service) Battalion.",
-   "image": "images/records/notebook/1918-london-gazette-30513-p1794-j-h-fitzmaurice.jpg",
-   "imageAlt": "London Gazette, 7 February 1918, with the line J. H. FitzMaurice boxed under Shrops. L.I.",
-   "headline_de": "Die London Gazette vom 7. Februar 1918 versetzt 2nd Lt J. H. FitzMaurice ab dem 31. Oktober 1917 zu einem Service Battalion der Shropshire Light Infantry.",
-   "changeNote_de": "Erklärt, warum er beim 6th (Service) Battalion diente.",
-   "imageAlt_de": "London Gazette, 7. Februar 1918, mit der Zeile J. H. FitzMaurice eingerahmt unter Shrops. L.I.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-killed-1918",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [
-    "st-quentin-front-1918"
-   ],
-   "headline": "Second Lieutenant John Herbert FitzMaurice, 6th King's Shropshire Light Infantry, was reported missing near St Quentin on 25 March 1918, aged 19, and is named on the Pozieres Memorial.",
-   "findType": "record",
-   "source": {
-    "text": "Commonwealth War Graves Commission death register (Fold3 copy); IWM War Memorials Register 68733",
-    "url": "https://www.fold3.com/record/746425917/fitzmaurice-john-herbert-uk-wwi-wwii-commonwealth-war-graves-commission-death-registers"
-   },
-   "confidence": "confirmed",
-   "changeNote": "The family's loss in the German spring offensive of 1918.",
-   "headline_de": "Second Lieutenant John Herbert FitzMaurice, 6th King's Shropshire Light Infantry, wurde am 25. März 1918 im Alter von 19 Jahren nahe St Quentin als vermisst gemeldet und ist auf dem Pozieres Memorial genannt.",
-   "changeNote_de": "Der Verlust der Familie in der deutschen Frühjahrsoffensive von 1918.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-death-date-conflict",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "One copy of the IWM Lives page gives 24 March 1918 for John Herbert's death; the war graves record and the other sources give 25 March, which the site uses.",
-   "findType": "correction",
-   "source": {
-    "text": "Fold3 copy of Lives of the First World War; CWGC",
-    "url": "https://livesofthefirstworldwar.iwm.org.uk/lifestory/2475555"
-   },
-   "confidence": "confirmed",
-   "changeNote": "Records which date was chosen and why.",
-   "headline_de": "Eine Kopie der Seite IWM Lives nennt für den Tod von John Herbert den 24. März 1918; die Kriegsgräberangabe und die anderen Quellen nennen den 25. März, und dieses Datum verwendet die Website.",
-   "changeNote_de": "Hält fest, welches Datum gewählt wurde und warum.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-officer-file",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "John Herbert FitzMaurice's officer file (WO 339/108430) and medal card (WO 372/7/79866) survive at The National Archives.",
-   "findType": "record",
-   "source": {
-    "text": "The National Archives, Discovery catalogue",
-    "url": "https://discovery.nationalarchives.gov.uk/details/r/C1162251"
-   },
-   "confidence": "confirmed",
-   "changeNote": "The file has not been copied; it would give his application and the report of him going missing.",
-   "headline_de": "Die Offiziersakte von John Herbert FitzMaurice (WO 339/108430) und die Medal Card (WO 372/7/79866) sind in The National Archives erhalten.",
-   "changeNote_de": "Die Akte ist nicht kopiert worden; sie würde seinen Antrag und den Bericht darüber enthalten, dass er vermisst wurde.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-shrewsbury-school",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "John Herbert FitzMaurice was probably at Shrewsbury School from 1912 to 1916 and is on its roll of honour.",
-   "findType": "record",
-   "source": {
-    "text": "Oadby Remembers, J.H. Fitzmaurice",
-    "url": "https://www.oadbyremembers.org.uk/roll-of-honour/j-h-fitzmaurice/"
-   },
-   "confidence": "probable",
-   "changeNote": "His school; the school archive may hold more.",
-   "headline_de": "John Herbert FitzMaurice war wahrscheinlich von 1912 bis 1916 an der Shrewsbury School und steht auf ihrer Ehrenrolle.",
-   "changeNote_de": "Seine Schule; das Schularchiv könnte mehr enthalten.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-memorials",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "John Herbert FitzMaurice is named on the Oadby war memorial and on the First World War tablet at St Mary Magdalene, Knighton, Leicester.",
-   "findType": "record",
-   "source": {
-    "text": "IWM War Memorials Register 37741 and 37773",
-    "url": "https://memorials.iwm.org.uk/memorial/37741"
-   },
-   "confidence": "probable",
-   "changeNote": "Two Leicester-area memorials, which fit his father's home at Oadby.",
-   "headline_de": "John Herbert FitzMaurice ist auf dem Kriegerdenkmal von Oadby und auf der Tafel zum Ersten Weltkrieg in St Mary Magdalene, Knighton, Leicester, genannt.",
-   "changeNote_de": "Zwei Denkmäler im Raum Leicester, die zum Wohnsitz seines Vaters in Oadby passen.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-fitzmaurice-portrait",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "A portrait photograph of John Herbert FitzMaurice is on the IWM Lives of the First World War website.",
-   "findType": "photo",
-   "source": {
-    "text": "IWM Lives of the First World War, life story 2475555",
-    "url": "https://livesofthefirstworldwar.iwm.org.uk/lifestory/2475555"
-   },
-   "confidence": "probable",
-   "changeNote": "Linked, not copied, because its reuse terms are not stated.",
-   "headline_de": "Ein Porträtfoto von John Herbert FitzMaurice steht auf der Website IWM Lives of the First World War.",
-   "changeNote_de": "Verlinkt, nicht kopiert, weil die Bedingungen für die Weiterverwendung nicht angegeben sind.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "isabel-bennion-marriage-1896",
-   "personIds": [
-    "isabel-bennion",
-    "john-rupert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "John Rupert FitzMaurice married Isabel Bennion early in 1896, registered in the Lichfield district.",
-   "findType": "connection",
-   "source": {
-    "text": "FreeBMD, marriages, March quarter 1896, Lichfield 6b 565; Oadby Remembers",
-    "url": "https://www.freebmd.org.uk/cgi/search.pl"
-   },
-   "confidence": "probable",
-   "changeNote": "His first marriage.",
-   "headline_de": "John Rupert FitzMaurice heiratete Isabel Bennion Anfang 1896; die Heirat wurde im Bezirk Lichfield registriert.",
-   "changeNote_de": "Seine erste Ehe.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "isabel-fitzmaurice-death-1905",
-   "personIds": [
-    "isabel-bennion"
-   ],
-   "placeIds": [
-    "sutton-coldfield-cemetery",
-    "gorleston-on-sea"
-   ],
-   "headline": "Isabel FitzMaurice died on 1 August 1905, aged 35, and her gravestone is in Sutton Coldfield Cemetery.",
-   "findType": "record",
-   "source": {
-    "text": "Gravestone (photograph on IWM Lives 2475555); FreeBMD deaths, September quarter 1905, Yarmouth 4b 20",
-    "url": "https://memorials.iwm.org.uk/memorial/68733"
-   },
-   "confidence": "confirmed",
-   "changeNote": "Two new map pins, and the stone that names her \"only son\".",
-   "headline_de": "Isabel FitzMaurice starb am 1. August 1905 im Alter von 35 Jahren, und ihr Grabstein steht auf dem Sutton Coldfield Cemetery.",
-   "changeNote_de": "Zwei neue Kartennadeln, und der Stein, der ihren \"only son\" nennt.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "engine-isabel-named-after-wife",
-   "personIds": [
-    "isabel-bennion",
-    "john-rupert-fitzmaurice"
-   ],
-   "placeIds": [
-    "old-cliffe-hill-quarry-markfield"
-   ],
-   "headline": "The Cliffe Hill quarry engine Isabel, delivered in 1897, was named after John Rupert FitzMaurice's wife Isabel.",
-   "findType": "connection",
-   "source": {
-    "text": "Amerton Railway, Isabel",
-    "url": "https://amertonrailway.co.uk/locomotives/steam/isabel/"
-   },
-   "confidence": "probable",
-   "changeNote": "Connects the family to the locomotive pictured on the quarry page.",
-   "headline_de": "Die Lokomotive Isabel des Steinbruchs Cliffe Hill, geliefert 1897, wurde nach Isabel benannt, der Ehefrau von John Rupert FitzMaurice.",
-   "changeNote_de": "Verbindet die Familie mit der Lokomotive, die auf der Steinbruchseite abgebildet ist.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "mary-isabel-fitzmaurice-birth-1899",
-   "personIds": [
-    "mary-isabel-fitzmaurice"
-   ],
-   "placeIds": [
-    "leicester"
-   ],
-   "headline": "John Rupert FitzMaurice probably had a daughter, Mary Isabel, born at Leicester in 1899.",
-   "findType": "person",
-   "source": {
-    "text": "FreeBMD, births, December quarter 1899, Leicester 7a 281; Oadby Remembers",
-    "url": "https://www.freebmd.org.uk/cgi/search.pl"
-   },
-   "confidence": "probable",
-   "changeNote": "A new person on the tree.",
-   "headline_de": "John Rupert FitzMaurice hatte wahrscheinlich eine Tochter, Mary Isabel, 1899 in Leicester geboren.",
-   "changeNote_de": "Eine neue Person im Stammbaum.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "maria-adelaide-wood-marriage-1907",
-   "personIds": [
-    "maria-adelaide-wood",
-    "john-rupert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "John Rupert FitzMaurice married again on 4 July 1907, to Maria Adelaide Wood, at Petersham, Surrey.",
-   "findType": "person",
-   "source": {
-    "text": "Oadby Remembers; FreeBMD, marriages, September quarter 1907, Richmond (Surrey) 2a 1057",
-    "url": "https://www.oadbyremembers.org.uk/roll-of-honour/j-h-fitzmaurice/"
-   },
-   "confidence": "probable",
-   "changeNote": "His second wife, a new person on the tree.",
-   "headline_de": "John Rupert FitzMaurice heiratete am 4. Juli 1907 erneut, und zwar Maria Adelaide Wood, in Petersham, Surrey.",
-   "changeNote_de": "Seine zweite Ehefrau, eine neue Person im Stammbaum.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-rupert-homes-1901-1911",
-   "personIds": [
-    "john-rupert-fitzmaurice"
-   ],
-   "placeIds": [
-    "westcotes-drive-leicester",
-    "cliveden-manor-road-oadby"
-   ],
-   "headline": "John Rupert FitzMaurice's family lived in Westcotes Drive, Leicester, in 1901 and at Cliveden, Manor Road, Oadby, by 1911.",
-   "findType": "place",
-   "source": {
-    "text": "Oadby Remembers, J.H. Fitzmaurice",
-    "url": "https://www.oadbyremembers.org.uk/roll-of-honour/j-h-fitzmaurice/"
-   },
-   "confidence": "probable",
-   "changeNote": "Two new homes on the map.",
-   "headline_de": "Die Familie von John Rupert FitzMaurice wohnte 1901 in Westcotes Drive, Leicester, und spätestens 1911 in Cliveden, Manor Road, Oadby.",
-   "changeNote_de": "Zwei neue Wohnsitze auf der Karte.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-rupert-manager-1896-lease-letters",
-   "personIds": [
-    "john-rupert-fitzmaurice"
-   ],
-   "placeIds": [
-    "old-cliffe-hill-quarry-markfield"
-   ],
-   "headline": "Letters of 1896 at the Leicestershire Record Office name J. R. Fitzmaurice as manager of the Cliffe Hill Granite Co.",
-   "findType": "record",
-   "source": {
-    "text": "Record Office for Leicestershire, Leicester and Rutland, DG 9/357",
-    "url": "https://discovery.nationalarchives.gov.uk/details/r/892ad8d0-1363-40ed-9901-75386990e561"
-   },
-   "confidence": "confirmed",
-   "changeNote": "A contemporary record of him running the quarry.",
-   "headline_de": "Briefe von 1896 im Leicestershire Record Office nennen J. R. Fitzmaurice als Betriebsleiter der Cliffe Hill Granite Co.",
-   "changeNote_de": "Ein zeitgenössischer Beleg dafür, dass er den Steinbruch führte.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "cliffe-hill-tramway-lease-1897",
-   "personIds": [],
-   "placeIds": [
-    "old-cliffe-hill-quarry-markfield"
-   ],
-   "headline": "A lease of 12 February 1897 let land beside Billa Barrow Lane, Markfield, to the Cliffe Hill Granite Co. for its light railway, at 45 pounds a year.",
-   "findType": "record",
-   "source": {
-    "text": "Record Office for Leicestershire, Leicester and Rutland, DG 9/358 to 359",
-    "url": "https://discovery.nationalarchives.gov.uk/details/r/79ffb301-aefd-441e-a026-a87656cda540"
-   },
-   "confidence": "confirmed",
-   "changeNote": "Dates the start of the quarry railway.",
-   "headline_de": "Ein Pachtvertrag vom 12. Februar 1897 überließ der Cliffe Hill Granite Co. Land neben der Billa Barrow Lane in Markfield für ihre leichte Bahn, zu 45 pounds a year.",
-   "changeNote_de": "Datiert den Beginn der Steinbruchbahn.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "cliffe-hill-company-records-survive",
-   "personIds": [],
-   "placeIds": [
-    "old-cliffe-hill-quarry-markfield"
-   ],
-   "headline": "The Cliffe Hill Granite Company's own minutes, letter books, plans and photograph albums, 1890 to 1979, survive in private hands, with enquiries through the Leicestershire Record Office.",
-   "findType": "record",
-   "source": {
-    "text": "The National Archives, Discovery (N13796580)",
-    "url": "https://discovery.nationalarchives.gov.uk/details/r/N13796580"
-   },
-   "confidence": "confirmed",
-   "changeNote": "The best hope of photographs of John Rupert and the early quarry.",
-   "headline_de": "Die eigenen Protokolle, Briefbücher, Pläne und Fotoalben der Cliffe Hill Granite Company, 1890 bis 1979, sind in Privatbesitz erhalten; Anfragen laufen über das Leicestershire Record Office.",
-   "changeNote_de": "Die beste Hoffnung auf Fotos von John Rupert und vom frühen Steinbruch.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "markfield-estates-1937",
-   "personIds": [
-    "john-rupert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "In October 1937 J. R. Fitzmaurice, as chairman, signed the resolution to wind up Markfield Estates Ltd.",
-   "findType": "record",
-   "source": {
-    "text": "London Gazette, Issue 34450, page 6848",
-    "url": "https://www.thegazette.co.uk/London/issue/34450/page/6848"
-   },
-   "confidence": "probable",
-   "changeNote": "A second family company; the liquidator was later John Rupert's executor.",
-   "image": "images/records/notebook/1937-london-gazette-34450-p6848-markfield-estates-j-r-fitzmaurice.jpg",
-   "imageAlt": "London Gazette, 2 November 1937, the Markfield Estates Limited notice signed J. R. Fitzmaurice, Chairman, boxed",
-   "headline_de": "Im Oktober 1937 unterzeichnete J. R. Fitzmaurice als Vorsitzender den Beschluss, Markfield Estates Ltd abzuwickeln.",
-   "changeNote_de": "Eine zweite Familienfirma; der Liquidator wurde später der Testamentsvollstrecker von John Rupert.",
-   "imageAlt_de": "London Gazette, 2. November 1937, die Mitteilung zu Markfield Estates Limited, unterzeichnet J. R. Fitzmaurice, Chairman, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "40-fisher-street-map-pin",
-   "personIds": [
-    "herbert-andrews-sr",
-    "lucy-andrews",
-    "mr-hg-andrews"
-   ],
-   "placeIds": [
-    "40-fisher-street"
-   ],
-   "headline": "40 Fisher Street, Canning Town, home of Herbert and Lucy Andrews from 1911 to 1941, is now on the map.",
-   "findType": "place",
-   "source": {
-    "text": "CWGC civilian war dead (Fold3 copy) and the 1911 census",
-    "url": "https://www.fold3.com/record/746927422"
-   },
-   "confidence": "confirmed",
-   "changeNote": "A new map pin for Ron's grandparents' house.",
-   "headline_de": "40 Fisher Street, Canning Town, das Zuhause von Herbert und Lucy Andrews von 1911 bis 1941, steht jetzt auf der Karte.",
-   "changeNote_de": "Eine neue Kartennadel für das Haus von Rons Großeltern.",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-11-27",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "herbert-william-andrews-birth-date",
-   "personIds": [
-    "herbert-andrews",
-    "mr-hg-andrews"
-   ],
-   "placeIds": [
-    "west-ham-registration-district"
-   ],
-   "headline": "Henry George Andrews's army record gives his son Herbert William's birth as 17 July 1916 at West Ham, and his marriage to Rosina Maud Cousins at St Andrew's, Plaistow, on 18 April 1915.",
-   "findType": "record",
-   "source": {
-    "text": "British Army WW1 service record (TNA WO 363), Henry George Andrews, page 3, Fold3 image 414348639",
-    "url": "https://www.fold3.com/image/414348639/andrews-henry-george-page-3-uk-wwi-british-army-service-records-1914-1920"
-   },
-   "confidence": "confirmed",
-   "changeNote": "Herbert William's exact birth date added; the marriage also agrees with FreeBMD, June quarter 1915, West Ham 4a 305.",
-   "image": "images/records/notebook/1915-henry-george-andrews-wo363-fold3-414348639-p3-marriage-and-child.jpg",
-   "imageAlt": "Henry George Andrews's army record, page 3, the marriage and children lines boxed",
-   "headline_de": "Die Heeresakte von Henry George Andrews gibt die Geburt seines Sohnes Herbert William mit dem 17. Juli 1916 in West Ham an und seine Heirat mit Rosina Maud Cousins in St Andrew's, Plaistow, am 18. April 1915.",
-   "changeNote_de": "Das genaue Geburtsdatum von Herbert William ist ergänzt; die Heirat stimmt außerdem mit FreeBMD überein, June quarter 1915, West Ham 4a 305.",
-   "imageAlt_de": "Heeresakte von Henry George Andrews, Seite 3, die Zeilen zur Ehe und zu den Kindern eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "de-ruvigny-john-herbert-printed-page-59",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "John Herbert FitzMaurice's entry in De Ruvigny's Roll of Honour has been read. It is on printed page 59 of Volume 5, not page 62 as an earlier index said.",
-   "findType": "correction",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "confirmed",
-   "changeNote": "The page number is corrected and the entry is now transcribed and shown, outlined in red on the page.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-parents-de-ruvigny",
-   "personIds": [
-    "john-herbert-fitzmaurice",
-    "john-rupert-fitzmaurice",
-    "isabel-bennion"
-   ],
-   "placeIds": [
-    "cliveden-manor-road-oadby"
-   ],
-   "headline": "De Ruvigny's Roll of Honour calls John Herbert FitzMaurice the only son of John Rupert Fitzmaurice, of Cliveden, Manor Road, Leicester, and his wife Isabel, daughter of the late Herbert Bennion of Weeford.",
-   "findType": "connection",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "probable",
-   "changeNote": "His parentage stays probable, but is now backed by a published account that names both parents and his mother's maiden name. It was compiled from details the family sent in, so it is not proof. The official birth index entry with the mother's maiden name would settle it.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-birth-date-de-ruvigny",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [
-    "leicester"
-   ],
-   "headline": "John Herbert FitzMaurice was born at Leicester on 23 June 1898, says De Ruvigny's Roll of Honour, as Oadby Remembers also does.",
-   "findType": "record",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "probable",
-   "changeNote": "The birth day is now given by two sources, and fits the registration in the September quarter of 1898.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-head-boy-shrewsbury",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "John Herbert FitzMaurice was head boy, on the modern side, at Shrewsbury School, says De Ruvigny's Roll of Honour.",
-   "findType": "record",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "probable",
-   "changeNote": "A new detail about his schooldays, from the family's own account. The school's records have not yet been checked.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-otc-sergeant",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "John Herbert FitzMaurice was a sergeant in the Officers' Training Corps at Shrewsbury School, says De Ruvigny's Roll of Honour.",
-   "findType": "record",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "probable",
-   "changeNote": "A new detail about his schooldays, from the family's own account.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-chartered-accountants-prize",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "John Herbert FitzMaurice passed first in England and Wales in the preliminary Chartered Accountants' examination and received the society's prize, says De Ruvigny's Roll of Honour.",
-   "findType": "record",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "probable",
-   "changeNote": "A new detail. The year is not given.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-gazetted-23-november-1917",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "De Ruvigny's Roll of Honour says John Herbert FitzMaurice was gazetted a second lieutenant in the 6th Shropshire Light Infantry on 23 November 1917.",
-   "findType": "record",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "unverified",
-   "changeNote": "This day does not match the London Gazette entries already on the site, which give 31 October 1917, so the date is an open question until the Gazette for late November 1917 or his officer's file is checked.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-france-27-december-1917",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [
-    "france-ef"
-   ],
-   "headline": "John Herbert FitzMaurice went to France and Flanders with the Expeditionary Force on 27 December 1917, say De Ruvigny's Roll of Honour (the day) and Oadby Remembers (the year).",
-   "findType": "record",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "probable",
-   "changeNote": "A date is added to his service; the medal card or war diary could confirm it.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-wounded-and-missing-1918",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [
-    "st-quentin-front-1918"
-   ],
-   "headline": "De Ruvigny's Roll of Honour says John Herbert FitzMaurice was reported wounded and missing near St Quentin on 25 March 1918, and was later assumed killed in action on or about that date.",
-   "findType": "record",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "probable",
-   "changeNote": "The date and place already stood on the site; 'wounded' is new, from the family's account.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-unmarried",
-   "personIds": [
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [],
-   "headline": "De Ruvigny's Roll of Honour records John Herbert FitzMaurice as unmarried.",
-   "findType": "record",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "probable",
-   "changeNote": "He had no wife or children; this fits his age of 19.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-rupert-home-cliveden-manor-road-1918",
-   "personIds": [
-    "john-rupert-fitzmaurice",
-    "john-herbert-fitzmaurice"
-   ],
-   "placeIds": [
-    "cliveden-manor-road-oadby"
-   ],
-   "headline": "De Ruvigny's Roll of Honour gives John Rupert FitzMaurice's address, after March 1918, as Cliveden, Manor Road, Leicester, the house in Oadby that Oadby Remembers places him in by 1911.",
-   "findType": "record",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "probable",
-   "changeNote": "The same house is now named in two sources.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "herbert-bennion-of-weeford",
-   "personIds": [
-    "herbert-bennion",
-    "isabel-bennion"
-   ],
-   "placeIds": [
-    "st-marys-weeford"
-   ],
-   "headline": "Isabel Bennion, John Rupert FitzMaurice's first wife, was the daughter of the late Herbert Bennion of Weeford, near Lichfield, says De Ruvigny's Roll of Honour. Herbert Bennion is now on the tree.",
-   "findType": "person",
-   "source": {
-    "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
-    "url": "https://www.ancestry.com/search/collections/60454/records/7050"
-   },
-   "confidence": "probable",
-   "changeNote": "A new person: Isabel's father, who had died by the time the entry was written. Weeford fits the Lichfield-district marriage of 1896 and the 1898 baptism at Weeford.",
-   "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
-   "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
-  },
-  {
-   "found": "2026-12-01",
-   "foundBy": "Stuart - Genealogy British Family",
-   "id": "john-herbert-birth-index-ancestry-copy",
-   "personIds": [
-    "john-herbert-fitzmaurice",
-    "mary-isabel-fitzmaurice"
-   ],
-   "placeIds": [
-    "leicester"
-   ],
-   "headline": "Ancestry's copy of the birth index agrees with the registrations of John Herbert FitzMaurice (Leicester 7a 277, September quarter 1898) and Mary Isabel FitzMaurice (7a 281, December quarter 1899), but gives no mother's maiden name.",
-   "findType": "record",
-   "source": {
-    "text": "England and Wales Civil Registration Birth Index (Ancestry, collection 8912, records 3467718 and 3467852)",
-    "url": "https://www.ancestry.com/search/collections/8912/records/3467718"
-   },
-   "confidence": "confirmed",
-   "changeNote": "The registrations are checked a second time, and it is now clear this index cannot name the mother. The free GRO online index still can.",
-   "image": "images/records/notebook/1898-q3-birth-index-john-herbert-fitzmaurice-leicester-7a-277.jpg",
-   "imageAlt": "Ancestry's birth index record for John Herbert Fitzmaurice, September quarter 1898, Leicester, volume 7a, page 277, outlined in red"
-  }
- ]
+  "discoveries": [
+    {
+      "id": "royal-kalendar-1841-john-junior-clerk",
+      "personIds": [
+        "john-fitzmaurice"
+      ],
+      "found": "2026-11-26",
+      "headline": "The 1841 Royal Kalendar, printed page 212, lists John Fitzmaurice as a Junior Clerk under the Surveyor General, between Hy. King and Anty. Harvey.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "The Royal Kalendar, 1841, printed page 212, Internet Archive identifier royal-kalendar-1841",
+        "url": "https://archive.org/details/royal-kalendar-1841/page/212/mode/1up"
+      },
+      "confidence": "confirmed",
+      "image": "images/records/notebook/1841-royal-kalendar-p212-john-fitzmaurice-junior-clerk-zoom.jpg",
+      "imageAlt": "1841 Royal Kalendar, printed page 212, Junior Clerks under the Surveyor General, with the name John Fitzmaurice boxed",
+      "changeNote": "The 1841 appearance had been read only from the scanned text. The page image confirms it.",
+      "headline_de": "Der Royal Kalendar von 1841, gedruckte Seite 212, führt John Fitzmaurice als Junior Clerk unter dem Surveyor General auf, zwischen Hy. King und Anty. Harvey.",
+      "changeNote_de": "Die Nennung von 1841 war nur aus dem gescannten Text gelesen worden. Das Seitenbild bestätigt sie.",
+      "imageAlt_de": "Royal Kalendar von 1841, gedruckte Seite 212, Junior Clerks unter dem Surveyor General, mit dem Namen John Fitzmaurice eingerahmt",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "id": "freebmd-john-fitzmaurice-deaths-1841-1842-none",
+      "personIds": [
+        "john-fitzmaurice"
+      ],
+      "found": "2026-11-26",
+      "headline": "The GRO death index on FreeBMD has no John Fitzmaurice death registered in 1841 or 1842.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "FreeBMD transcription of the GRO death index, searched 26 November 2026",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Those are the years in which he left the Surveyor General clerk list, between the 1841 and 1842 Royal Kalendars.",
+      "headline_de": "Der GRO-Sterbeindex auf FreeBMD verzeichnet keinen Tod eines John Fitzmaurice in den Jahren 1841 oder 1842.",
+      "changeNote_de": "Das sind die Jahre, in denen er von der Schreiberliste des Surveyor General verschwand, zwischen den Royal Kalendars von 1841 und 1842.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "id": "freebmd-john-fitzmaurice-death-bloomsbury-1840",
+      "personIds": [
+        "john-fitzmaurice"
+      ],
+      "found": "2026-11-26",
+      "headline": "A John Fitzmaurice death was registered in the December quarter of 1840 at Bloomsbury, volume 1, page 74. No age is in the index.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "FreeBMD, Deaths December quarter 1840, Fitzmaurice, John, Bloomsbury 1 74",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      "confidence": "unverified",
+      "changeNote": "This may be John the Ordnance clerk if the 1841 Kalendar was compiled before December 1840. It is not proved.",
+      "headline_de": "Ein Tod von John Fitzmaurice wurde im Dezemberquartal 1840 in Bloomsbury registriert, volume 1, page 74. Im Index steht kein Alter.",
+      "changeNote_de": "Das könnte John, der Schreiber des Ordnance, sein, wenn der Kalendar von 1841 vor Dezember 1840 zusammengestellt wurde. Bewiesen ist es nicht.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "id": "watsons-almanack-1830-dublin-ordnance-no-fitzmaurice",
+      "found": "2026-11-26",
+      "headline": "The 1830 Dublin Ordnance Civil Branch clerk lists at Lower Castle Yard, printed pages 109 and 110 of Watson's Almanack, name no Fitzmaurice.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "Watson's Gentleman's and Citizen's Almanack, 1830, printed pages 109 and 110, Internet Archive identifier gentlemanscitize00wats_0",
+        "url": "https://archive.org/details/gentlemanscitize00wats_0/page/109/mode/1up"
+      },
+      "confidence": "confirmed",
+      "image": "images/records/notebook/1830-watsons-almanack-p109-ordnance-civil-branch-dublin.jpg",
+      "imageAlt": "1830 Watson's Almanack, printed page 109, the heading Ordnance, Civil Branch, Office, Lower Castle Yard, boxed",
+      "changeNote": "Robert Thomas still married in 1833 as of the Ordnance Office, Dublin. He is not in this 1830 clerk list.",
+      "headline_de": "Die Schreiberlisten der Civil Branch des Dubliner Ordnance in Lower Castle Yard, gedruckte Seiten 109 und 110 von Watson's Almanack von 1830, nennen keinen Fitzmaurice.",
+      "changeNote_de": "Robert Thomas heiratete 1833 noch als vom Ordnance Office, Dublin. In dieser Schreiberliste von 1830 steht er nicht.",
+      "imageAlt_de": "Watson's Almanack von 1830, gedruckte Seite 109, die Überschrift Ordnance, Civil Branch, Office, Lower Castle Yard, eingerahmt",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "id": "watsons-almanack-1832-dublin-ordnance-no-fitzmaurice",
+      "found": "2026-11-27",
+      "headline": "The 1832 Watson's Almanack, printed page 110, lists the Dublin Ordnance Civil Branch clerks at Lower Castle Yard and names no Fitzmaurice.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "Watson's Gentleman's and Citizen's Almanack, 1832, printed page 110, Internet Archive identifier gentlemanscitize00wats_1",
+        "url": "https://archive.org/details/gentlemanscitize00wats_1/page/110/mode/1up"
+      },
+      "confidence": "confirmed",
+      "image": "images/records/notebook/1832-watsons-almanack-p110-ordnance-civil-branch-dublin.jpg",
+      "imageAlt": "1832 Watson's Almanack, printed page 110, the heading Ordnance, Civil Branch, Office, Lower Castle Yard, boxed",
+      "changeNote": "This is two years later than the 1830 lists already on the site, and still before Robert Thomas married in October 1833 as of the Ordnance Office, Dublin. F. A. Jennings is still on the list.",
+      "headline_de": "Watson's Almanack von 1832, gedruckte Seite 110, führt die Schreiber der Civil Branch des Dubliner Ordnance in Lower Castle Yard auf und nennt keinen Fitzmaurice.",
+      "changeNote_de": "Das ist zwei Jahre später als die Listen von 1830, die schon auf der Website stehen, und noch vor der Heirat von Robert Thomas im Oktober 1833 als vom Ordnance Office, Dublin. F. A. Jennings steht noch auf der Liste.",
+      "imageAlt_de": "Watson's Almanack von 1832, gedruckte Seite 110, die Überschrift Ordnance, Civil Branch, Office, Lower Castle Yard, eingerahmt",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "id": "sun-fire-1830-john-fitzmaurice-holmes-street",
+      "personIds": [
+        "john-fitzmaurice"
+      ],
+      "found": "2026-11-27",
+      "headline": "A Sun Fire Office catalogue entry dated 25 November 1830 names John Fitzmaurice, gentleman, of 33 Holmes Street, Charles Street, Commercial Road.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "The London Archives, Sun Fire Office policy register, MS 11936/524/1115343, catalogue entry only, not digitised",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/c2fe7445-9505-441e-9c4a-41b7b58b7fba"
+      },
+      "confidence": "unverified",
+      "changeNote": "The original policy book has not been seen. The address fits the Mile End and Whitechapel area where John's children were baptised. Identification with the Ordnance clerk is probable, not proved.",
+      "headline_de": "Ein Katalogeintrag der Sun Fire Office vom 25. November 1830 nennt John Fitzmaurice, Gentleman, von 33 Holmes Street, Charles Street, Commercial Road.",
+      "changeNote_de": "Das ursprüngliche Policenbuch ist nicht eingesehen worden. Die Adresse passt zum Gebiet von Mile End und Whitechapel, wo Johns Kinder getauft wurden. Die Gleichsetzung mit dem Schreiber des Ordnance ist wahrscheinlich, nicht bewiesen.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "id": "sun-fire-1834-john-fitzmaurice-old-mint",
+      "personIds": [
+        "john-fitzmaurice"
+      ],
+      "found": "2026-11-27",
+      "headline": "A Sun Fire Office catalogue entry dated 21 January 1834 names John Fitzmaurice, gentleman, of 27 Old Mint, opposite the Irish Barracks, Tower Hill.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "The London Archives, Sun Fire Office policy register, MS 11936/536/1168890, catalogue entry only, not digitised",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/48737f0c-89c0-4f91-9544-1bbe8735a5c4"
+      },
+      "confidence": "unverified",
+      "changeNote": "The original policy book has not been seen. Tower Hill stands next to the Board of Ordnance at the Tower, where John was a clerk. Identification with him is probable, not proved.",
+      "headline_de": "Ein Katalogeintrag der Sun Fire Office vom 21. Januar 1834 nennt John Fitzmaurice, Gentleman, von 27 Old Mint, gegenüber den Irish Barracks, Tower Hill.",
+      "changeNote_de": "Das ursprüngliche Policenbuch ist nicht eingesehen worden. Tower Hill liegt neben dem Board of Ordnance am Tower, wo John Schreiber war. Die Gleichsetzung mit ihm ist wahrscheinlich, nicht bewiesen.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "id": "baptism-1904-baron-reginald-ascension-balham-hill",
+      "personIds": [
+        "reg-fitzmaurice",
+        "edward-dixon-fitzmaurice",
+        "edith-madeleine-fitzmaurice"
+      ],
+      "found": "2026-11-27",
+      "headline": "The 1904 baptism register of the Ascension, Balham Hill, names Baron Reginald as the son of Edward Dixon and Edith Madeline Fitzmaurice, of 29 Cathles Road.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "Parish of the Ascension, Balham Hill, baptism register, page 76, entry 604, 21 August 1904. Ancestry collection 1558, image 101 of 270.",
+        "url": "https://www.ancestry.com/imageviewer/collections/1558/images/31280_199311-00215"
+      },
+      "confidence": "confirmed",
+      "image": "images/records/notebook/1904-08-21-baptism-baron-reginald-fitzmaurice-ascension-balham-hill-entry604-full-page.jpg",
+      "imageAlt": "Baptism register of the Ascension, Balham Hill, page 76, image 101 of 270, entry 604 Baron Reginald Fitzmaurice boxed",
+      "changeNote": "The father is described as a civil engineer. No date of birth is written. With the 1911 census, this raises the link from Edward Dixon to Reg from probable to fact.",
+      "headline_de": "Das Taufregister der Ascension, Balham Hill, von 1904 nennt Baron Reginald als Sohn von Edward Dixon und Edith Madeline Fitzmaurice, von 29 Cathles Road.",
+      "changeNote_de": "Der Vater wird als Bauingenieur bezeichnet. Ein Geburtsdatum ist nicht eingetragen. Zusammen mit der Volkszählung von 1911 stuft dies die Verbindung von Edward Dixon zu Reg von wahrscheinlich auf Tatsache herauf.",
+      "imageAlt_de": "Taufregister der Ascension, Balham Hill, Seite 76, Bild 101 von 270, Eintrag 604 Baron Reginald Fitzmaurice eingerahmt",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "id": "burial-1840-john-fitzmaurice-st-giles-infant",
+      "personIds": [
+        "john-fitzmaurice"
+      ],
+      "found": "2026-11-27",
+      "headline": "A John Fitzmaurice, aged one and a half, was buried at St Giles in the Fields on 15 December 1840, so the December 1840 Bloomsbury death is not the Ordnance clerk.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "Bishop's Transcript, burials, St Giles in the Fields, page 138, entry 1098. Ancestry collection 1559, image 358 of 365.",
+        "url": "https://www.ancestry.com/imageviewer/collections/1559/images/32184_218910-00518"
+      },
+      "confidence": "confirmed",
+      "image": "images/records/notebook/1840-12-15-burial-john-fitzmaurice-st-giles-in-the-fields-entry1098-full-page.jpg",
+      "imageAlt": "Burial register of St Giles in the Fields, page 138, image 358 of 365, entry 1098 John Fitzmaurice, aged one and a half, boxed",
+      "changeNote": "St Giles and St George Bloomsbury were in the same registration district, so this infant is almost certainly the December quarter 1840 Bloomsbury entry (C0741). The GRO certificate for that entry is now a weaker suggestion, because the age is already in the burial register.",
+      "headline_de": "Ein John Fitzmaurice, eineinhalb Jahre alt, wurde am 15. Dezember 1840 in St Giles in the Fields begraben; der Bloomsbury-Tod vom Dezember 1840 ist daher nicht der Schreiber des Ordnance.",
+      "changeNote_de": "St Giles und St George Bloomsbury lagen im selben Registrierungsbezirk, daher ist dieser Säugling fast sicher der Eintrag Bloomsbury aus dem Dezemberquartal 1840 (C0741). Die GRO-Urkunde zu diesem Eintrag ist nun ein schwächerer Vorschlag, weil das Alter schon im Beerdigungsregister steht.",
+      "imageAlt_de": "Beerdigungsregister von St Giles in the Fields, Seite 138, Bild 358 von 365, Eintrag 1098 John Fitzmaurice, eineinhalb Jahre alt, eingerahmt",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "kelly-1879-jones-fitzmaurice-stone-merchants-tindal-street",
+      "personIds": [
+        "robert-william-fitzmaurice"
+      ],
+      "placeIds": [
+        "tindal-street-ladywood"
+      ],
+      "headline": "Kelly's 1879 Birmingham directory lists Jones and Fitzmaurice, stone merchants, of Tindal Street, Ladywood, and Robert William Fitzmaurice as a stone merchant of that firm.",
+      "findType": "record",
+      "source": {
+        "text": "Kelly's Post Office Directory of Birmingham, 1879, printed pages 150, 320 and 592 (Internet Archive bub_gb_dO8NAAAAQAAJ, scan leaves n175, n345, n617)",
+        "url": "https://archive.org/details/bub_gb_dO8NAAAAQAAJ/page/n617/mode/1up"
+      },
+      "confidence": "probable",
+      "image": "images/records/notebook/1879-kelly-birmingham-p592-stone-merchants-jones-and-fitzmaurice.jpg",
+      "imageAlt": "Kelly's 1879 Birmingham directory, page 592, Stone merchants, with Jones and Fitzmaurice, Tindal Street, Ladywood boxed",
+      "changeNote": "The entries had been read only from the scanned text (C0745). The page images confirm them; that this Robert William is our ancestor is probable.",
+      "headline_de": "Kellys Verzeichnis von Birmingham von 1879 führt Jones and Fitzmaurice, Steinhändler, von Tindal Street, Ladywood, auf, und Robert William Fitzmaurice als Steinhändler dieser Firma.",
+      "changeNote_de": "Die Einträge waren nur aus dem gescannten Text gelesen worden (C0745). Die Seitenbilder bestätigen sie; dass dieser Robert William unser Vorfahr ist, ist wahrscheinlich.",
+      "imageAlt_de": "Kellys Verzeichnis von Birmingham von 1879, Seite 592, Stone merchants, mit Jones and Fitzmaurice, Tindal Street, Ladywood, eingerahmt",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "kelly-1879-robert-william-fitzmaurice-norlands-erdington",
+      "personIds": [
+        "robert-william-fitzmaurice"
+      ],
+      "placeIds": [
+        "erdington"
+      ],
+      "headline": "The same 1879 directory lists Robert William Fitzmaurice among the private residents of Erdington, at a house called Norlands.",
+      "findType": "record",
+      "source": {
+        "text": "Kelly's Post Office Directory of Birmingham, 1879, printed page 174, Erdington, private residents (scan leaf n199)",
+        "url": "https://archive.org/details/bub_gb_dO8NAAAAQAAJ/page/n199/mode/1up"
+      },
+      "confidence": "probable",
+      "image": "images/records/notebook/1879-kelly-birmingham-p174-erdington-robert-william-fitzmaurice-norlands.jpg",
+      "imageAlt": "Kelly's 1879 Birmingham directory, page 174, Erdington private residents, with Fitzmaurice Robert William, Norlands boxed",
+      "changeNote": "A new home for Robert William between the 1871 and 1881 censuses. His widow Fanny Mary later died at Erdington, in 1917.",
+      "headline_de": "Dasselbe Verzeichnis von 1879 führt Robert William Fitzmaurice unter den privaten Einwohnern von Erdington auf, in einem Haus namens Norlands.",
+      "changeNote_de": "Ein neues Zuhause für Robert William zwischen den Volkszählungen von 1871 und 1881. Seine Witwe Fanny Mary starb später, 1917, in Erdington.",
+      "imageAlt_de": "Kellys Verzeichnis von Birmingham von 1879, Seite 174, Erdington private residents, mit Fitzmaurice Robert William, Norlands, eingerahmt",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "cliffe-hill-quarry-jones-and-fitzmaurice-1870s",
+      "personIds": [
+        "robert-william-fitzmaurice"
+      ],
+      "placeIds": [
+        "old-cliffe-hill-quarry-markfield"
+      ],
+      "headline": "Published histories of the Cliffe Hill granite quarry at Markfield, Leicestershire, say it was first worked in the 1870s by Jones and Fitzmaurice of Birmingham, who stopped in 1881.",
+      "findType": "connection",
+      "source": {
+        "text": "MQP, The History of Cliffe Hill (time line); Annette McGrath, The Rock Quarries of Charnwood Forest, Mercian Geologist 16 (4), page 253",
+        "url": "https://www.mqp.co.uk/en/about/history"
+      },
+      "confidence": "probable",
+      "image": "photos/quarry/cliffe-hill-granite-quarry-about-1940s-commons.jpg",
+      "imageAlt": "Cliffe Hill Granite Quarry, about 1940 to 1948 (Wikimedia Commons, public domain)",
+      "changeNote": "The Fitzmaurice partner was probably Robert William, the stone merchant of Jones and Fitzmaurice in 1879.",
+      "headline_de": "Veröffentlichte Geschichten des Granitsteinbruchs Cliffe Hill in Markfield, Leicestershire, sagen, er sei in den 1870er Jahren zuerst von Jones and Fitzmaurice aus Birmingham betrieben worden, die 1881 aufhörten.",
+      "changeNote_de": "Der Teilhaber Fitzmaurice war wahrscheinlich Robert William, der Steinhändler der Firma Jones and Fitzmaurice im Jahr 1879.",
+      "imageAlt_de": "Cliffe Hill Granite Quarry, etwa 1940 bis 1948 (Wikimedia Commons, gemeinfrei)",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "cliffe-hill-quarry-john-rupert-1891",
+      "personIds": [
+        "john-rupert-fitzmaurice",
+        "robert-william-fitzmaurice"
+      ],
+      "placeIds": [
+        "old-cliffe-hill-quarry-markfield"
+      ],
+      "headline": "John Rupert FitzMaurice acquired the Cliffe Hill quarry from his father on 9 May 1891 and reopened it, with Peter Preston as manager.",
+      "findType": "connection",
+      "source": {
+        "text": "Annette McGrath, The Rock Quarries of Charnwood Forest, Mercian Geologist 16 (4), page 253, citing M. H. Billington, Cliffe Hill Mineral Railway (1974); MQP, The History of Cliffe Hill",
+        "url": "https://www.emgs.org.uk/uploads/1/4/9/1/149143154/mg16_4_2007_241_mcgrath_the_rock_quarries_of_charnwood_forest_1.pdf"
+      },
+      "confidence": "probable",
+      "changeNote": "Explains why John Rupert was a quarry owner when he proved his father's will in 1895.",
+      "headline_de": "John Rupert FitzMaurice erwarb den Steinbruch Cliffe Hill am 9. Mai 1891 von seinem Vater und eröffnete ihn wieder, mit Peter Preston als Betriebsleiter.",
+      "changeNote_de": "Erklärt, warum John Rupert Steinbruchbesitzer war, als er 1895 das Testament seines Vaters bestätigte.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "cliffe-hill-granite-company-1894",
+      "personIds": [
+        "john-rupert-fitzmaurice"
+      ],
+      "placeIds": [
+        "old-cliffe-hill-quarry-markfield"
+      ],
+      "headline": "The Cliffe Hill Granite Company Ltd, of Cliffe Hill, Markfield, was registered on 1 November 1894.",
+      "findType": "record",
+      "source": {
+        "text": "Grace's Guide, Cliffe Hill Granite Co, citing The Stock Exchange Year Book 1908; McGrath 2007, page 253",
+        "url": "https://www.gracesguide.co.uk/Cliffe_Hill_Granite_Co"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Two independent published sources give the same date.",
+      "headline_de": "Die Cliffe Hill Granite Company Ltd von Cliffe Hill, Markfield, wurde am 1. November 1894 eingetragen.",
+      "changeNote_de": "Zwei voneinander unabhängige veröffentlichte Quellen nennen dasselbe Datum.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "cliffe-hill-freehold-1935-and-founder-death-1949",
+      "personIds": [
+        "john-rupert-fitzmaurice"
+      ],
+      "placeIds": [
+        "old-cliffe-hill-quarry-markfield"
+      ],
+      "headline": "The Cliffe Hill Granite Company bought the freehold of the quarry from its founder, J. R. Fitzmaurice, in 1935, and the company history records his death in 1949.",
+      "findType": "record",
+      "source": {
+        "text": "MQP, The History of Cliffe Hill, time line entries for 1935 and 1949",
+        "url": "https://www.mqp.co.uk/en/about/history"
+      },
+      "confidence": "probable",
+      "changeNote": "The 1949 death agrees with the GRO index and probate calendar already on the site (died 21 September 1949, Leicester).",
+      "headline_de": "Die Cliffe Hill Granite Company kaufte 1935 das Grundeigentum des Steinbruchs von ihrem Gründer J. R. Fitzmaurice, und die Firmengeschichte verzeichnet seinen Tod 1949.",
+      "changeNote_de": "Der Tod 1949 stimmt mit dem GRO-Index und dem Nachlasskalender überein, die schon auf der Website stehen (gestorben am 21. September 1949, Leicester).",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "cliffe-hill-quarry-today",
+      "personIds": [
+        "john-rupert-fitzmaurice"
+      ],
+      "placeIds": [
+        "old-cliffe-hill-quarry-markfield"
+      ],
+      "headline": "Cliffe Hill is still a working quarry: Tarmac bought the company in 1965, and today MQP produces up to 4.5 million tonnes of granite aggregate a year there.",
+      "findType": "place",
+      "source": {
+        "text": "MQP, Cliffe Hill Quarry and Asphalt Plant; MQP, The History of Cliffe Hill; Leicestershire and Rutland HER MLE21759",
+        "url": "https://www.mqp.co.uk/en/locations/cliffe-hill-quarry-and-asphalt-plant"
+      },
+      "confidence": "probable",
+      "changeNote": "Answers what became of the family business.",
+      "headline_de": "Cliffe Hill ist noch ein arbeitender Steinbruch: Tarmac kaufte das Unternehmen 1965, und MQP fördert dort heute bis zu 4,5 Millionen Tonnen Granit-Zuschlagstoff im Jahr.",
+      "changeNote_de": "Beantwortet, was aus dem Familienunternehmen wurde.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "cliffe-hill-granite-lorry-photographs-delcampe",
+      "personIds": [
+        "john-rupert-fitzmaurice"
+      ],
+      "placeIds": [
+        "old-cliffe-hill-quarry-markfield"
+      ],
+      "headline": "Original photographs of Cliffe Hill Granite Co. Ltd lorries and the quarry, by Leicester photographers, were found for sale on Delcampe.",
+      "findType": "photo",
+      "source": {
+        "text": "Delcampe listings 2519731289, 2563308122 and 2563273214, seen 27 November 2026 (nothing bought)",
+        "url": "https://www.delcampe.net/en_GB/collectables/photography/photographs/photographs-originals/places/4-photos-r-jordan-leicester-ansicht-leicester-lastwagen-morris-steinbruch-cliffe-hill-granite-co-ltd-lkw-2519731289.html"
+      },
+      "confidence": "probable",
+      "changeNote": "The company name on the lorries is certain; that it is the family firm is probable. No family member is shown.",
+      "headline_de": "Originalfotos von Lastwagen der Cliffe Hill Granite Co. Ltd und vom Steinbruch, von Fotografen aus Leicester, wurden bei Delcampe zum Verkauf gefunden.",
+      "changeNote_de": "Der Firmenname auf den Lastwagen ist sicher; dass es die Familienfirma ist, ist wahrscheinlich. Kein Familienmitglied ist abgebildet.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "holmes-street-renamed-exmouth-street",
+      "personIds": [
+        "john-fitzmaurice"
+      ],
+      "placeIds": [
+        "holmes-street-commercial-road"
+      ],
+      "headline": "Holmes Street, off Commercial Road, where John FitzMaurice probably insured a house in 1830, was renamed Exmouth Street in 1867 and has since gone.",
+      "findType": "place",
+      "source": {
+        "text": "The Underground Map, Exmouth Street, E1",
+        "url": "http://www.theundergroundmap.com/article.html?id=100780"
+      },
+      "confidence": "probable",
+      "changeNote": "Lets the 1830 address go on the map as an area circle.",
+      "headline_de": "Holmes Street, eine Seitenstraße der Commercial Road, wo John FitzMaurice 1830 wahrscheinlich ein Haus versicherte, wurde 1867 in Exmouth Street umbenannt und ist seither verschwunden.",
+      "changeNote_de": "So lässt sich die Adresse von 1830 als Gebietskreis auf die Karte setzen.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "old-mint-opposite-irish-barracks-inside-tower",
+      "personIds": [
+        "john-fitzmaurice"
+      ],
+      "placeIds": [
+        "old-mint-tower-of-london"
+      ],
+      "headline": "The Irish Barracks stood in the old Mint inside the Tower of London, so John FitzMaurice's 1834 house at 27 Old Mint was probably within the Tower walls.",
+      "findType": "place",
+      "source": {
+        "text": "Historic England research record, Irish Barracks, Tower of London (1109413)",
+        "url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/24e55d64-a222-49e9-b315-610d4fc0c183"
+      },
+      "confidence": "probable",
+      "changeNote": "Puts the clerk's 1834 home a few steps from the Ordnance offices where he worked.",
+      "headline_de": "Die Irish Barracks standen in der alten Mint innerhalb des Tower of London, daher lag das Haus von John FitzMaurice von 1834, 27 Old Mint, wahrscheinlich innerhalb der Mauern des Tower.",
+      "changeNote_de": "Setzt das Zuhause des Schreibers von 1834 wenige Schritte von den Ordnance-Büros entfernt, in denen er arbeitete.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-son-of-john-rupert",
+      "personIds": [
+        "john-herbert-fitzmaurice",
+        "john-rupert-fitzmaurice",
+        "isabel-bennion"
+      ],
+      "placeIds": [],
+      "headline": "John Rupert FitzMaurice had a son, John Herbert, born at Leicester in 1898, whose mother was Isabel Bennion.",
+      "findType": "person",
+      "source": {
+        "text": "Oadby Remembers, J.H. Fitzmaurice; Isabel Fitzmaurice gravestone, Sutton Coldfield; FreeBMD indexes",
+        "url": "https://www.oadbyremembers.org.uk/roll-of-honour/j-h-fitzmaurice/"
+      },
+      "confidence": "probable",
+      "changeNote": "Adds a new branch: Reg FitzMaurice's first cousin, who died in the First World War.",
+      "headline_de": "John Rupert FitzMaurice hatte einen Sohn, John Herbert, 1898 in Leicester geboren, dessen Mutter Isabel Bennion war.",
+      "changeNote_de": "Ergänzt einen neuen Zweig: den Cousin ersten Grades von Reg FitzMaurice, der im Ersten Weltkrieg starb.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-birth-1898",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [
+        "leicester"
+      ],
+      "headline": "John Herbert FitzMaurice's birth was registered at Leicester in the summer of 1898.",
+      "findType": "record",
+      "source": {
+        "text": "FreeBMD, births, September quarter 1898, Leicester 7a 277",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The index entry for the birth.",
+      "headline_de": "Die Geburt von John Herbert FitzMaurice wurde im Sommer 1898 in Leicester registriert.",
+      "changeNote_de": "Der Indexeintrag zur Geburt.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-baptism-weeford",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [
+        "st-marys-weeford"
+      ],
+      "headline": "John Herbert FitzMaurice was probably baptised at St Mary's, Weeford, Staffordshire, on 9 August 1898.",
+      "findType": "record",
+      "source": {
+        "text": "Oadby Remembers, J.H. Fitzmaurice",
+        "url": "https://www.oadbyremembers.org.uk/roll-of-honour/j-h-fitzmaurice/"
+      },
+      "confidence": "probable",
+      "changeNote": "A new church for the map; the register has not been seen.",
+      "headline_de": "John Herbert FitzMaurice wurde wahrscheinlich am 9. August 1898 in St Mary's, Weeford, Staffordshire, getauft.",
+      "changeNote_de": "Eine neue Kirche für die Karte; das Register ist nicht eingesehen worden.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-commissioned-1917",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "The London Gazette of 20 November 1917 names John Herbert Fitzmaurice as a cadet made a temporary second lieutenant in the Shropshire Light Infantry on 31 October 1917.",
+      "findType": "record",
+      "source": {
+        "text": "London Gazette, Supplement 30390, page 11990",
+        "url": "https://www.thegazette.co.uk/London/issue/30390/supplement/11990"
+      },
+      "confidence": "confirmed",
+      "changeNote": "His commission, read from the Gazette page and boxed.",
+      "image": "images/records/notebook/1917-london-gazette-30390-p11990-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "London Gazette, 20 November 1917, with the line Shrops. L.I., John Herbert Fitzmaurice, boxed",
+      "headline_de": "Die London Gazette vom 20. November 1917 nennt John Herbert Fitzmaurice als Kadetten, der am 31. Oktober 1917 zum temporary Second Lieutenant in der Shropshire Light Infantry ernannt wurde.",
+      "changeNote_de": "Seine Ernennung, von der Gazette-Seite gelesen und eingerahmt.",
+      "imageAlt_de": "London Gazette, 20. November 1917, mit der Zeile Shrops. L.I., John Herbert Fitzmaurice, eingerahmt",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-service-battalion-1918",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "The London Gazette of 7 February 1918 transfers 2nd Lt J. H. FitzMaurice to a service battalion of the Shropshire Light Infantry from 31 October 1917.",
+      "findType": "record",
+      "source": {
+        "text": "London Gazette, Supplement 30513, page 1794",
+        "url": "https://www.thegazette.co.uk/London/issue/30513/supplement/1794"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Explains why he served with the 6th (Service) Battalion.",
+      "image": "images/records/notebook/1918-london-gazette-30513-p1794-j-h-fitzmaurice.jpg",
+      "imageAlt": "London Gazette, 7 February 1918, with the line J. H. FitzMaurice boxed under Shrops. L.I.",
+      "headline_de": "Die London Gazette vom 7. Februar 1918 versetzt 2nd Lt J. H. FitzMaurice ab dem 31. Oktober 1917 zu einem Service Battalion der Shropshire Light Infantry.",
+      "changeNote_de": "Erklärt, warum er beim 6th (Service) Battalion diente.",
+      "imageAlt_de": "London Gazette, 7. Februar 1918, mit der Zeile J. H. FitzMaurice eingerahmt unter Shrops. L.I.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-killed-1918",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [
+        "st-quentin-front-1918"
+      ],
+      "headline": "Second Lieutenant John Herbert FitzMaurice, 6th King's Shropshire Light Infantry, was reported missing near St Quentin on 25 March 1918, aged 19, and is named on the Pozieres Memorial.",
+      "findType": "record",
+      "source": {
+        "text": "Commonwealth War Graves Commission death register (Fold3 copy); IWM War Memorials Register 68733",
+        "url": "https://www.fold3.com/record/746425917/fitzmaurice-john-herbert-uk-wwi-wwii-commonwealth-war-graves-commission-death-registers"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The family's loss in the German spring offensive of 1918.",
+      "headline_de": "Second Lieutenant John Herbert FitzMaurice, 6th King's Shropshire Light Infantry, wurde am 25. März 1918 im Alter von 19 Jahren nahe St Quentin als vermisst gemeldet und ist auf dem Pozieres Memorial genannt.",
+      "changeNote_de": "Der Verlust der Familie in der deutschen Frühjahrsoffensive von 1918.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-death-date-conflict",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "One copy of the IWM Lives page gives 24 March 1918 for John Herbert's death; the war graves record and the other sources give 25 March, which the site uses.",
+      "findType": "correction",
+      "source": {
+        "text": "Fold3 copy of Lives of the First World War; CWGC",
+        "url": "https://livesofthefirstworldwar.iwm.org.uk/lifestory/2475555"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Records which date was chosen and why.",
+      "headline_de": "Eine Kopie der Seite IWM Lives nennt für den Tod von John Herbert den 24. März 1918; die Kriegsgräberangabe und die anderen Quellen nennen den 25. März, und dieses Datum verwendet die Website.",
+      "changeNote_de": "Hält fest, welches Datum gewählt wurde und warum.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-officer-file",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "John Herbert FitzMaurice's officer file (WO 339/108430) and medal card (WO 372/7/79866) survive at The National Archives.",
+      "findType": "record",
+      "source": {
+        "text": "The National Archives, Discovery catalogue",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/C1162251"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The file has not been copied; it would give his application and the report of him going missing.",
+      "headline_de": "Die Offiziersakte von John Herbert FitzMaurice (WO 339/108430) und die Medal Card (WO 372/7/79866) sind in The National Archives erhalten.",
+      "changeNote_de": "Die Akte ist nicht kopiert worden; sie würde seinen Antrag und den Bericht darüber enthalten, dass er vermisst wurde.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-shrewsbury-school",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "John Herbert FitzMaurice was probably at Shrewsbury School from 1912 to 1916 and is on its roll of honour.",
+      "findType": "record",
+      "source": {
+        "text": "Oadby Remembers, J.H. Fitzmaurice",
+        "url": "https://www.oadbyremembers.org.uk/roll-of-honour/j-h-fitzmaurice/"
+      },
+      "confidence": "probable",
+      "changeNote": "His school; the school archive may hold more.",
+      "headline_de": "John Herbert FitzMaurice war wahrscheinlich von 1912 bis 1916 an der Shrewsbury School und steht auf ihrer Ehrenrolle.",
+      "changeNote_de": "Seine Schule; das Schularchiv könnte mehr enthalten.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-memorials",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "John Herbert FitzMaurice is named on the Oadby war memorial and on the First World War tablet at St Mary Magdalene, Knighton, Leicester.",
+      "findType": "record",
+      "source": {
+        "text": "IWM War Memorials Register 37741 and 37773",
+        "url": "https://memorials.iwm.org.uk/memorial/37741"
+      },
+      "confidence": "probable",
+      "changeNote": "Two Leicester-area memorials, which fit his father's home at Oadby.",
+      "headline_de": "John Herbert FitzMaurice ist auf dem Kriegerdenkmal von Oadby und auf der Tafel zum Ersten Weltkrieg in St Mary Magdalene, Knighton, Leicester, genannt.",
+      "changeNote_de": "Zwei Denkmäler im Raum Leicester, die zum Wohnsitz seines Vaters in Oadby passen.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-fitzmaurice-portrait",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "A portrait photograph of John Herbert FitzMaurice is on the IWM Lives of the First World War website.",
+      "findType": "photo",
+      "source": {
+        "text": "IWM Lives of the First World War, life story 2475555",
+        "url": "https://livesofthefirstworldwar.iwm.org.uk/lifestory/2475555"
+      },
+      "confidence": "probable",
+      "changeNote": "Linked, not copied, because its reuse terms are not stated.",
+      "headline_de": "Ein Porträtfoto von John Herbert FitzMaurice steht auf der Website IWM Lives of the First World War.",
+      "changeNote_de": "Verlinkt, nicht kopiert, weil die Bedingungen für die Weiterverwendung nicht angegeben sind.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "isabel-bennion-marriage-1896",
+      "personIds": [
+        "isabel-bennion",
+        "john-rupert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "John Rupert FitzMaurice married Isabel Bennion early in 1896, registered in the Lichfield district.",
+      "findType": "connection",
+      "source": {
+        "text": "FreeBMD, marriages, March quarter 1896, Lichfield 6b 565; Oadby Remembers",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      "confidence": "probable",
+      "changeNote": "His first marriage.",
+      "headline_de": "John Rupert FitzMaurice heiratete Isabel Bennion Anfang 1896; die Heirat wurde im Bezirk Lichfield registriert.",
+      "changeNote_de": "Seine erste Ehe.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "isabel-fitzmaurice-death-1905",
+      "personIds": [
+        "isabel-bennion"
+      ],
+      "placeIds": [
+        "sutton-coldfield-cemetery",
+        "gorleston-on-sea"
+      ],
+      "headline": "Isabel FitzMaurice died on 1 August 1905, aged 35, and her gravestone is in Sutton Coldfield Cemetery.",
+      "findType": "record",
+      "source": {
+        "text": "Gravestone (photograph on IWM Lives 2475555); FreeBMD deaths, September quarter 1905, Yarmouth 4b 20",
+        "url": "https://memorials.iwm.org.uk/memorial/68733"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Two new map pins, and the stone that names her \"only son\".",
+      "headline_de": "Isabel FitzMaurice starb am 1. August 1905 im Alter von 35 Jahren, und ihr Grabstein steht auf dem Sutton Coldfield Cemetery.",
+      "changeNote_de": "Zwei neue Kartennadeln, und der Stein, der ihren \"only son\" nennt.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "engine-isabel-named-after-wife",
+      "personIds": [
+        "isabel-bennion",
+        "john-rupert-fitzmaurice"
+      ],
+      "placeIds": [
+        "old-cliffe-hill-quarry-markfield"
+      ],
+      "headline": "The Cliffe Hill quarry engine Isabel, delivered in 1897, was named after John Rupert FitzMaurice's wife Isabel.",
+      "findType": "connection",
+      "source": {
+        "text": "Amerton Railway, Isabel",
+        "url": "https://amertonrailway.co.uk/locomotives/steam/isabel/"
+      },
+      "confidence": "probable",
+      "changeNote": "Connects the family to the locomotive pictured on the quarry page.",
+      "headline_de": "Die Lokomotive Isabel des Steinbruchs Cliffe Hill, geliefert 1897, wurde nach Isabel benannt, der Ehefrau von John Rupert FitzMaurice.",
+      "changeNote_de": "Verbindet die Familie mit der Lokomotive, die auf der Steinbruchseite abgebildet ist.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "mary-isabel-fitzmaurice-birth-1899",
+      "personIds": [
+        "mary-isabel-fitzmaurice"
+      ],
+      "placeIds": [
+        "leicester"
+      ],
+      "headline": "John Rupert FitzMaurice probably had a daughter, Mary Isabel, born at Leicester in 1899.",
+      "findType": "person",
+      "source": {
+        "text": "FreeBMD, births, December quarter 1899, Leicester 7a 281; Oadby Remembers",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      "confidence": "probable",
+      "changeNote": "A new person on the tree.",
+      "headline_de": "John Rupert FitzMaurice hatte wahrscheinlich eine Tochter, Mary Isabel, 1899 in Leicester geboren.",
+      "changeNote_de": "Eine neue Person im Stammbaum.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "maria-adelaide-wood-marriage-1907",
+      "personIds": [
+        "maria-adelaide-wood",
+        "john-rupert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "John Rupert FitzMaurice married again on 4 July 1907, to Maria Adelaide Wood, at Petersham, Surrey.",
+      "findType": "person",
+      "source": {
+        "text": "Oadby Remembers; FreeBMD, marriages, September quarter 1907, Richmond (Surrey) 2a 1057",
+        "url": "https://www.oadbyremembers.org.uk/roll-of-honour/j-h-fitzmaurice/"
+      },
+      "confidence": "probable",
+      "changeNote": "His second wife, a new person on the tree.",
+      "headline_de": "John Rupert FitzMaurice heiratete am 4. Juli 1907 erneut, und zwar Maria Adelaide Wood, in Petersham, Surrey.",
+      "changeNote_de": "Seine zweite Ehefrau, eine neue Person im Stammbaum.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-rupert-homes-1901-1911",
+      "personIds": [
+        "john-rupert-fitzmaurice"
+      ],
+      "placeIds": [
+        "westcotes-drive-leicester",
+        "cliveden-manor-road-oadby"
+      ],
+      "headline": "John Rupert FitzMaurice's family lived in Westcotes Drive, Leicester, in 1901 and at Cliveden, Manor Road, Oadby, by 1911.",
+      "findType": "place",
+      "source": {
+        "text": "Oadby Remembers, J.H. Fitzmaurice",
+        "url": "https://www.oadbyremembers.org.uk/roll-of-honour/j-h-fitzmaurice/"
+      },
+      "confidence": "probable",
+      "changeNote": "Two new homes on the map.",
+      "headline_de": "Die Familie von John Rupert FitzMaurice wohnte 1901 in Westcotes Drive, Leicester, und spätestens 1911 in Cliveden, Manor Road, Oadby.",
+      "changeNote_de": "Zwei neue Wohnsitze auf der Karte.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-rupert-manager-1896-lease-letters",
+      "personIds": [
+        "john-rupert-fitzmaurice"
+      ],
+      "placeIds": [
+        "old-cliffe-hill-quarry-markfield"
+      ],
+      "headline": "Letters of 1896 at the Leicestershire Record Office name J. R. Fitzmaurice as manager of the Cliffe Hill Granite Co.",
+      "findType": "record",
+      "source": {
+        "text": "Record Office for Leicestershire, Leicester and Rutland, DG 9/357",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/892ad8d0-1363-40ed-9901-75386990e561"
+      },
+      "confidence": "confirmed",
+      "changeNote": "A contemporary record of him running the quarry.",
+      "headline_de": "Briefe von 1896 im Leicestershire Record Office nennen J. R. Fitzmaurice als Betriebsleiter der Cliffe Hill Granite Co.",
+      "changeNote_de": "Ein zeitgenössischer Beleg dafür, dass er den Steinbruch führte.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "cliffe-hill-tramway-lease-1897",
+      "personIds": [],
+      "placeIds": [
+        "old-cliffe-hill-quarry-markfield"
+      ],
+      "headline": "A lease of 12 February 1897 let land beside Billa Barrow Lane, Markfield, to the Cliffe Hill Granite Co. for its light railway, at 45 pounds a year.",
+      "findType": "record",
+      "source": {
+        "text": "Record Office for Leicestershire, Leicester and Rutland, DG 9/358 to 359",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/79ffb301-aefd-441e-a026-a87656cda540"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Dates the start of the quarry railway.",
+      "headline_de": "Ein Pachtvertrag vom 12. Februar 1897 überließ der Cliffe Hill Granite Co. Land neben der Billa Barrow Lane in Markfield für ihre leichte Bahn, zu 45 pounds a year.",
+      "changeNote_de": "Datiert den Beginn der Steinbruchbahn.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "cliffe-hill-company-records-survive",
+      "personIds": [],
+      "placeIds": [
+        "old-cliffe-hill-quarry-markfield"
+      ],
+      "headline": "The Cliffe Hill Granite Company's own minutes, letter books, plans and photograph albums, 1890 to 1979, survive in private hands, with enquiries through the Leicestershire Record Office.",
+      "findType": "record",
+      "source": {
+        "text": "The National Archives, Discovery (N13796580)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/N13796580"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The best hope of photographs of John Rupert and the early quarry.",
+      "headline_de": "Die eigenen Protokolle, Briefbücher, Pläne und Fotoalben der Cliffe Hill Granite Company, 1890 bis 1979, sind in Privatbesitz erhalten; Anfragen laufen über das Leicestershire Record Office.",
+      "changeNote_de": "Die beste Hoffnung auf Fotos von John Rupert und vom frühen Steinbruch.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "markfield-estates-1937",
+      "personIds": [
+        "john-rupert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "In October 1937 J. R. Fitzmaurice, as chairman, signed the resolution to wind up Markfield Estates Ltd.",
+      "findType": "record",
+      "source": {
+        "text": "London Gazette, Issue 34450, page 6848",
+        "url": "https://www.thegazette.co.uk/London/issue/34450/page/6848"
+      },
+      "confidence": "probable",
+      "changeNote": "A second family company; the liquidator was later John Rupert's executor.",
+      "image": "images/records/notebook/1937-london-gazette-34450-p6848-markfield-estates-j-r-fitzmaurice.jpg",
+      "imageAlt": "London Gazette, 2 November 1937, the Markfield Estates Limited notice signed J. R. Fitzmaurice, Chairman, boxed",
+      "headline_de": "Im Oktober 1937 unterzeichnete J. R. Fitzmaurice als Vorsitzender den Beschluss, Markfield Estates Ltd abzuwickeln.",
+      "changeNote_de": "Eine zweite Familienfirma; der Liquidator wurde später der Testamentsvollstrecker von John Rupert.",
+      "imageAlt_de": "London Gazette, 2. November 1937, die Mitteilung zu Markfield Estates Limited, unterzeichnet J. R. Fitzmaurice, Chairman, eingerahmt",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "40-fisher-street-map-pin",
+      "personIds": [
+        "herbert-andrews-sr",
+        "lucy-andrews",
+        "mr-hg-andrews"
+      ],
+      "placeIds": [
+        "40-fisher-street"
+      ],
+      "headline": "40 Fisher Street, Canning Town, home of Herbert and Lucy Andrews from 1911 to 1941, is now on the map.",
+      "findType": "place",
+      "source": {
+        "text": "CWGC civilian war dead (Fold3 copy) and the 1911 census",
+        "url": "https://www.fold3.com/record/746927422"
+      },
+      "confidence": "confirmed",
+      "changeNote": "A new map pin for Ron's grandparents' house.",
+      "headline_de": "40 Fisher Street, Canning Town, das Zuhause von Herbert und Lucy Andrews von 1911 bis 1941, steht jetzt auf der Karte.",
+      "changeNote_de": "Eine neue Kartennadel für das Haus von Rons Großeltern.",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-11-27",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "herbert-william-andrews-birth-date",
+      "personIds": [
+        "herbert-andrews",
+        "mr-hg-andrews"
+      ],
+      "placeIds": [
+        "west-ham-registration-district"
+      ],
+      "headline": "Henry George Andrews's army record gives his son Herbert William's birth as 17 July 1916 at West Ham, and his marriage to Rosina Maud Cousins at St Andrew's, Plaistow, on 18 April 1915.",
+      "findType": "record",
+      "source": {
+        "text": "British Army WW1 service record (TNA WO 363), Henry George Andrews, page 3, Fold3 image 414348639",
+        "url": "https://www.fold3.com/image/414348639/andrews-henry-george-page-3-uk-wwi-british-army-service-records-1914-1920"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Herbert William's exact birth date added; the marriage also agrees with FreeBMD, June quarter 1915, West Ham 4a 305.",
+      "image": "images/records/notebook/1915-henry-george-andrews-wo363-fold3-414348639-p3-marriage-and-child.jpg",
+      "imageAlt": "Henry George Andrews's army record, page 3, the marriage and children lines boxed",
+      "headline_de": "Die Heeresakte von Henry George Andrews gibt die Geburt seines Sohnes Herbert William mit dem 17. Juli 1916 in West Ham an und seine Heirat mit Rosina Maud Cousins in St Andrew's, Plaistow, am 18. April 1915.",
+      "changeNote_de": "Das genaue Geburtsdatum von Herbert William ist ergänzt; die Heirat stimmt außerdem mit FreeBMD überein, June quarter 1915, West Ham 4a 305.",
+      "imageAlt_de": "Heeresakte von Henry George Andrews, Seite 3, die Zeilen zur Ehe und zu den Kindern eingerahmt",
+      "foundBy_de": "Stuart, Genealogie der britischen Familie"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "de-ruvigny-john-herbert-printed-page-59",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "John Herbert FitzMaurice's entry in De Ruvigny's Roll of Honour has been read. It is on printed page 59 of Volume 5, not page 62 as an earlier index said.",
+      "findType": "correction",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The page number is corrected and the entry is now transcribed and shown, outlined in red on the page.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-parents-de-ruvigny",
+      "personIds": [
+        "john-herbert-fitzmaurice",
+        "john-rupert-fitzmaurice",
+        "isabel-bennion"
+      ],
+      "placeIds": [
+        "cliveden-manor-road-oadby"
+      ],
+      "headline": "De Ruvigny's Roll of Honour calls John Herbert FitzMaurice the only son of John Rupert Fitzmaurice, of Cliveden, Manor Road, Leicester, and his wife Isabel, daughter of the late Herbert Bennion of Weeford.",
+      "findType": "connection",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "probable",
+      "changeNote": "His parentage stays probable, but is now backed by a published account that names both parents and his mother's maiden name. It was compiled from details the family sent in, so it is not proof. The official birth index entry with the mother's maiden name would settle it.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-birth-date-de-ruvigny",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [
+        "leicester"
+      ],
+      "headline": "John Herbert FitzMaurice was born at Leicester on 23 June 1898, says De Ruvigny's Roll of Honour, as Oadby Remembers also does.",
+      "findType": "record",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "probable",
+      "changeNote": "The birth day is now given by two sources, and fits the registration in the September quarter of 1898.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-head-boy-shrewsbury",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "John Herbert FitzMaurice was head boy, on the modern side, at Shrewsbury School, says De Ruvigny's Roll of Honour.",
+      "findType": "record",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "probable",
+      "changeNote": "A new detail about his schooldays, from the family's own account. The school's records have not yet been checked.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-otc-sergeant",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "John Herbert FitzMaurice was a sergeant in the Officers' Training Corps at Shrewsbury School, says De Ruvigny's Roll of Honour.",
+      "findType": "record",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "probable",
+      "changeNote": "A new detail about his schooldays, from the family's own account.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-chartered-accountants-prize",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "John Herbert FitzMaurice passed first in England and Wales in the preliminary Chartered Accountants' examination and received the society's prize, says De Ruvigny's Roll of Honour.",
+      "findType": "record",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "probable",
+      "changeNote": "A new detail. The year is not given.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-gazetted-23-november-1917",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "De Ruvigny's Roll of Honour says John Herbert FitzMaurice was gazetted a second lieutenant in the 6th Shropshire Light Infantry on 23 November 1917.",
+      "findType": "record",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "unverified",
+      "changeNote": "This day does not match the London Gazette entries already on the site, which give 31 October 1917, so the date is an open question until the Gazette for late November 1917 or his officer's file is checked.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-france-27-december-1917",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [
+        "france-ef"
+      ],
+      "headline": "John Herbert FitzMaurice went to France and Flanders with the Expeditionary Force on 27 December 1917, say De Ruvigny's Roll of Honour (the day) and Oadby Remembers (the year).",
+      "findType": "record",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "probable",
+      "changeNote": "A date is added to his service; the medal card or war diary could confirm it.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-wounded-and-missing-1918",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [
+        "st-quentin-front-1918"
+      ],
+      "headline": "De Ruvigny's Roll of Honour says John Herbert FitzMaurice was reported wounded and missing near St Quentin on 25 March 1918, and was later assumed killed in action on or about that date.",
+      "findType": "record",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "probable",
+      "changeNote": "The date and place already stood on the site; 'wounded' is new, from the family's account.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-unmarried",
+      "personIds": [
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [],
+      "headline": "De Ruvigny's Roll of Honour records John Herbert FitzMaurice as unmarried.",
+      "findType": "record",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "probable",
+      "changeNote": "He had no wife or children; this fits his age of 19.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-rupert-home-cliveden-manor-road-1918",
+      "personIds": [
+        "john-rupert-fitzmaurice",
+        "john-herbert-fitzmaurice"
+      ],
+      "placeIds": [
+        "cliveden-manor-road-oadby"
+      ],
+      "headline": "De Ruvigny's Roll of Honour gives John Rupert FitzMaurice's address, after March 1918, as Cliveden, Manor Road, Leicester, the house in Oadby that Oadby Remembers places him in by 1911.",
+      "findType": "record",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "probable",
+      "changeNote": "The same house is now named in two sources.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "herbert-bennion-of-weeford",
+      "personIds": [
+        "herbert-bennion",
+        "isabel-bennion"
+      ],
+      "placeIds": [
+        "st-marys-weeford"
+      ],
+      "headline": "Isabel Bennion, John Rupert FitzMaurice's first wife, was the daughter of the late Herbert Bennion of Weeford, near Lichfield, says De Ruvigny's Roll of Honour. Herbert Bennion is now on the tree.",
+      "findType": "person",
+      "source": {
+        "text": "De Ruvigny's Roll of Honour, Volume 5, printed page 59 (Ancestry, collection 60454, record 7050)",
+        "url": "https://www.ancestry.com/search/collections/60454/records/7050"
+      },
+      "confidence": "probable",
+      "changeNote": "A new person: Isabel's father, who had died by the time the entry was written. Weeford fits the Lichfield-district marriage of 1896 and the 1898 baptism at Weeford.",
+      "image": "images/records/notebook/de-ruvigny-vol5-p59-john-herbert-fitzmaurice.jpg",
+      "imageAlt": "De Ruvigny's Roll of Honour, Volume 5, printed page 59, the entry for John Herbert Fitzmaurice outlined in red"
+    },
+    {
+      "found": "2026-12-01",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "john-herbert-birth-index-ancestry-copy",
+      "personIds": [
+        "john-herbert-fitzmaurice",
+        "mary-isabel-fitzmaurice"
+      ],
+      "placeIds": [
+        "leicester"
+      ],
+      "headline": "Ancestry's copy of the birth index agrees with the registrations of John Herbert FitzMaurice (Leicester 7a 277, September quarter 1898) and Mary Isabel FitzMaurice (7a 281, December quarter 1899), but gives no mother's maiden name.",
+      "findType": "record",
+      "source": {
+        "text": "England and Wales Civil Registration Birth Index (Ancestry, collection 8912, records 3467718 and 3467852)",
+        "url": "https://www.ancestry.com/search/collections/8912/records/3467718"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The registrations are checked a second time, and it is now clear this index cannot name the mother. The free GRO online index still can.",
+      "image": "images/records/notebook/1898-q3-birth-index-john-herbert-fitzmaurice-leicester-7a-277.jpg",
+      "imageAlt": "Ancestry's birth index record for John Herbert Fitzmaurice, September quarter 1898, Leicester, volume 7a, page 277, outlined in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-hg-death-cert-war-operations",
+      "personIds": [
+        "mr-hg-andrews"
+      ],
+      "placeIds": [
+        "23-sutton-court-road"
+      ],
+      "headline": "Henry George Andrews's death certificate: \"Dead body found\" on 20 April 1941 at 23 Sutton Court Road, a munition worker aged 52, cause \"War Operations\", reported by the Town Clerk of West Ham.",
+      "findType": "record",
+      "source": {
+        "text": "Death certificate, Henry George Andrews, 20 April 1941, West Ham, entry 142",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/f38f559a-3b94-4fc5-88e3-1c924a2b4f69"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Explains the 19 or 20 April question: the war graves date is the raid, the certificate date is when he was found. Ledger C0880 to C0882.",
+      "image": "images/records/s60/henry-george-andrews-death-1941-entry142-highlighted.jpg",
+      "imageAlt": "Death certificate entry 142, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-rosina-death-cert-friendly-society",
+      "personIds": [
+        "mrs-hg-andrews"
+      ],
+      "placeIds": [
+        "23-sutton-court-road"
+      ],
+      "headline": "Rosina Maud Andrews's death certificate, entry 143, was copied on 19 May 1941 for the Friendly Societies Acts, which points to a burial or insurance claim.",
+      "findType": "record",
+      "source": {
+        "text": "Death certificate, Rosina Maud Andrews, 20 April 1941, West Ham, entry 143",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155247271/media/91fc79df-3f8b-4b13-aa39-a06dfe8fac64"
+      },
+      "confidence": "confirmed",
+      "changeNote": "New. Ledger C0883.",
+      "image": "images/records/s60/rosina-maud-andrews-death-1941-entry143-highlighted.jpg",
+      "imageAlt": "Death certificate entry 143, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-sidney-found-at-corner",
+      "personIds": [
+        "sidney-andrews"
+      ],
+      "placeIds": [
+        "sutton-court-road-upperton-road"
+      ],
+      "headline": "Sidney George Andrews was found on 20 April 1941 at the junction of Sutton Court Road and Upperton Road, not in the house.",
+      "findType": "record",
+      "source": {
+        "text": "Death certificate, Sidney George Andrews, 20 April 1941, West Ham, entry 144",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155250202/media/242a1425-57b4-4450-a98f-b1cbbf39fd0f"
+      },
+      "confidence": "confirmed",
+      "changeNote": "New place of death. Ledger C0884.",
+      "image": "images/records/s60/sidney-george-andrews-death-1941-entry144-highlighted.jpg",
+      "imageAlt": "Death certificate entry 144, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-raid-19-april-1941",
+      "personIds": [
+        "mr-hg-andrews",
+        "mrs-hg-andrews",
+        "sidney-andrews"
+      ],
+      "placeIds": [
+        "23-sutton-court-road"
+      ],
+      "headline": "The raid that killed them, on the night of 19 April 1941, was one of the heaviest on London of the war, with over a thousand tons of bombs claimed.",
+      "findType": "record",
+      "source": {
+        "text": "Titmuss, Problems of Social Policy (HMSO 1950), chapter XVI",
+        "url": "http://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-16.html"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Context for the deaths. Bomb Sight was down, so no bomb map for the street yet.",
+      "image": "images/records/s60/henry-george-andrews-death-1941-entry142-highlighted.jpg",
+      "imageAlt": "Death certificate of Henry George Andrews"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-herbert-birth-1865",
+      "personIds": [
+        "herbert-andrews-sr",
+        "george-andrews",
+        "alice-andrews"
+      ],
+      "placeIds": [
+        "totternhoe-bedfordshire"
+      ],
+      "headline": "Herbert Andrews was born on 12 November 1865 at Totternhoe, son of George Andrews, farm labourer, and Alice formerly Field, who signed with her mark.",
+      "findType": "record",
+      "source": {
+        "text": "Birth certificate, Herbert Andrews, 12 November 1865, Totternhoe, entry 242",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155255223/media/718f61fa-2e83-487b-b8b8-3aeb1ccfef03"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Proves Alice's maiden name Field and shows Herbert was 85, not 84, at his death. Ledger C0885, C0886.",
+      "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+      "imageAlt": "Birth certificate entry 242, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-herbert-death-1951",
+      "personIds": [
+        "herbert-andrews-sr",
+        "herbert-andrews"
+      ],
+      "placeIds": [
+        "central-home-leytonstone",
+        "40-fisher-street"
+      ],
+      "headline": "Herbert Andrews died on 1 January 1951 at Langthorne Hospital, a retired journeyman baker of 40 Fisher Street; his grandson H. W. Andrews of 29 Haldane Road, East Ham, registered the death.",
+      "findType": "record",
+      "source": {
+        "text": "Death certificate, Herbert Andrews, 1 January 1951, Leyton, entry 374",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155255223/media/f50f98b7-8b00-4308-b5ce-e1c0c89f9ca7"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Replaces the index estimate. Ledger C0887.",
+      "image": "images/records/s60/herbert-andrews-death-1951-entry374-highlighted.jpg",
+      "imageAlt": "Death certificate entry 374, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-lucy-death-central-home",
+      "personIds": [
+        "lucy-andrews",
+        "herbert-andrews-sr"
+      ],
+      "placeIds": [
+        "central-home-leytonstone"
+      ],
+      "headline": "Lucy Andrews died on 23 July 1932 at the Central Home, Leytonstone, the old West Ham workhouse, and was buried in grave 50257, East London Cemetery.",
+      "findType": "record",
+      "source": {
+        "text": "Death certificate, Lucy Andrews, 23 July 1932, Central Home, Leytonstone, entry 400",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155257009/media/5a09895d-7eca-42a8-9e9e-9ef8ef888a6e"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Confirms the 2026-12-03 index find. Herbert died in the same institution in 1951. Ledger C0888, C0889.",
+      "image": "images/records/s60/lucy-andrews-death-1932-entry400-highlighted.jpg",
+      "imageAlt": "Death certificate entry 400, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-rosina-birth-1881",
+      "personIds": [
+        "mrs-hg-andrews",
+        "william-cousins",
+        "annie-cousins"
+      ],
+      "placeIds": [
+        "118-keeton-road"
+      ],
+      "headline": "Rosina Maud Cousins was born on 14 November 1881 at 118 Keetons Road, Bermondsey; her mother signed the register.",
+      "findType": "record",
+      "source": {
+        "text": "Birth certificate, Rosina Maud Cousins, 14 November 1881, 118 Keetons Road, entry 183",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155247271/media/bccfd557-3560-40bd-8858-f45bfe0b6a32"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Certificate now seen. Ledger C0890.",
+      "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg",
+      "imageAlt": "Birth certificate entry 183, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-arthur-cousins-drowned-1912",
+      "personIds": [
+        "arthur-edward-cousins"
+      ],
+      "placeIds": [
+        "victoria-docks",
+        "20-devonshire-road-custom-house"
+      ],
+      "headline": "Arthur Edward Cousins, meat porter, 40, of 20 Devonshire Road, Custom House, was found drowned in the Victoria Dock on 28 January 1912; an inquest followed.",
+      "findType": "record",
+      "source": {
+        "text": "Death certificate, Arthur Edward Cousins, 28 January 1912, Victoria Dock, entry 298",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/188975892/media/9012c7fe-44d2-4ea5-a062-97250e46fe36"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Proves the family story. Ledger C0891.",
+      "image": "images/records/s60/arthur-edward-cousins-death-1912-entry298-highlighted.jpg",
+      "imageAlt": "Death certificate entry 298, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-marriage-1915-certificate",
+      "personIds": [
+        "mr-hg-andrews",
+        "mrs-hg-andrews",
+        "herbert-andrews-sr",
+        "william-cousins"
+      ],
+      "placeIds": [
+        "st-andrews-plaistow"
+      ],
+      "headline": "The 1915 marriage certificate: Henry George Andrews, 25, clerk; Rosina Maud Cousins, 33; witnesses Annie Amelia Mann and Robert Cecil Curd.",
+      "findType": "record",
+      "source": {
+        "text": "Marriage certificate, Henry George Andrews and Rosina Maud Cousins, St Andrew, Plaistow, 18 April 1915, entry 160",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/4c5c108e-ad70-45d4-b08d-5212ab97bcd8"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Witnesses are new. Ledger C0892.",
+      "image": "images/records/s60/henry-george-andrews-marriage-1915-entry160-highlighted.jpg",
+      "imageAlt": "Marriage entry 160, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-hw-marriage-1940",
+      "personIds": [
+        "herbert-andrews",
+        "christina-knight",
+        "mr-hg-andrews",
+        "florence-cecilia-roberts"
+      ],
+      "placeIds": [
+        "st-georges-east-ham",
+        "27-haldane-road-east-ham"
+      ],
+      "headline": "Herbert William Andrews, photographer's assistant, married Christina Margaret Knight, typist, at St George's, East Ham, on 6 July 1940; witnesses Florence Cecilia Knight and H. G. Andrews.",
+      "findType": "record",
+      "source": {
+        "text": "Marriage certificate, Herbert William Andrews and Christina Margaret Knight, St George, East Ham, 6 July 1940, entry 143",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155240812/media/5cda1858-79c7-4d63-80ca-410a42f4e267"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Upgrades the index match to a fact. Ledger C0893.",
+      "image": "images/records/s60/herbert-william-andrews-marriage-1940-entry143-highlighted.jpg",
+      "imageAlt": "Marriage entry 143, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-hw-death-2009",
+      "personIds": [
+        "herbert-andrews"
+      ],
+      "placeIds": [
+        "colchester-general-hospital"
+      ],
+      "headline": "Herbert William Andrews died on 12 January 2009 at Colchester General Hospital, aged 92, a retired company director and widower.",
+      "findType": "record",
+      "source": {
+        "text": "Death certificate, Herbert William Andrews, 12 January 2009, Colchester General Hospital",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155240812/media/5bb8abd8-f3cb-4b88-a2cc-e2d2180a7d6c"
+      },
+      "confidence": "confirmed",
+      "changeNote": "His death was unknown before. Ledger C0894.",
+      "image": "images/records/s60/herbert-william-andrews-death-2009.jpg",
+      "imageAlt": "Death certificate, informant address covered"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-ron-marriage-1950-certificate",
+      "personIds": [
+        "ronald-andrews",
+        "patricia-andrews",
+        "reg-fitzmaurice"
+      ],
+      "placeIds": [
+        "st-marys-church-wanstead",
+        "28-deynecourt-gardens-wanstead"
+      ],
+      "headline": "Ron and Pat's marriage certificate, 11 February 1950: Ron a solicitor's managing clerk of 28 Deynecourt Gardens, Wanstead; Pat's father a production engineer; witnesses B. R. FitzMaurice and L. R. Cullingford; rector A. C. Gates, M.A.",
+      "findType": "record",
+      "source": {
+        "text": "Marriage certificate, Ronald Andrews and Patricia Mary FitzMaurice, Wanstead parish church, 11 February 1950, entry 400",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155247976/media/23a85a38-c018-43fb-9fe0-e25bd78177e6"
+      },
+      "confidence": "confirmed",
+      "changeNote": "\"Clerk (Dec.)\" for Ron's father is logged as a minor conflict. Ledger C0895 to C0898.",
+      "image": "images/records/s60/ron-andrews-patricia-fitzmaurice-marriage-1950-entry400-highlighted.jpg",
+      "imageAlt": "Marriage entry 400 and witnesses, boxed in red"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-cullingford-candidate",
+      "personIds": [
+        "ronald-andrews"
+      ],
+      "placeIds": [],
+      "headline": "The witness L. R. Cullingford may be Laurence R. Cullingford, born early 1922 at Hammersmith. Not proved.",
+      "findType": "record",
+      "source": {
+        "text": "FreeBMD: Laurence R Cullingford, birth, March quarter 1922, Hammersmith 1a 298, mother Bailey",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      "confidence": "unverified",
+      "changeNote": "LEAD. Ledger C0899.",
+      "image": "images/records/notebook/freebmd-birth-laurence-r-cullingford-1922q1-hammersmith.png",
+      "imageAlt": "FreeBMD birth entry, boxed"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-henry-birth-1889",
+      "personIds": [
+        "mr-hg-andrews",
+        "herbert-andrews-sr",
+        "lucy-andrews"
+      ],
+      "placeIds": [
+        "17-albert-street-st-albans"
+      ],
+      "headline": "Henry George Andrews was born on 8 April 1889 at 17 Albert Street, St Albans; his father Herbert, a baker, registered him.",
+      "findType": "record",
+      "source": {
+        "text": "Birth certificate, Henry George Andrews, 8 April 1889, 17 Albert Street, St Albans, entry 380",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/7f4bd1fb-c960-4e2e-9f45-c08b39d4580f"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Exact birthplace is new. Ledger C0900.",
+      "image": "images/records/s60/henry-george-andrews-birth-1889.jpg",
+      "imageAlt": "Birth certificate"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-dock-clerk-1916-1923",
+      "personIds": [
+        "mr-hg-andrews"
+      ],
+      "placeIds": [
+        "23-sutton-court-road"
+      ],
+      "headline": "Henry George Andrews was a dock clerk when his sons Herbert William (17 July 1916) and Sidney George (6 March 1923) were born at 23 Sutton Court Road.",
+      "findType": "record",
+      "source": {
+        "text": "Birth certificate, Sidney George Andrews, 6 March 1923, 23 Sutton Court Road, entry 398",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155250202/media/6cc2715a-e948-49e9-aad9-457eafa85a3d"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Explains \"Clerk\" on the 1950 certificate. Ledger C0901, C0902.",
+      "image": "images/records/s60/sidney-george-andrews-birth-1923.jpg",
+      "imageAlt": "Birth certificate"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-lucy-birth-1865",
+      "personIds": [
+        "lucy-andrews",
+        "henry-stacey",
+        "mary-stacey"
+      ],
+      "placeIds": [
+        "gammons-farm-watford"
+      ],
+      "headline": "Lucy Stacey was born on 27 March 1865 at Gammons Farm, Watford, daughter of Henry Stacey, farm labourer, and Mary formerly Walter.",
+      "findType": "record",
+      "source": {
+        "text": "Birth certificate, Lucy Stacey, 27 March 1865, Gammons Farm, Watford, entry 338",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155257009/media/ce9be46f-d4fa-49d3-b3fd-26a6e85e5108"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Ledger C0903.",
+      "image": "images/records/s60/lucy-stacey-birth-1865.jpg",
+      "imageAlt": "Birth certificate"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-marriage-1888-certificate",
+      "personIds": [
+        "herbert-andrews-sr",
+        "lucy-andrews",
+        "george-andrews",
+        "henry-stacey"
+      ],
+      "placeIds": [],
+      "headline": "The 1888 marriage certificate: Herbert Andrews, 22, baker of St Albans, and Lucy Stacey, 23, of Bushey, married by banns at Bushey on 17 May 1888; both fathers labourers.",
+      "findType": "record",
+      "source": {
+        "text": "Marriage certificate, Herbert Andrews and Lucy Stacey, parish church, Bushey, 17 May 1888, entry 40",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155255223/media/505a149c-8a3f-4a91-b261-c898827a2b34"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Ledger C0904.",
+      "image": "images/records/s60/herbert-andrews-lucy-stacey-marriage-1888.jpg",
+      "imageAlt": "Marriage certificate"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-may-cousins-birth-death",
+      "personIds": [
+        "may-florence-cousins",
+        "ronald-andrews"
+      ],
+      "placeIds": [
+        "ashford-hospital-stanwell"
+      ],
+      "headline": "May Florence Cousins was born on 7 May 1886 in West Ham and died on 27 September 1971 at Ashford Hospital; her nephew Ron registered her death.",
+      "findType": "record",
+      "source": {
+        "text": "Death certificate, May Florence Cousins, 27 September 1971, Ashford Hospital, Stanwell",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/188983140/media/0238fdc1-7d20-4dc3-906d-c67696b3e808"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Ledger C0905, C0906.",
+      "image": "images/records/s60/may-florence-cousins-death-1971.jpg",
+      "imageAlt": "Death certificate"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-amelia-birth-1877",
+      "personIds": [
+        "amelia-ann-cousins",
+        "william-cousins"
+      ],
+      "placeIds": [
+        "10-culloden-street-bow"
+      ],
+      "headline": "Amelia Cousins was born on 3 July 1877 at 10 Culloden Street, Bow; her father William was a wharf clerk.",
+      "findType": "record",
+      "source": {
+        "text": "Birth certificate, Amelia Cousins, 3 July 1877, 10 Culloden Street, Bow, entry 250",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/188978345/media/c947d004-635d-4d5b-b9f7-d4a35803047c"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Ledger C0907.",
+      "image": "images/records/s60/amelia-annie-cousins-birth-1877.jpg",
+      "imageAlt": "Birth certificate"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-herbert-siblings",
+      "personIds": [
+        "albert-andrews-1868",
+        "isabel-andrews-1871",
+        "mary-andrews-1878",
+        "lillie-andrews-1882",
+        "george-andrews",
+        "alice-andrews"
+      ],
+      "placeIds": [
+        "totternhoe-bedfordshire",
+        "high-cross-aldenham"
+      ],
+      "headline": "Herbert Andrews had at least four brothers and sisters: Albert (1868), Isabel (1871), Mary (1878) and Lillie Catherine Alice (1882).",
+      "findType": "record",
+      "source": {
+        "text": "Birth certificates of Albert (1868), Isabel (1871), Mary (1878) and Lillie Catherine Alice Andrews (1882)",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/164953727/media/e7d89cb9-9141-47c1-a5c6-0c35b1ba0ac6"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Four new people. Ledger C0908.",
+      "image": "images/records/s60/albert-andrews-birth-1868.jpg",
+      "imageAlt": "Birth certificate of Albert Andrews"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-grave-45187-and-50257",
+      "personIds": [
+        "mr-hg-andrews",
+        "mrs-hg-andrews",
+        "sidney-andrews",
+        "herbert-andrews-sr",
+        "lucy-andrews"
+      ],
+      "placeIds": [
+        "east-london-cemetery"
+      ],
+      "headline": "Henry George, Rosina, Sidney and Herbert lie in private grave 45187 at East London Cemetery; Lucy is in grave 50257 nearby.",
+      "findType": "record",
+      "source": {
+        "text": "In loving memory card, Lucy Andrews, 1932",
+        "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155257009/media/45961a7b-8e5e-49c5-9cd7-8cefe5182450"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Lucy's card is new. Ledger C0889.",
+      "image": "images/records/s60/lucy-andrews-memorial-card-1932.jpg",
+      "imageAlt": "Memorial card for Lucy Andrews"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-ron-death-2009",
+      "personIds": [
+        "ronald-andrews",
+        "herbert-andrews"
+      ],
+      "placeIds": [],
+      "headline": "Ron died on 1 November 2009, ten months after his brother Herbert; the family's \"2010\" is the year of probate.",
+      "findType": "record",
+      "source": {
+        "text": "Probate calendar: Ronald Andrews, died 1 November 2009, grant 9 February 2010, Oxford",
+        "url": "https://probatesearch.service.gov.uk"
+      },
+      "confidence": "probable",
+      "changeNote": "Upgrades the 2026-12-03 probate lead. Ledger C0909.",
+      "image": "images/records/notebook/probate-andrews-ronald-2009.png",
+      "imageAlt": "Probate calendar entry"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-christina-knight-family",
+      "personIds": [
+        "christina-knight",
+        "john-knight-1884",
+        "florence-cecilia-roberts"
+      ],
+      "placeIds": [],
+      "headline": "Christina Margaret Knight was born in 1919 at West Ham, mother Roberts; her father John Knight, engineer, probably died in 1932, and her mother Florence Cecilia in 1952.",
+      "findType": "record",
+      "source": {
+        "text": "FreeBMD index searches, session 60 (3 December 2026)",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      "confidence": "probable",
+      "changeNote": "New in-law branch from the family tree, checked in FreeBMD. Ledger C0910 to C0912.",
+      "image": "images/records/s60/herbert-william-andrews-marriage-1940-entry143-highlighted.jpg",
+      "imageAlt": "Marriage entry naming Christina's father"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-andrews-holt-ancestors",
+      "personIds": [
+        "george-andrews",
+        "james-andrews-1816",
+        "hannah-holt"
+      ],
+      "placeIds": [],
+      "headline": "The family tree names George Andrews's parents as James Andrews (about 1816 to 1890) and Hannah Holt (about 1818 to 1900); FreeBMD deaths at Luton in 1890 and 1900 fit.",
+      "findType": "connection",
+      "source": {
+        "text": "Christine Ellis family tree on Ancestry (tree 14741613): names and dates as shown",
+        "url": "https://www.ancestry.com/family-tree/tree/14741613/family"
+      },
+      "confidence": "unverified",
+      "changeNote": "LEAD: ten new tree-only ancestors on the Andrews and Holt lines. Ledger C0913 to C0915.",
+      "image": "images/records/notebook/freebmd-death-george-andrews-1892q1-watford-3a-472.png",
+      "imageAlt": "FreeBMD death index"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-field-walter-ancestors",
+      "personIds": [
+        "charles-field",
+        "alice-andrews",
+        "john-walter-1771",
+        "robert-walter"
+      ],
+      "placeIds": [],
+      "headline": "The family tree adds Charles Field (1805 to 1876) as Alice Field's father, and John Walter as Robert Walter's father.",
+      "findType": "connection",
+      "source": {
+        "text": "Christine Ellis family tree on Ancestry (tree 14741613): names and dates as shown",
+        "url": "https://www.ancestry.com/family-tree/tree/14741613/family"
+      },
+      "confidence": "unverified",
+      "changeNote": "LEAD. Ledger C0916.",
+      "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+      "imageAlt": "Birth certificate naming Alice formerly Field"
+    },
+    {
+      "found": "2026-12-03",
+      "foundBy": "Stuart - Genealogy British Family",
+      "id": "s60-portraits-from-tree",
+      "personIds": [
+        "mr-hg-andrews",
+        "mrs-hg-andrews",
+        "sidney-andrews",
+        "herbert-andrews-sr",
+        "herbert-andrews",
+        "may-florence-cousins"
+      ],
+      "placeIds": [],
+      "headline": "Portraits of Henry George, Rosina and Sidney Andrews, Herbert Andrews, Herbert William and Auntie May are now on their pages.",
+      "findType": "photo",
+      "source": {
+        "text": "Family photographs in the Christine Ellis family tree on Ancestry (tree 14741613)",
+        "url": "https://www.ancestry.com/family-tree/tree/14741613/family"
+      },
+      "confidence": "confirmed",
+      "changeNote": "From Christine Ellis's family tree.",
+      "image": "photos/andrews/rosina-maud-andrews-portrait.jpg",
+      "imageAlt": "Portrait of Rosina Maud Andrews"
+    },
+    {
+      "id": "herbert-and-lucy-stacey-andrews-photo-1928",
+      "personIds": [
+        "herbert-andrews-sr",
+        "lucy-andrews"
+      ],
+      "found": "2026-12-03",
+      "headline": "A family photograph, captioned 1928, shows Herbert Andrews and Lucy (Stacey) Andrews standing together in front of a window.",
+      "findType": "photo",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "Photograph from the family, sent by Sebastian Belfiore; caption by Sebastian.",
+        "url": ""
+      },
+      "confidence": "probable",
+      "image": "images/records/notebook/herbert-and-lucy-stacey-andrews-1928.png",
+      "imageAlt": "Black and white photograph of an older woman in a white apron and a man in a flat cap and waistcoat standing in front of a window",
+      "changeNote": "The names and year come from the family caption; nothing on the print gives a place. Lucy died in 1932, so 1928 fits. Original: evidence/s59/herbert-and-lucy-stacey-andrews-1928-family-original.png. Ledger C0874.",
+      "placeIds": []
+    },
+    {
+      "id": "andrews-memorial-cards-grave-45187",
+      "personIds": [
+        "mr-hg-andrews",
+        "mrs-hg-andrews",
+        "sidney-andrews",
+        "herbert-andrews-sr"
+      ],
+      "found": "2026-12-03",
+      "headline": "Funeral cards show Henry George, Rosina Maud and Sidney George Andrews (died 20 April 1941) and Herbert Andrews (died 1 January 1951, aged 84) all interred in private grave 45187, East London Cemetery.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "Funeral cards kept by the family, sent by Sebastian Belfiore; the 1941 card names E. Hitchcock, Undertaker, 378 Barking Road, Plaistow.",
+        "url": ""
+      },
+      "confidence": "probable",
+      "image": "images/records/notebook/andrews-memorial-cards-1941-1951.png",
+      "imageAlt": "Two funeral cards: In Loving Memory of Herbert Andrews, and In Loving Memory of Henry George, Rosina Maud and Sidney George Andrews",
+      "changeNote": "The cards give 20 April 1941; the CWGC record has 19 April (conflict, both the night of the raid). Herbert's death is Q1 1951, Essex South Western 5a 209, age 84 in the GRO index, which agrees (FACT). Ledger C0869 to C0871.",
+      "placeIds": []
+    },
+    {
+      "id": "herbert-andrews-lucy-stacey-marriage-1888",
+      "personIds": [
+        "herbert-andrews-sr",
+        "lucy-andrews"
+      ],
+      "found": "2026-12-03",
+      "headline": "Herbert Andrews and Lucy Stacey are on the same GRO marriage page, Watford 3a 644, in the June quarter of 1888.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "FreeBMD transcription of the GRO marriage index, searched 3 December 2026",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      "confidence": "confirmed",
+      "image": "images/records/notebook/freebmd-marriage-herbert-andrews-lucy-stacey-1888q2-watford-3a-644.png",
+      "imageAlt": "FreeBMD marriages June 1888, Andrews Herbert, Watford 3a 644, boxed",
+      "changeNote": "Agrees with the church extract (Bushey, 17 May 1888). Ledger C0867.",
+      "placeIds": []
+    },
+    {
+      "id": "lucy-andrews-death-1932-west-ham",
+      "personIds": [
+        "lucy-andrews"
+      ],
+      "found": "2026-12-03",
+      "headline": "The likely death of Lucy Andrews is registered in the September quarter of 1932 at West Ham, aged 67, page 4a 153.",
+      "findType": "record",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "FreeBMD transcription of the GRO death index, searched 3 December 2026",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      "confidence": "confirmed",
+      "image": "images/records/notebook/freebmd-death-lucy-andrews-1932q3-westham-4a-153.png",
+      "imageAlt": "FreeBMD deaths September 1932, Andrews Lucy 67 West Ham 4a 153, boxed",
+      "changeNote": "Only Lucy Andrews of the right age in West Ham in 1932; a certificate would make it a fact. Ledger C0868. Now confirmed by the certificate (session 60).",
+      "placeIds": []
+    },
+    {
+      "id": "henry-george-andrews-son-of-herbert-and-lucy",
+      "personIds": [
+        "mr-hg-andrews",
+        "herbert-andrews-sr",
+        "lucy-andrews"
+      ],
+      "found": "2026-12-03",
+      "headline": "Henry George Andrews, killed in April 1941, was the only child of Herbert Andrews and Lucy (Stacey) Andrews.",
+      "findType": "connection",
+      "foundBy": "Stuart - Genealogy British Family",
+      "source": {
+        "text": "1901 and 1911 census households (Hemel Hempstead, Canning Town), St Albans baptism extract, GRO birth index with mother Stacey (St Albans 3a 559, 1889), and the shared grave on the 1941 and 1951 funeral cards",
+        "url": ""
+      },
+      "confidence": "confirmed",
+      "changeNote": "Already FACT in the ledger (C0365, C0366); re-checked 3 December 2026 and now supported by the shared grave. Only the 1891 census is still missing (C0873).",
+      "placeIds": []
+    }
+  ]
 }

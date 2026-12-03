@@ -2117,6 +2117,139 @@
    "changeNote": "LEAD, POSSIBLE parents. A separate Field family at Great Baddow is held back until Charles Field's own record is found.",
    "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
    "imageAlt": "Birth certificate naming Alice formerly Field"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-relationships-parent-links",
+   "personIds": [
+    "george-andrews",
+    "alice-andrews",
+    "lucy-andrews",
+    "william-cousins",
+    "mary-andrews-1839"
+   ],
+   "placeIds": [],
+   "headline": "The family tree's relationship panels name the parents of the Andrews, Stacey, Field, Walter, Holt and Cousins people already on the site, so those parent links are now drawn as solid lines, still as LEAD.",
+   "findType": "connection",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613"
+   },
+   "confidence": "unverified",
+   "changeNote": "Replaces parent links that had been inferred only from dates and places. Ledger C0923.",
+   "image": "images/records/s60/lucy-stacey-birth-1865.jpg",
+   "imageAlt": "Birth certificate of Lucy Stacey"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-william-stacey-merge",
+   "personIds": [
+    "william-stacey-1870",
+    "laura-sophia-timms",
+    "henry-james-stacey-1898"
+   ],
+   "placeIds": [],
+   "headline": "The tree has two records for William Stacey, Lucy's brother, dying on 27 May 1953: one born in 1870 and one in 1878. They are treated as one person, and his wife Laura Sophia Timms and nine children are now on the tree.",
+   "findType": "correction",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613"
+   },
+   "confidence": "unverified",
+   "changeNote": "Merge flagged. The 1870 record is kept; 1878 is a conflict. Ledger C0924.",
+   "image": "images/records/s60/lucy-stacey-birth-1865.jpg",
+   "imageAlt": "Birth certificate of Lucy Stacey"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-elizabeth-field-merge",
+   "personIds": [
+    "elizabeth-field",
+    "charles-field",
+    "alice-andrews"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "The tree has two records for Elizabeth Field, born about 1805. They are treated as one person. The tree also names Field children at Great Baddow as Alice Field's brothers and sisters, which does not sit easily with Alice's Totternhoe births.",
+   "findType": "correction",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613"
+   },
+   "confidence": "unverified",
+   "changeNote": "Merge flagged, plus the Great Baddow / Totternhoe conflict. Ledger C0925.",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "imageAlt": "Birth certificate naming Alice formerly Field"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-brooks-and-william-andrews-families",
+   "personIds": [
+    "mary-andrews-1839",
+    "thomas-brooks-1832",
+    "william-andrews-1845",
+    "jane-holland"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "Mary Andrews (born 1839) married Thomas Brooks and had Jane, William and Eliza; William Andrews (born about 1845) married Jane Holland and had six children. Both families come from the tree.",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613"
+   },
+   "confidence": "unverified",
+   "changeNote": "Spouses and children added as LEAD. Ledger C0926.",
+   "image": "images/records/s60/albert-andrews-birth-1868.jpg",
+   "imageAlt": "Birth certificate of Albert Andrews"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-ada-amelia-rose-cousins",
+   "personIds": [
+    "ada-amelia-rose-cousins",
+    "robert-frederick-spall",
+    "robert-henry-cousins",
+    "elizabeth-kathleen-cousins"
+   ],
+   "placeIds": [],
+   "headline": "Ada Amelia Rose Cousins (12 May 1900 to September 1983), Herbert William's first cousin, is now on the tree with her husband Robert Frederick Spall (in-law only). Robert Henry's other children are added from the tree.",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613"
+   },
+   "confidence": "unverified",
+   "changeNote": "Spall's own parents and the 1911 Spall census (item 27) are held back. Ledger C0927.",
+   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg",
+   "imageAlt": "Birth certificate of Rosina Maud Cousins"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-certs-uncovered",
+   "personIds": [
+    "christina-knight",
+    "herbert-andrews"
+   ],
+   "placeIds": [],
+   "headline": "Christina Margaret Andrews's 2008 death certificate and Herbert William's 2009 death certificate are republished in full, with the entry boxed and no addresses covered. Both give 134 Fleetwood Avenue, Holland-on-Sea, as the usual address.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Christina Margaret Andrews, 13 March 2008, Clacton and District Hospital, entry 286",
+    "url": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/4a14fdb3-2e4f-4197-a175-9a8bba7ae9b1?galleryindex=55&sort=-created"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Seb's rule is never to cover anything on a record. The 2009 certificate also shows the informant's address as written. Ledger C0928.",
+   "image": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
+   "imageAlt": "Death certificate, 13 March 2008, entry boxed, addresses shown"
   }
  ]
 }

@@ -2084,7 +2084,7 @@
    "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
    "date": "2009-01",
    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155240812/media/5bb8abd8-f3cb-4b88-a2cc-e2d2180a7d6c",
-   "note": "The usual address of the informant, a living person, is covered on the site copy.",
+   "note": "Informant Christine Ellis, daughter. Usual address of the deceased: 134 Fleetwood Avenue, Holland-on-Sea, Essex. Usual address of the informant, as written on the certificate: 16 Aragon Road, Kingston upon Thames, Surrey. The site copy is the full certificate, with the entry boxed; nothing is covered.",
    "file": "images/records/s60/herbert-william-andrews-death-2009.jpg"
   },
   {
@@ -2197,7 +2197,7 @@
    "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
    "date": "2008-03",
    "url": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/4a14fdb3-2e4f-4197-a175-9a8bba7ae9b1?galleryindex=55&sort=-created",
-   "note": "Colchester district, Essex. Informant Herbert Andrews, widower. The addresses are covered on the site copy.",
+   "note": "Colchester district, Essex. Informant Herbert Andrews, widower. Usual address of the deceased and of the informant: 134 Fleetwood Avenue, Holland-on-Sea, Clacton-on-Sea, Essex. The site copy is the full certificate, with the entry boxed; nothing is covered.",
    "file": "images/records/s60/christina-margaret-andrews-death-2008.jpg"
   },
   {
@@ -2208,6 +2208,15 @@
    "date": "1919-07-04",
    "url": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/5a39d586-4500-447b-8e88-3724c5957ca2?galleryindex=56&sort=-created",
    "note": "West Ham county borough, registered 4 July 1919. Held in the family tree gallery; the image is not shown on the site because it is mainly about her parents, who are not part of this family history."
+  },
+  {
+   "id": "ellis-tree-relationships",
+   "title": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+   "type": "family tree",
+   "repository": "Ancestry member tree 14741613 (Christine Ellis)",
+   "date": "2026-12-03",
+   "url": "https://www.ancestry.com/family-tree/tree/14741613",
+   "note": "Parents, spouses and children as stated on each person page. This is still a compiled tree, so every fact taken only from it is a LEAD. Written up in evidence/s60/ancestry/relationships.md."
   }
  ]
 }

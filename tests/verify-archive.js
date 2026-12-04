@@ -248,7 +248,8 @@ async function browserChecks() {
     await page.waitForSelector('.st-msg--greet');
     await page.waitForTimeout(700);
     const hi = await page.evaluate(() => ({ greet: document.querySelector('.st-msg--greet').textContent, open: !document.querySelector('.st-input').disabled, who: document.querySelector('.st-who').textContent, stored: localStorage.getItem('stuart.me') }));
-    check(/Venetia/.test(hi.greet) && /Who were my grandparents/.test(hi.greet) && hi.open && /Venetia Andrews Austin/.test(hi.who) && /venetia-austin/.test(hi.stored), 'after choosing, Stuart greets you by name with questions about your own family, and the question box opens');
+    // the starters are built from the visitor's own relatives (engine 2.4 on: "Which of my ancestors went to South Africa?" and the like)
+    check(/Venetia/.test(hi.greet) && /Who were my grandparents|Which of my ancestors|How am I related to|my earliest known ancestor/.test(hi.greet) && hi.open && /Venetia Andrews Austin/.test(hi.who) && /venetia-austin/.test(hi.stored), 'after choosing, Stuart greets you by name with questions about your own family, and the question box opens');
     await shot(page, 'greeting');
     let t = await askIt(page, "Who was my grandpa's grandpa?");
     check(/Your grandfathers' grandfathers were/.test(t) && /Robert W. FitzMaurice/.test(t) && /George Andrews/.test(t), '"my grandpa\'s grandpa" is worked out from the person you are');

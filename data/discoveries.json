@@ -2250,6 +2250,53 @@
    "changeNote": "Seb's rule is never to cover anything on a record. The 2009 certificate also shows the informant's address as written. Ledger C0928.",
    "image": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
    "imageAlt": "Death certificate, 13 March 2008, entry boxed, addresses shown"
+  },
+  {
+   "found": "2026-12-04",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s61-hg-andrews-military-service",
+   "personIds": [
+    "mr-hg-andrews",
+    "mrs-hg-andrews"
+   ],
+   "placeIds": [
+    "23-sutton-court-road"
+   ],
+   "headline": "The Fold3 copy of Henry George Andrews's First World War army service file is now on his profile, with a military service section and the key pages boxed: attested at Stratford on 7 December 1915 for the Army Service Corps, number 220072; in France from 9 January 1917 to 6 November 1919; Class Z Army Reserve on 3 December 1919; British War Medal and Victory Medal.",
+   "findType": "record",
+   "source": {
+    "text": "Fold3, \"UK, WWI, British Army Service Records, 1914-1920\", file 414348638 (The National Archives, WO 363), 17 images, read 4 December 2026",
+    "url": "https://www.fold3.com/file/414348638"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Proven: the file names his wife and next of kin Rosina and the 18 April 1915 marriage, agreeing with the certificates. The child's date is 17/9/16 on pages 3 and 4 and 17/7/16 on pages 7 and 8; the birth certificate gives 17 July 1916. Ledger C0929, C0930, C0932.",
+   "image": "images/records/s61/hga-p05-attestation-220072-boxed.jpg",
+   "imageAlt": "Attestation form of Henry George Andrews, number 220072, boxed in red"
+  },
+  {
+   "found": "2026-12-04",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s61-cwgc-civilian-war-dead-1941",
+   "personIds": [
+    "mr-hg-andrews",
+    "mrs-hg-andrews",
+    "sidney-andrews",
+    "herbert-andrews-sr"
+   ],
+   "placeIds": [
+    "23-sutton-court-road",
+    "40-fisher-street"
+   ],
+   "headline": "The Fold3 copies of the Commonwealth War Graves Commission registers for Henry George, Rosina Maud and Sidney George Andrews, all Civilian War Dead who died on 19 April 1941 at 23 Sutton Court Road, Plaistow, are now shown boxed on their profiles. Henry's entry names his father as \"Herbert Andrews, of 40 Fisher Street, Canning Town\", now cited on Herbert's residence there.",
+   "findType": "record",
+   "source": {
+    "text": "Fold3, UK, WWI & WWII, Commonwealth War Graves Commission Death Registers, records 746927422, 746927530 and 746927538, read 4 December 2026",
+    "url": "https://www.fold3.com/record/746927422"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Confirms what the site already said about the 1941 deaths. The register gives Rosina's birth year as 1882; her birth certificate gives 14 November 1881, which is kept. Ledger C0933, C0935, C0936.",
+   "image": "images/records/s61/cwgc-henry-george-andrews-boxed.jpg",
+   "imageAlt": "Fold3 index record for Andrews, Henry George, Civilian War Dead, boxed in red"
   }
  ]
 }

@@ -2033,7 +2033,7 @@
    "immigration": null,
    "cardPlace": "Plaistow",
    "summary": "Ron's father. Born at St Albans in 1889, a clerk and dock clerk, later a munition worker. Killed with Rosina and Sidney in the air raid of 19 to 20 April 1941 at 23 Sutton Court Road, Plaistow.",
-   "story": "Henry George Andrews was born on 8 April 1889 at 17 Albert Street, St Albans. His father Herbert was a baker and registered the birth himself.[^cert-birth-henry-1889] He was baptised at St Albans Abbey on 9 June 1889, and he was Herbert and Lucy's only child.[^parish-st-albans-1889] [^census-andrews-stacey] In 1901 the family was at Hemel Hempstead, and by 1911 at Canning Town, where Henry was a sawyer's labourer.\n\nOn 18 April 1915, aged 25 and a clerk, he married Rosina Maud Cousins at St Andrew's, Plaistow, and moved into her father's house at 23 Sutton Court Road.[^cert-marriage-andrews-cousins-1915] He joined the army that December, still describing himself as a clerk.[^ww1-andrews-file] Their sons were born in that house: Herbert William in 1916, Ronald in 1921 and Sidney George in 1923. On the boys' birth certificates he is a dock clerk; on the 1921 census a dock labourer for the Port of London Authority.[^cert-birth-hw-1916] [^cert-birth-sidney-1923] [^census-cousins] By 1939 he was making explosives at the Royal filling factory, Woolwich, and in 1940 he was a munition worker when he signed as witness at Herbert's wedding.[^register-1939] [^cert-marriage-andrews-knight-1940]\n\nOn the night of Saturday 19 April 1941 the Luftwaffe made its heaviest attack on London of the war so far, and the docks and the streets around them took the worst of it.[^hyperwar-social-policy-xvi] Henry, Rosina and Sidney were killed. Their certificates say their bodies were found on 20 April, Henry and Rosina at the house and Sidney at the corner of Sutton Court Road and Upperton Road. The deaths were reported by the Town Clerk of West Ham and the cause given as \"War Operations\", the wording used for civilians killed by enemy action, with no inquest.[^cert-death-henry-george-1941] [^hansard-1940-war-operations] The war graves record keeps the date of the raid, 19 April.[^cwgc-plaistow-1941] The three were buried together in a private grave, number 45187, at East London Cemetery, where Henry's father Herbert joined them in 1951.[^cards-andrews-1941-1951]",
+   "story": "Henry George Andrews was born on 8 April 1889 at 17 Albert Street, St Albans. His father Herbert was a baker and registered the birth himself.[^cert-birth-henry-1889] He was baptised at St Albans Abbey on 9 June 1889, and he was Herbert and Lucy's only child.[^parish-st-albans-1889] [^census-andrews-stacey] In 1901 the family was at Hemel Hempstead, and by 1911 at Canning Town, where Henry was a sawyer's labourer.\n\nOn 18 April 1915, aged 25 and a clerk, he married Rosina Maud Cousins at St Andrew's, Plaistow, and moved into her father's house at 23 Sutton Court Road.[^cert-marriage-andrews-cousins-1915] He joined the army that December, still describing himself as a clerk.[^ww1-andrews-file] Their sons were born in that house: Herbert William in 1916, Ronald in 1921 and Sidney George in 1923. On the boys' birth certificates he is a dock clerk; on the 1921 census a dock labourer for the Port of London Authority.[^cert-birth-hw-1916] [^cert-birth-sidney-1923] [^census-cousins] By 1939 he was making explosives at the Royal filling factory, Woolwich, and in 1940 he was a munition worker when he signed as witness at Herbert's wedding.[^register-1939] [^cert-marriage-andrews-knight-1940]\n\nOn the night of Saturday 19 April 1941 the Luftwaffe made its heaviest attack on London of the war so far, and the docks and the streets around them took the worst of it.[^hyperwar-social-policy-xvi] Henry, Rosina and Sidney were killed. Their certificates say their bodies were found on 20 April, Henry and Rosina at the house and Sidney at the corner of Sutton Court Road and Upperton Road. The deaths were reported by the Town Clerk of West Ham and the cause given as \"War Operations\", the wording used for civilians killed by enemy action, with no inquest.[^cert-death-henry-george-1941] [^hansard-1940-war-operations] The war graves record keeps the date of the raid, 19 April.[^cwgc-plaistow-1941] The three were buried together in a private grave, number 45187, at East London Cemetery, where Henry's father Herbert joined them in 1951.[^cards-andrews-1941-1951]\n\n## Military service, 1915 to 1919\n\nHis army service file has survived, although many pages are burnt at the edges.[^fold3-hga-service-file] He attested at Stratford on 7 December 1915, as a private in the Army Service Corps, number 220072, later T4/220072 in the Royal Army Service Corps. He still gave his trade as clerk and his address as 23 Sutton Court Road, Plaistow.[^ww1-andrews-file] The descriptive report names his next of kin, his wife Rosina, at the same address, and records their marriage at St Andrew's, Plaistow, on 18 April 1915, and their son Herbert William.[^fold3-hga-service-file]\n\nHe was mobilised on 6 November 1916 and joined \"K\" Company of the Army Service Corps the next day. He was clothed at the mobilisation store at Aldershot on 13 November 1916 and embarked for France on 1 January 1917. He served with the Expeditionary Force in France from 9 January 1917 to 6 November 1919.[^ww1-andrews-file] He was dispersed through Crystal Palace on 5 November 1919, and on 3 December 1919 he was transferred to the Class Z Army Reserve, the reserve for men sent home at the end of the war.[^fold3-hga-service-file] The military history sheet lists the British War Medal and Victory Medal.[^ww1-andrews-file] In August 1920 the Ministry of Pensions asked the records office for his discharge documents; the file does not say why.[^ww1-andrews-file]\n\nTwo copies of the descriptive report give his son's birth as 17/7/16, and two give 17/9/16. Herbert William's birth certificate gives 17 July 1916, which is the date used here.[^cert-birth-hw-1916]",
    "timeline": [
     {
      "date": "1889-04",
@@ -2082,6 +2082,17 @@
      "placeId": "st-andrews-plaistow"
     },
     {
+     "date": "1915-12-07",
+     "label": "7 Dec 1915",
+     "event": "Attests at Stratford for the Army Service Corps, number 220072, as a clerk of 23 Sutton Court Road.",
+     "sourceIds": [
+      "fold3-hga-service-file",
+      "ww1-andrews-file"
+     ],
+     "kind": "life",
+     "confidence": "confirmed"
+    },
+    {
      "date": "1916-07-17",
      "label": "17 Jul 1916",
      "event": "His son Herbert William is born at 23 Sutton Court Road. Henry is a dock clerk.",
@@ -2091,6 +2102,38 @@
      "kind": "life",
      "confidence": "confirmed",
      "placeId": "23-sutton-court-road"
+    },
+    {
+     "date": "1916-11-06",
+     "label": "6 Nov 1916",
+     "event": "Mobilised, and joins \"K\" Company of the Army Service Corps the next day.",
+     "sourceIds": [
+      "fold3-hga-service-file"
+     ],
+     "kind": "life",
+     "confidence": "confirmed"
+    },
+    {
+     "date": "1917-01-09",
+     "label": "9 Jan 1917",
+     "event": "Begins service in France with the Expeditionary Force, which lasts until 6 November 1919.",
+     "sourceIds": [
+      "fold3-hga-service-file",
+      "ww1-andrews-file"
+     ],
+     "kind": "life",
+     "confidence": "confirmed"
+    },
+    {
+     "date": "1919-12-03",
+     "label": "3 Dec 1919",
+     "event": "Transferred to the Class Z Army Reserve. He was awarded the British War Medal and Victory Medal.",
+     "sourceIds": [
+      "fold3-hga-service-file",
+      "ww1-andrews-file"
+     ],
+     "kind": "life",
+     "confidence": "confirmed"
     },
     {
      "date": "1923-03-06",
@@ -2352,6 +2395,171 @@
      "type": "document",
      "sourceId": "cert-marriage-andrews-cousins-1915",
      "alt": "Church copy of the marriage certificate"
+    },
+    {
+     "id": "ww1-hga-p05-attestation",
+     "file": "images/records/s61/hga-p05-attestation-220072-boxed.jpg",
+     "thumb": "images/records/s61/thumbs/hga-p05-attestation-220072-boxed.jpg",
+     "caption": "Army service file, page 5: Short Service attestation, Stratford. No. 220072 boxed at the top; the magistrate's certificate \"this 7th day of Dec 1915\" boxed below. Army Service Corps, clerk, 23 Sutton Court Road, Plaistow",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Attestation form of Henry George Andrews, number 220072, with the number and the 7 December 1915 certificate boxed in red",
+     "transcription": "No. 220072. Name Henry George Andrews. Corps A.S.C. Short Service. 2. What is your full Address? 23 Sutton Court Road, Plaistow. 4. What is your Age? 26 years. 5. What is your Trade or Calling? Clerk. 6. Are you Married? Yes. Certificate of Magistrate or Attesting Officer: this 7th day of Dec 1915. Stratford, London."
+    },
+    {
+     "id": "ww1-hga-p03-descriptive",
+     "file": "images/records/s61/hga-p03-next-of-kin-marriage-child-boxed.jpg",
+     "thumb": "images/records/s61/thumbs/hga-p03-next-of-kin-marriage-child-boxed.jpg",
+     "caption": "Army service file, page 3: descriptive report on enlistment, boxed. Next of kin \"Rosina Maud Andrews, wife, 23 Sutton Court Road, Plaistow\"; marriage \"Rosina Maud Cousins, spinster, St Andrews, Plaistow, 18/4/15\"; child \"Herbert William, 17/9/16, West Ham\". Pages 7 and 8 give the child's date as 17/7/16",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Descriptive report on enlistment with next of kin, marriage and child boxed in red",
+     "transcription": "Name and Address of next-of-kin: Rosina Maud Andrews, 23 Sutton Court Road, Plaistow. Relationship: Wife. Particulars as to Marriage: (b) Christian and Surname of Woman: Rosina Maud Cousins. (c) Present address: St Andrews, Plaistow. (d) Date and place of marriage: 18/4/15, as above. Verified. Particulars as to Children: Herbert William, 17/9/16, West Ham. Verified."
+    },
+    {
+     "id": "ww1-hga-p07-descriptive",
+     "file": "images/records/s61/hga-p07-marriage-child-17-7-16-boxed.jpg",
+     "thumb": "images/records/s61/thumbs/hga-p07-marriage-child-17-7-16-boxed.jpg",
+     "caption": "Army service file, page 7: second copy of the descriptive report, boxed. The child is \"Herbert William, 17/7/16, West Ham\", which agrees with his birth certificate (17 July 1916)",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Second copy of the descriptive report with next of kin, marriage and child boxed in red",
+     "transcription": "Name and Address of next-of-kin: Rosina Maud Andrews, 23 Sutton Court Rd, Plaistow. Relationship: Wife. Particulars as to Marriage: Rosina Maud Cousins, spinster, St Andrews, Plaistow, 18/4/15, as above. Verified. Particulars as to Children: Herbert William, 17/7/16, West Ham. Verified."
+    },
+    {
+     "id": "ww1-hga-p15-services",
+     "file": "images/records/s61/hga-p15-statement-of-services-boxed.jpg",
+     "thumb": "images/records/s61/thumbs/hga-p15-statement-of-services-boxed.jpg",
+     "caption": "Army service file, page 15: statement of services, boxed. Attested 7.12.1915; mobilised 6 November 1916; ASC \"K\" joined 7-11-16; France 9-1-17 to 6.11.19; transferred to Class Z Army Reserve 3/12/1919; home address 23 Sutton Court Rd, Plaistow",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Statement of services of number 220072, with the service entries and the Class Z transfer boxed in red"
+    },
+    {
+     "id": "ww1-hga-p14-protection",
+     "file": "images/records/s61/hga-p14-protection-certificate-born-1889-boxed.jpg",
+     "thumb": "images/records/s61/thumbs/hga-p14-protection-certificate-born-1889-boxed.jpg",
+     "caption": "Army service file, page 14: protection certificate and certificate of identity (Army Form Z.11), boxed. T4/220072, Pte, R.A.S.C.; address for pay 23 Sutton Court Rd, Plaistow E.13; theatre of war France; \"Born in the Year 1889\"; dispersal unit Crystal Palace, 5 Nov 1919; \"Transfer to Reserve Class Z\"",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Protection certificate of Andrews, T4/220072, boxed in red"
+    },
+    {
+     "id": "ww1-hga-p01",
+     "file": "images/records/s61/HGA_page_01.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_01.jpg",
+     "caption": "Army service file, page 1: Short Service attestation, Stratford (burnt right edge)",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 1 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p02",
+     "file": "images/records/s61/HGA_page_02.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_02.jpg",
+     "caption": "Army service file, page 2: Short Service attestation, another copy",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 2 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p04",
+     "file": "images/records/s61/HGA_page_04.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_04.jpg",
+     "caption": "Army service file, page 4: Descriptive report on enlistment, another copy; the child is written 17/9/16",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 4 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p06",
+     "file": "images/records/s61/HGA_page_06.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_06.jpg",
+     "caption": "Army service file, page 6: Short Service attestation, another copy",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 6 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p08",
+     "file": "images/records/s61/HGA_page_08.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_08.jpg",
+     "caption": "Army service file, page 8: Descriptive report on enlistment, another copy; the child is written 17/7/16",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 8 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p09",
+     "file": "images/records/s61/HGA_page_09.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_09.jpg",
+     "caption": "Army service file, page 9: Transfer statement of clothing: from \"K\" Coy A.S.C. to the M.T. Depot, Aldershot, 13 Nov 1916",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 9 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p10",
+     "file": "images/records/s61/HGA_page_10.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_10.jpg",
+     "caption": "Army service file, page 10: Ministry of Pensions request for discharge documents, Burton Court, 12 August 1920; T4/220072",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 10 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p11",
+     "file": "images/records/s61/HGA_page_11.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_11.jpg",
+     "caption": "Army service file, page 11: Filing note: \"Sent to MoP Burton Crt 18/8/20\"",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 11 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p12",
+     "file": "images/records/s61/HGA_page_12.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_12.jpg",
+     "caption": "Army service file, page 12: Statement of services, faded: attested 7.12.15, mobilised 6 Nov 1916, embarked for the B.E.F. France 1 Jan 1917",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 12 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p13",
+     "file": "images/records/s61/HGA_page_13.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_13.jpg",
+     "caption": "Army service file, page 13: Statement of services, faded copy",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 13 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p16",
+     "file": "images/records/s61/HGA_page_16.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_16.jpg",
+     "caption": "Army service file, page 16: Statement of services, another copy of page 15",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 16 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "ww1-hga-p17",
+     "file": "images/records/s61/HGA_page_17.jpg",
+     "thumb": "images/records/s61/thumbs/HGA_page_17.jpg",
+     "caption": "Army service file, page 17: Cover: \"NEW SOLDIER'S RECORD\"",
+     "type": "document",
+     "sourceId": "fold3-hga-service-file",
+     "alt": "Page 17 of the army service file of Henry George Andrews"
+    },
+    {
+     "id": "cwgc-hg-fold3",
+     "file": "images/records/s61/cwgc-henry-george-andrews-boxed.jpg",
+     "thumb": "images/records/s61/thumbs/cwgc-henry-george-andrews-boxed.jpg",
+     "caption": "Commonwealth War Graves Commission death register, Fold3 copy, index record boxed. Andrews, Henry George: born 1889, age 52, died 19 Apr 1941, \"of 23 Sutton Court Road, Plaistow, son of Herbert Andrews, of 40 Fisher Street, Canning Town; husband of Rosina Maud Andrews, died at 23 Sutton Court Road.\" Civilian War Dead",
+     "type": "document",
+     "sourceId": "cwgc-plaistow-1941",
+     "alt": "Fold3 index record for Andrews, Henry George, Civilian War Dead, boxed in red"
     }
    ],
    "openQuestions": [],
@@ -2410,7 +2618,7 @@
    "voyages": [],
    "disambiguator_de": "Rons Vater, 1941 getötet",
    "summary_de": "Rons Vater. Henry George Andrews, geboren im April 1889 in St Albans, einziges Kind von Herbert Andrews und Lucy Stacey. Er heiratete Rosina Maud Cousins am 18. April 1915. Er, Rosina und ihr Sohn Sidney wurden am 19. April 1941 in ihrem Haus in Plaistow getötet.",
-   "story_de": "Henry George Andrews wurde im April 1889 in St Albans, Hertfordshire, geboren und am 9. Juni 1889 in der St Albans Abbey als Sohn von Herbert und Lucy getauft.[^parish-st-albans-1889] Der Geburtsindex nennt seine Mutter als Stacey.[^gro-indexes] Er war ihr einziges Kind.[^census-andrews-stacey] 1901 war die Familie in Hemel Hempstead. 1911 war er Hilfsarbeiter eines Sägers und lebte bei seinen Eltern in Canning Town.\n\nAm 18. April 1915, 25 Jahre alt, heiratete er Rosina Maud Cousins in St Andrew's, Plaistow. Sein Vater ist Herbert Andrews. Ihrer ist William Cousins.[^parish-plaistow-1915] 1921 war er Dockarbeiter für die Port of London Authority in den Royal Albert Docks und lebte in Plaistow im Haus seines Schwiegervaters. 1939 war er Sprengstoffarbeiter in der Royal filling factory, Woolwich.[^census-cousins] [^register-1939]\n\nEr wurde am 19. April 1941 im Alter von 52 Jahren im Familienhaus in Plaistow, im County Borough West Ham, zusammen mit Rosina und ihrem Sohn Sidney getötet.[^cwgc-plaistow-1941] Das East Ham des Hochzeitsalbums ist der benachbarte Bezirk. Der Eintrag der Commonwealth War Graves nennt Plaistow."
+   "story_de": "Henry George Andrews wurde im April 1889 in St Albans, Hertfordshire, geboren und am 9. Juni 1889 in der St Albans Abbey als Sohn von Herbert und Lucy getauft.[^parish-st-albans-1889] Der Geburtsindex nennt seine Mutter als Stacey.[^gro-indexes] Er war ihr einziges Kind.[^census-andrews-stacey] 1901 war die Familie in Hemel Hempstead. 1911 war er Hilfsarbeiter eines Sägers und lebte bei seinen Eltern in Canning Town.\n\nAm 18. April 1915, 25 Jahre alt, heiratete er Rosina Maud Cousins in St Andrew's, Plaistow. Sein Vater ist Herbert Andrews. Ihrer ist William Cousins.[^parish-plaistow-1915] 1921 war er Dockarbeiter für die Port of London Authority in den Royal Albert Docks und lebte in Plaistow im Haus seines Schwiegervaters. 1939 war er Sprengstoffarbeiter in der Royal filling factory, Woolwich.[^census-cousins] [^register-1939]\n\nEr wurde am 19. April 1941 im Alter von 52 Jahren im Familienhaus in Plaistow, im County Borough West Ham, zusammen mit Rosina und ihrem Sohn Sidney getötet.[^cwgc-plaistow-1941] Das East Ham des Hochzeitsalbums ist der benachbarte Bezirk. Der Eintrag der Commonwealth War Graves nennt Plaistow.\n\n## Militärdienst, 1915 bis 1919\n\nSeine Militärakte ist erhalten, obwohl viele Seiten an den Rändern verbrannt sind.[^fold3-hga-service-file] Er verpflichtete sich am 7. Dezember 1915 in Stratford als Private im Army Service Corps, Nummer 220072, später T4/220072 im Royal Army Service Corps. Als Beruf gab er weiterhin Clerk an, als Adresse 23 Sutton Court Road, Plaistow.[^ww1-andrews-file] Der beschreibende Bericht nennt als nächste Angehörige seine Frau Rosina unter derselben Adresse sowie ihre Heirat in St Andrew's, Plaistow, am 18. April 1915 und ihren Sohn Herbert William.[^fold3-hga-service-file]\n\nAm 6. November 1916 wurde er einberufen und trat am nächsten Tag der \"K\" Company des Army Service Corps bei. Er diente mit der Expeditionary Force vom 9. Januar 1917 bis zum 6. November 1919 in Frankreich.[^ww1-andrews-file] Am 5. November 1919 wurde er über Crystal Palace entlassen, und am 3. Dezember 1919 wurde er in die Army Reserve der Klasse Z überführt.[^fold3-hga-service-file] Das Blatt zur Militärgeschichte nennt die British War Medal und die Victory Medal.[^ww1-andrews-file]\n\nZwei Kopien des beschreibenden Berichts geben die Geburt seines Sohnes mit 17/7/16 an, zwei mit 17/9/16. Die Geburtsurkunde von Herbert William nennt den 17. Juli 1916, und dieses Datum wird hier verwendet.[^cert-birth-hw-1916]"
   },
   {
    "id": "mrs-hg-andrews",
@@ -2483,7 +2691,7 @@
    "immigration": null,
    "cardPlace": "Plaistow",
    "summary": "Ron's mother. Rosina Maud Cousins, born at Bermondsey on 14 November 1881, daughter of William Cousins and Annie, nee Gall. She married Henry George Andrews on 18 April 1915 and was killed with him at Plaistow on 19 April 1941.",
-   "story": "Rosina Maud Cousins was born on 14 November 1881 at 118 Keetons Road, Bermondsey, the daughter of William Cousins and Annie, nee Gall. Annie registered the birth and signed her name.[^cert-birth-rosina-1881] Rosina grew up one of eight children as the family followed the docks east, to West Ham, and by 1911 her widowed father was at 23 Sutton Court Road, Plaistow.[^census-cousins]\n\nShe married Henry George Andrews at St Andrew's, Plaistow, on 18 April 1915. She was 33, he was 25, and the witnesses were Annie Amelia Mann and Robert Cecil Curd.[^cert-marriage-andrews-cousins-1915] They made their home in her father's house, and she registered the births of her boys there herself: Herbert William in 1916, Ronald in 1921 and Sidney George in 1923.[^cert-birth-hw-1916] [^cert-birth-sidney-1923]\n\nShe was killed in the raid of the night of 19 April 1941 with Henry and Sidney, aged 59. Her body was found at the house the next day.[^cert-death-rosina-1941] [^cwgc-plaistow-1941] A month later the family took a copy of her certificate \"for the purposes of the Friendly Societies Acts\", most likely to claim on a small burial policy. She lies with Henry and Sidney in grave 45187 at East London Cemetery.[^cards-andrews-1941-1951]",
+   "story": "Rosina Maud Cousins was born on 14 November 1881 at 118 Keetons Road, Bermondsey, the daughter of William Cousins and Annie, nee Gall. Annie registered the birth and signed her name.[^cert-birth-rosina-1881] Rosina grew up one of eight children as the family followed the docks east, to West Ham, and by 1911 her widowed father was at 23 Sutton Court Road, Plaistow.[^census-cousins]\n\nShe married Henry George Andrews at St Andrew's, Plaistow, on 18 April 1915. She was 33, he was 25, and the witnesses were Annie Amelia Mann and Robert Cecil Curd.[^cert-marriage-andrews-cousins-1915] They made their home in her father's house, and she registered the births of her boys there herself: Herbert William in 1916, Ronald in 1921 and Sidney George in 1923.[^cert-birth-hw-1916] [^cert-birth-sidney-1923]\n\nShe was killed in the raid of the night of 19 April 1941 with Henry and Sidney, aged 59. Her body was found at the house the next day.[^cert-death-rosina-1941] [^cwgc-plaistow-1941] A month later the family took a copy of her certificate \"for the purposes of the Friendly Societies Acts\", most likely to claim on a small burial policy. She lies with Henry and Sidney in grave 45187 at East London Cemetery.[^cards-andrews-1941-1951] The Commonwealth War Graves Commission lists all three as Civilian War Dead, and the Fold3 copy of that register is shown among the records below.[^cwgc-plaistow-1941]",
    "timeline": [
     {
      "date": "1881-11-14",
@@ -2729,6 +2937,15 @@
      "type": "document",
      "sourceId": "cert-marriage-andrews-cousins-1915",
      "alt": "Church copy of the marriage certificate"
+    },
+    {
+     "id": "cwgc-rosina-fold3",
+     "file": "images/records/s61/cwgc-rosina-maud-andrews-boxed.jpg",
+     "thumb": "images/records/s61/thumbs/cwgc-rosina-maud-andrews-boxed.jpg",
+     "caption": "Commonwealth War Graves Commission death register, Fold3 copy, index record boxed. Andrews, Rosina Maud: born 1882, age 59, died 19 Apr 1941, \"of 23 Sutton Court Road, Plaistow, wife of Henry George Andrews, died at 23 Sutton Court Road.\" Civilian War Dead. Her birth certificate gives 14 November 1881",
+     "type": "document",
+     "sourceId": "cwgc-plaistow-1941",
+     "alt": "Fold3 index record for Andrews, Rosina Maud, Civilian War Dead, boxed in red"
     }
    ],
    "openQuestions": [
@@ -3239,7 +3456,7 @@
    "immigration": null,
    "cardPlace": "Plaistow",
    "summary": "Ron's younger brother. Sidney George Andrews, born in the West Ham district in the spring of 1923. Killed with his parents at Plaistow on 19 April 1941, aged 18.",
-   "story": "Sidney George Andrews was born on 6 March 1923 at 23 Sutton Court Road, Plaistow, the youngest of the three Andrews boys. His mother registered the birth, and his father was then a dock clerk.[^cert-birth-sidney-1923] In 1939 he was a junior clerk with a hardwood merchant, living at home.[^register-1939]\n\nHe was 18 when he was killed in the raid of the night of 19 April 1941. Unlike his parents, he was not found in the house: his certificate says his body was found on 20 April at the junction of Sutton Court Road and Upperton Road, a few doors away. Perhaps he was out in the street, on his way home or helping, when the bombs fell; the record cannot say which.[^cert-death-sidney-1941] He was still described as a clerk. He is buried with his parents in grave 45187 at East London Cemetery.[^cards-andrews-1941-1951] [^cwgc-plaistow-1941]",
+   "story": "Sidney George Andrews was born on 6 March 1923 at 23 Sutton Court Road, Plaistow, the youngest of the three Andrews boys. His mother registered the birth, and his father was then a dock clerk.[^cert-birth-sidney-1923] In 1939 he was a junior clerk with a hardwood merchant, living at home.[^register-1939]\n\nHe was 18 when he was killed in the raid of the night of 19 April 1941. Unlike his parents, he was not found in the house: his certificate says his body was found on 20 April at the junction of Sutton Court Road and Upperton Road, a few doors away. Perhaps he was out in the street, on his way home or helping, when the bombs fell; the record cannot say which.[^cert-death-sidney-1941] He was still described as a clerk. He is buried with his parents in grave 45187 at East London Cemetery.[^cards-andrews-1941-1951] [^cwgc-plaistow-1941] The Commonwealth War Graves Commission lists all three as Civilian War Dead, and the Fold3 copy of that register is shown among the records below.[^cwgc-plaistow-1941]",
    "timeline": [
     {
      "date": "1923",
@@ -3350,6 +3567,15 @@
      "type": "photo",
      "sourceId": "photos-ellis-tree",
      "alt": "Portrait of Sidney George Andrews"
+    },
+    {
+     "id": "cwgc-sidney-fold3",
+     "file": "images/records/s61/cwgc-sidney-george-andrews-boxed.jpg",
+     "thumb": "images/records/s61/thumbs/cwgc-sidney-george-andrews-boxed.jpg",
+     "caption": "Commonwealth War Graves Commission death register, Fold3 copy, index record boxed. Andrews, Sidney George: born 1923, age 18, died 19 Apr 1941, \"of 23 Sutton Court Road, Plaistow, son of Henry George and Rosina Maud Andrews, died at 23 Sutton Court Road.\" Civilian War Dead",
+     "type": "document",
+     "sourceId": "cwgc-plaistow-1941",
+     "alt": "Fold3 index record for Andrews, Sidney George, Civilian War Dead, boxed in red"
     }
    ],
    "openQuestions": [
@@ -13766,10 +13992,12 @@
      "address": "40 Fisher Street, Canning Town",
      "years": "1911 to 1921",
      "sourceIds": [
-      "census-andrews-stacey"
+      "census-andrews-stacey",
+      "cwgc-plaistow-1941"
      ],
      "confidence": "probable",
-     "placeId": "40-fisher-street"
+     "placeId": "40-fisher-street",
+     "note": "His son's war graves entry of 1941 names him as \"Herbert Andrews, of 40 Fisher Street, Canning Town\"."
     },
     {
      "place": "West Ham",

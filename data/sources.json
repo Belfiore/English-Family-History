@@ -2217,6 +2217,22 @@
    "date": "2026-12-03",
    "url": "https://www.ancestry.com/family-tree/tree/14741613",
    "note": "Parents, spouses and children as stated on each person page. This is still a compiled tree, so every fact taken only from it is a LEAD. Written up in evidence/s60/ancestry/relationships.md."
+  },
+  {
+   "id": "osm-nominatim-2026-12-03",
+   "title": "OpenStreetMap Nominatim place search, 3 December 2026",
+   "type": "map",
+   "repository": "OpenStreetMap, nominatim.openstreetmap.org",
+   "date": "2026-12-03",
+   "note": "Used only to place a historic address or a named building on the modern map, in session 60. Not a source for any family fact."
+  },
+  {
+   "id": "osm-openstreetmap-approximate",
+   "title": "OpenStreetMap, approximate location when the exact building was not found",
+   "type": "map",
+   "repository": "OpenStreetMap",
+   "date": "2026-12-03",
+   "note": "Used only to place a historic address or a named building on the modern map, to within a street or a town centre. Not a source for any family fact."
   }
  ]
 }

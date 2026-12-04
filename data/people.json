@@ -1905,8 +1905,8 @@
    },
    "death": {
     "date": "1941-04-19",
-    "display": "night of 19 to 20 April 1941, 23 Sutton Court Road, Plaistow, aged 52 (found 20 April)",
-    "place": "23 Sutton Court Road, Plaistow",
+    "display": "night of 19 to 20 April 1941, 23 Sutton Court Road, Plaistow, West Ham, aged 52 (found 20 April)",
+    "place": "23 Sutton Court Road, Plaistow, West Ham",
     "sourceIds": [
      "cert-death-henry-george-1941",
      "cwgc-plaistow-1941"
@@ -2443,8 +2443,8 @@
    },
    "death": {
     "date": "1941-04-19",
-    "display": "night of 19 to 20 April 1941, 23 Sutton Court Road, Plaistow, aged 59 (found 20 April)",
-    "place": "23 Sutton Court Road, Plaistow",
+    "display": "night of 19 to 20 April 1941, 23 Sutton Court Road, Plaistow, West Ham, aged 59 (found 20 April)",
+    "place": "23 Sutton Court Road, Plaistow, West Ham",
     "sourceIds": [
      "cert-death-rosina-1941",
      "cwgc-plaistow-1941"
@@ -3212,8 +3212,8 @@
    },
    "death": {
     "date": "1941-04-19",
-    "display": "night of 19 to 20 April 1941, corner of Sutton Court Road and Upperton Road, Plaistow, aged 18 (found 20 April)",
-    "place": "Sutton Court Road at Upperton Road, Plaistow",
+    "display": "night of 19 to 20 April 1941, corner of Sutton Court Road and Upperton Road, Plaistow, West Ham, aged 18 (found 20 April)",
+    "place": "Sutton Court Road at Upperton Road, Plaistow, West Ham",
     "sourceIds": [
      "cert-death-sidney-1941",
      "cwgc-plaistow-1941"
@@ -3863,7 +3863,7 @@
    "immigration": null,
    "cardPlace": null,
    "summary": "Patricia Mary FitzMaurice, daughter of Baron Reginald FitzMaurice and Lilian Maud Mary Bennett. Probably born in the Hammersmith district in early 1929. The family remembers Windsor, which is not the registered birthplace. She married Ronald Andrews on 11 February 1950. Pat died in 2020 (family). Pat and Ron are buried together in the churchyard of St John the Baptist Parish Church, Waterloo Road, Crowthorne, Berkshire (family). Mother of Amanda and Venetia.",
-   "story": "Patricia Mary Andrews, nee FitzMaurice, was the daughter of Baron Reginald FitzMaurice and Lilian Maud Mary Bennett. She was probably born in the Hammersmith district in early 1929. The family remembers Windsor. That memory is not the registered birthplace.[^family-testimony] She married Ronald Andrews at St Mary's, Wanstead, on 11 February 1950.[^album-1950] She is the mother of Amanda and Venetia.\n\nPat died in 2020 (family). Pat and Ron are buried together in the churchyard of St John the Baptist Parish Church, Waterloo Road, Crowthorne, Berkshire (family).[^family-testimony] [^st-john-crowthorne-churchyard] Among her papers were two Evening News cuttings about Cecil FitzMaurice, later Earl of Orkney. No home address is published.",
+   "story": "Patricia Mary Andrews, nee FitzMaurice, was the daughter of Baron Reginald FitzMaurice and Lilian Maud Mary Bennett. She was probably born in the Hammersmith district in early 1929. The family remembers Windsor. That memory is not the registered birthplace.[^family-testimony] She married Ronald Andrews at St Mary's, Wanstead, on 11 February 1950.[^album-1950] She is the mother of Amanda and Venetia.\n\nPat died in 2020 (family). Pat and Ron are buried together in the churchyard of St John the Baptist Parish Church, Waterloo Road, Crowthorne, Berkshire (family).[^family-testimony] [^st-john-crowthorne-churchyard] Among her papers were two newspaper cuttings from the Evening News about Cecil FitzMaurice, later Earl of Orkney. No home address is published.",
    "timeline": [
     {
      "date": "1950-02-11",
@@ -6963,7 +6963,7 @@
    "residences": [],
    "occupations": [
     {
-     "title": "Member of Parliament",
+     "title": "MP",
      "employer": null,
      "place": null,
      "years": null,
@@ -6971,7 +6971,8 @@
       "wiki-thomas-mp"
      ],
      "confidence": "confirmed",
-     "title_de": "Parlamentsabgeordneter"
+     "title_de": "Parlamentsabgeordneter",
+     "note": "Member of Parliament."
     }
    ],
    "immigration": null,
@@ -7257,7 +7258,7 @@
    "residences": [],
    "occupations": [
     {
-     "title": "Member of Parliament",
+     "title": "MP",
      "employer": null,
      "place": null,
      "years": null,
@@ -7265,7 +7266,8 @@
       "wiki-kirkwall"
      ],
      "confidence": "confirmed",
-     "title_de": "Parlamentsabgeordneter"
+     "title_de": "Parlamentsabgeordneter",
+     "note": "Member of Parliament."
     }
    ],
    "immigration": null,
@@ -14084,6 +14086,11 @@
      "sourceIds": [
       "parish-bushey-1888"
      ]
+    },
+    {
+     "name": "Lucy Stacy",
+     "note": "Stacey is also written Stacy.",
+     "confidence": "probable"
     }
    ],
    "confidence": "probable",

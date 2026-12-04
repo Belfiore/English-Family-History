@@ -725,7 +725,7 @@
   {
    "id": "23-sutton-court-road",
    "name": "23 Sutton Court Road, Plaistow",
-   "historicName": "23 Sutton Court Road, Plaistow",
+   "historicName": "23 Sutton Court Road, Plaistow, West Ham",
    "variants": [],
    "kind": "home",
    "address": "23 Sutton Court Road, Plaistow, London",
@@ -15049,6 +15049,9 @@
      "familyStatement": false,
      "summary": "Herbert Andrews, in the same grave 45187 as his son."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
    ]
   },
   {
@@ -15111,6 +15114,9 @@
      "familyStatement": false,
      "summary": "Herbert Andrews died here, then called Langthorne Hospital, aged 85 (84 on the certificate)."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
    ]
   },
   {
@@ -15152,6 +15158,9 @@
      "familyStatement": false,
      "summary": "Herbert William Andrews's address as informant for his grandfather's death."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
    ]
   },
   {
@@ -15193,6 +15202,9 @@
      "familyStatement": false,
      "summary": "Christina Margaret Knight's address at her marriage."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
    ]
   },
   {
@@ -15235,6 +15247,9 @@
      "familyStatement": false,
      "summary": "Marriage of Herbert William Andrews and Christina Margaret Knight."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
    ]
   },
   {
@@ -15276,12 +15291,15 @@
      "familyStatement": false,
      "summary": "Arthur Edward Cousins, meat porter, lived here."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
    ]
   },
   {
    "id": "sutton-court-road-upperton-road",
    "name": "Corner of Sutton Court Road and Upperton Road, Plaistow",
-   "historicName": "Corner of Sutton Court Road and Upperton Road, Plaistow",
+   "historicName": "Corner of Sutton Court Road and Upperton Road, Plaistow, West Ham",
    "variants": [],
    "kind": "street",
    "address": "Sutton Court Road at Upperton Road, Plaistow, London E13",
@@ -15317,6 +15335,9 @@
      "familyStatement": false,
      "summary": "Sidney George Andrews was found here after the raid of 19 to 20 April 1941."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
    ]
   },
   {
@@ -15358,6 +15379,9 @@
      "familyStatement": false,
      "summary": "Birth of Henry George Andrews."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
    ]
   },
   {
@@ -15399,6 +15423,9 @@
      "familyStatement": false,
      "summary": "Ron's address when he married."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
    ]
   },
   {
@@ -15440,6 +15467,9 @@
      "familyStatement": false,
      "summary": "Herbert William Andrews died here, aged 92."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
    ]
   },
   {
@@ -15481,6 +15511,9 @@
      "familyStatement": false,
      "summary": "Birth of Lucy Stacey."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-openstreetmap-approximate"
    ]
   },
   {
@@ -15522,6 +15555,9 @@
      "familyStatement": false,
      "summary": "May Florence Cousins died here, aged 85."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-openstreetmap-approximate"
    ]
   },
   {
@@ -15565,6 +15601,9 @@
      "familyStatement": false,
      "summary": "Amelia was born here; William was a wharf clerk."
     }
+   ],
+   "coordinateSourceIds": [
+    "osm-openstreetmap-approximate"
    ]
   }
  ]

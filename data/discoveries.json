@@ -77,7 +77,8 @@
    "headline_de": "Die Schreiberlisten der Civil Branch des Dubliner Ordnance in Lower Castle Yard, gedruckte Seiten 109 und 110 von Watson's Almanack von 1830, nennen keinen Fitzmaurice.",
    "changeNote_de": "Robert Thomas heiratete 1833 noch als vom Ordnance Office, Dublin. In dieser Schreiberliste von 1830 steht er nicht.",
    "imageAlt_de": "Watson's Almanack von 1830, gedruckte Seite 109, die Überschrift Ordnance, Civil Branch, Office, Lower Castle Yard, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
+   "foundBy_de": "Stuart, Genealogie der britischen Familie",
+   "personIds": []
   },
   {
    "id": "watsons-almanack-1832-dublin-ordnance-no-fitzmaurice",
@@ -96,7 +97,8 @@
    "headline_de": "Watson's Almanack von 1832, gedruckte Seite 110, führt die Schreiber der Civil Branch des Dubliner Ordnance in Lower Castle Yard auf und nennt keinen Fitzmaurice.",
    "changeNote_de": "Das ist zwei Jahre später als die Listen von 1830, die schon auf der Website stehen, und noch vor der Heirat von Robert Thomas im Oktober 1833 als vom Ordnance Office, Dublin. F. A. Jennings steht noch auf der Liste.",
    "imageAlt_de": "Watson's Almanack von 1832, gedruckte Seite 110, die Überschrift Ordnance, Civil Branch, Office, Lower Castle Yard, eingerahmt",
-   "foundBy_de": "Stuart, Genealogie der britischen Familie"
+   "foundBy_de": "Stuart, Genealogie der britischen Familie",
+   "personIds": []
   },
   {
    "id": "sun-fire-1830-john-fitzmaurice-holmes-street",
@@ -1179,6 +1181,1075 @@
    "changeNote": "The registrations are checked a second time, and it is now clear this index cannot name the mother. The free GRO online index still can.",
    "image": "images/records/notebook/1898-q3-birth-index-john-herbert-fitzmaurice-leicester-7a-277.jpg",
    "imageAlt": "Ancestry's birth index record for John Herbert Fitzmaurice, September quarter 1898, Leicester, volume 7a, page 277, outlined in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-hg-death-cert-war-operations",
+   "personIds": [
+    "mr-hg-andrews"
+   ],
+   "placeIds": [
+    "23-sutton-court-road"
+   ],
+   "headline": "Henry George Andrews's death certificate: \"Dead body found\" on 20 April 1941 at 23 Sutton Court Road, a munition worker aged 52, cause \"War Operations\", reported by the Town Clerk of West Ham.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Henry George Andrews, 20 April 1941, West Ham, entry 142",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/f38f559a-3b94-4fc5-88e3-1c924a2b4f69"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Explains the 19 or 20 April question: the war graves date is the raid, the certificate date is when he was found. Ledger C0880 to C0882.",
+   "image": "images/records/s60/henry-george-andrews-death-1941-entry142-highlighted.jpg",
+   "imageAlt": "Death certificate entry 142, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-rosina-death-cert-friendly-society",
+   "personIds": [
+    "mrs-hg-andrews"
+   ],
+   "placeIds": [
+    "23-sutton-court-road"
+   ],
+   "headline": "Rosina Maud Andrews's death certificate, entry 143, was copied on 19 May 1941 for the Friendly Societies Acts, which points to a burial or insurance claim.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Rosina Maud Andrews, 20 April 1941, West Ham, entry 143",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155247271/media/91fc79df-3f8b-4b13-aa39-a06dfe8fac64"
+   },
+   "confidence": "confirmed",
+   "changeNote": "New. Ledger C0883.",
+   "image": "images/records/s60/rosina-maud-andrews-death-1941-entry143-highlighted.jpg",
+   "imageAlt": "Death certificate entry 143, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-sidney-found-at-corner",
+   "personIds": [
+    "sidney-andrews"
+   ],
+   "placeIds": [
+    "sutton-court-road-upperton-road"
+   ],
+   "headline": "Sidney George Andrews was found on 20 April 1941 at the junction of Sutton Court Road and Upperton Road, not in the house.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Sidney George Andrews, 20 April 1941, West Ham, entry 144",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155250202/media/242a1425-57b4-4450-a98f-b1cbbf39fd0f"
+   },
+   "confidence": "confirmed",
+   "changeNote": "New place of death. Ledger C0884.",
+   "image": "images/records/s60/sidney-george-andrews-death-1941-entry144-highlighted.jpg",
+   "imageAlt": "Death certificate entry 144, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-raid-19-april-1941",
+   "personIds": [
+    "mr-hg-andrews",
+    "mrs-hg-andrews",
+    "sidney-andrews"
+   ],
+   "placeIds": [
+    "23-sutton-court-road"
+   ],
+   "headline": "The raid that killed them, on the night of 19 April 1941, was one of the heaviest on London of the war, with over a thousand tons of bombs claimed.",
+   "findType": "record",
+   "source": {
+    "text": "Titmuss, Problems of Social Policy (HMSO 1950), chapter XVI",
+    "url": "http://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-16.html"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Context for the deaths. Bomb Sight was down, so no bomb map for the street yet.",
+   "image": "images/records/s60/henry-george-andrews-death-1941-entry142-highlighted.jpg",
+   "imageAlt": "Death certificate of Henry George Andrews"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-herbert-birth-1865",
+   "personIds": [
+    "herbert-andrews-sr",
+    "george-andrews",
+    "alice-andrews"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "Herbert Andrews was born on 12 November 1865 at Totternhoe, son of George Andrews, farm labourer, and Alice formerly Field, who signed with her mark.",
+   "findType": "record",
+   "source": {
+    "text": "Birth certificate, Herbert Andrews, 12 November 1865, Totternhoe, entry 242",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155255223/media/718f61fa-2e83-487b-b8b8-3aeb1ccfef03"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Proves Alice's maiden name Field and shows Herbert was 85, not 84, at his death. Ledger C0885, C0886.",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "imageAlt": "Birth certificate entry 242, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-herbert-death-1951",
+   "personIds": [
+    "herbert-andrews-sr",
+    "herbert-andrews"
+   ],
+   "placeIds": [
+    "central-home-leytonstone",
+    "40-fisher-street"
+   ],
+   "headline": "Herbert Andrews died on 1 January 1951 at Langthorne Hospital, a retired journeyman baker of 40 Fisher Street; his grandson H. W. Andrews of 29 Haldane Road, East Ham, registered the death.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Herbert Andrews, 1 January 1951, Leyton, entry 374",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155255223/media/f50f98b7-8b00-4308-b5ce-e1c0c89f9ca7"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Replaces the index estimate. Ledger C0887.",
+   "image": "images/records/s60/herbert-andrews-death-1951-entry374-highlighted.jpg",
+   "imageAlt": "Death certificate entry 374, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-lucy-death-central-home",
+   "personIds": [
+    "lucy-andrews",
+    "herbert-andrews-sr"
+   ],
+   "placeIds": [
+    "central-home-leytonstone"
+   ],
+   "headline": "Lucy Andrews died on 23 July 1932 at the Central Home, Leytonstone, the old West Ham workhouse, and was buried in grave 50257, East London Cemetery.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Lucy Andrews, 23 July 1932, Central Home, Leytonstone, entry 400",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155257009/media/5a09895d-7eca-42a8-9e9e-9ef8ef888a6e"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Confirms the 2026-12-03 index find. Herbert died in the same institution in 1951. Ledger C0888, C0889.",
+   "image": "images/records/s60/lucy-andrews-death-1932-entry400-highlighted.jpg",
+   "imageAlt": "Death certificate entry 400, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-rosina-birth-1881",
+   "personIds": [
+    "mrs-hg-andrews",
+    "william-cousins",
+    "annie-cousins"
+   ],
+   "placeIds": [
+    "118-keeton-road"
+   ],
+   "headline": "Rosina Maud Cousins was born on 14 November 1881 at 118 Keetons Road, Bermondsey; her mother signed the register.",
+   "findType": "record",
+   "source": {
+    "text": "Birth certificate, Rosina Maud Cousins, 14 November 1881, 118 Keetons Road, entry 183",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155247271/media/bccfd557-3560-40bd-8858-f45bfe0b6a32"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Certificate now seen. Ledger C0890.",
+   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg",
+   "imageAlt": "Birth certificate entry 183, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-arthur-cousins-drowned-1912",
+   "personIds": [
+    "arthur-edward-cousins"
+   ],
+   "placeIds": [
+    "victoria-docks",
+    "20-devonshire-road-custom-house"
+   ],
+   "headline": "Arthur Edward Cousins, meat porter, 40, of 20 Devonshire Road, Custom House, was found drowned in the Victoria Dock on 28 January 1912; an inquest followed.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Arthur Edward Cousins, 28 January 1912, Victoria Dock, entry 298",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/188975892/media/9012c7fe-44d2-4ea5-a062-97250e46fe36"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Proves the family story. Ledger C0891.",
+   "image": "images/records/s60/arthur-edward-cousins-death-1912-entry298-highlighted.jpg",
+   "imageAlt": "Death certificate entry 298, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-marriage-1915-certificate",
+   "personIds": [
+    "mr-hg-andrews",
+    "mrs-hg-andrews",
+    "herbert-andrews-sr",
+    "william-cousins"
+   ],
+   "placeIds": [
+    "st-andrews-plaistow"
+   ],
+   "headline": "The 1915 marriage certificate: Henry George Andrews, 25, clerk; Rosina Maud Cousins, 33; witnesses Annie Amelia Mann and Robert Cecil Curd.",
+   "findType": "record",
+   "source": {
+    "text": "Marriage certificate, Henry George Andrews and Rosina Maud Cousins, St Andrew, Plaistow, 18 April 1915, entry 160",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/4c5c108e-ad70-45d4-b08d-5212ab97bcd8"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Witnesses are new. Ledger C0892.",
+   "image": "images/records/s60/henry-george-andrews-marriage-1915-entry160-highlighted.jpg",
+   "imageAlt": "Marriage entry 160, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-hw-marriage-1940",
+   "personIds": [
+    "herbert-andrews",
+    "christina-knight",
+    "mr-hg-andrews"
+   ],
+   "placeIds": [
+    "st-georges-east-ham",
+    "27-haldane-road-east-ham"
+   ],
+   "headline": "Herbert William Andrews, photographer's assistant, married Christina Margaret Knight, typist, at St George's, East Ham, on 6 July 1940; witnesses Florence Cecilia Knight and H. G. Andrews.",
+   "findType": "record",
+   "source": {
+    "text": "Marriage certificate, Herbert William Andrews and Christina Margaret Knight, St George, East Ham, 6 July 1940, entry 143",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155240812/media/5cda1858-79c7-4d63-80ca-410a42f4e267"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Upgrades the index match to a fact. Ledger C0893.",
+   "image": "images/records/s60/herbert-william-andrews-marriage-1940-entry143-highlighted.jpg",
+   "imageAlt": "Marriage entry 143, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-hw-death-2009",
+   "personIds": [
+    "herbert-andrews"
+   ],
+   "placeIds": [
+    "colchester-general-hospital"
+   ],
+   "headline": "Herbert William Andrews died on 12 January 2009 at Colchester General Hospital, aged 92, a retired company director and widower.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Herbert William Andrews, 12 January 2009, Colchester General Hospital",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155240812/media/5bb8abd8-f3cb-4b88-a2cc-e2d2180a7d6c"
+   },
+   "confidence": "confirmed",
+   "changeNote": "His death was unknown before. Ledger C0894.",
+   "image": "images/records/s60/herbert-william-andrews-death-2009.jpg",
+   "imageAlt": "Death certificate, informant address covered"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-ron-marriage-1950-certificate",
+   "personIds": [
+    "ronald-andrews",
+    "patricia-andrews",
+    "reg-fitzmaurice"
+   ],
+   "placeIds": [
+    "st-marys-church-wanstead",
+    "28-deynecourt-gardens-wanstead"
+   ],
+   "headline": "Ron and Pat's marriage certificate, 11 February 1950: Ron a solicitor's managing clerk of 28 Deynecourt Gardens, Wanstead; Pat's father a production engineer; witnesses B. R. FitzMaurice and L. R. Cullingford; rector A. C. Gates, M.A.",
+   "findType": "record",
+   "source": {
+    "text": "Marriage certificate, Ronald Andrews and Patricia Mary FitzMaurice, Wanstead parish church, 11 February 1950, entry 400",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155247976/media/23a85a38-c018-43fb-9fe0-e25bd78177e6"
+   },
+   "confidence": "confirmed",
+   "changeNote": "\"Clerk (Dec.)\" for Ron's father is logged as a minor conflict. Ledger C0895 to C0898.",
+   "image": "images/records/s60/ron-andrews-patricia-fitzmaurice-marriage-1950-entry400-highlighted.jpg",
+   "imageAlt": "Marriage entry 400 and witnesses, boxed in red"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-cullingford-candidate",
+   "personIds": [
+    "ronald-andrews"
+   ],
+   "placeIds": [],
+   "headline": "The witness L. R. Cullingford may be Laurence R. Cullingford, born early 1922 at Hammersmith. Not proved.",
+   "findType": "record",
+   "source": {
+    "text": "FreeBMD: Laurence R Cullingford, birth, March quarter 1922, Hammersmith 1a 298, mother Bailey",
+    "url": "https://www.freebmd.org.uk/cgi/search.pl"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD. Ledger C0899.",
+   "image": "images/records/notebook/freebmd-birth-laurence-r-cullingford-1922q1-hammersmith.png",
+   "imageAlt": "FreeBMD birth entry, boxed"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-henry-birth-1889",
+   "personIds": [
+    "mr-hg-andrews",
+    "herbert-andrews-sr",
+    "lucy-andrews"
+   ],
+   "placeIds": [
+    "17-albert-street-st-albans"
+   ],
+   "headline": "Henry George Andrews was born on 8 April 1889 at 17 Albert Street, St Albans; his father Herbert, a baker, registered him.",
+   "findType": "record",
+   "source": {
+    "text": "Birth certificate, Henry George Andrews, 8 April 1889, 17 Albert Street, St Albans, entry 380",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/7f4bd1fb-c960-4e2e-9f45-c08b39d4580f"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Exact birthplace is new. Ledger C0900.",
+   "image": "images/records/s60/henry-george-andrews-birth-1889.jpg",
+   "imageAlt": "Birth certificate"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-dock-clerk-1916-1923",
+   "personIds": [
+    "mr-hg-andrews"
+   ],
+   "placeIds": [
+    "23-sutton-court-road"
+   ],
+   "headline": "Henry George Andrews was a dock clerk when his sons Herbert William (17 July 1916) and Sidney George (6 March 1923) were born at 23 Sutton Court Road.",
+   "findType": "record",
+   "source": {
+    "text": "Birth certificate, Sidney George Andrews, 6 March 1923, 23 Sutton Court Road, entry 398",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155250202/media/6cc2715a-e948-49e9-aad9-457eafa85a3d"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Explains \"Clerk\" on the 1950 certificate. Ledger C0901, C0902.",
+   "image": "images/records/s60/sidney-george-andrews-birth-1923.jpg",
+   "imageAlt": "Birth certificate"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-lucy-birth-1865",
+   "personIds": [
+    "lucy-andrews",
+    "henry-stacey",
+    "mary-stacey"
+   ],
+   "placeIds": [
+    "gammons-farm-watford"
+   ],
+   "headline": "Lucy Stacey was born on 27 March 1865 at Gammons Farm, Watford, daughter of Henry Stacey, farm labourer, and Mary formerly Walter.",
+   "findType": "record",
+   "source": {
+    "text": "Birth certificate, Lucy Stacey, 27 March 1865, Gammons Farm, Watford, entry 338",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155257009/media/ce9be46f-d4fa-49d3-b3fd-26a6e85e5108"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Ledger C0903.",
+   "image": "images/records/s60/lucy-stacey-birth-1865.jpg",
+   "imageAlt": "Birth certificate"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-marriage-1888-certificate",
+   "personIds": [
+    "herbert-andrews-sr",
+    "lucy-andrews",
+    "george-andrews",
+    "henry-stacey"
+   ],
+   "placeIds": [],
+   "headline": "The 1888 marriage certificate: Herbert Andrews, 22, baker of St Albans, and Lucy Stacey, 23, of Bushey, married by banns at Bushey on 17 May 1888; both fathers labourers.",
+   "findType": "record",
+   "source": {
+    "text": "Marriage certificate, Herbert Andrews and Lucy Stacey, parish church, Bushey, 17 May 1888, entry 40",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155255223/media/505a149c-8a3f-4a91-b261-c898827a2b34"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Ledger C0904.",
+   "image": "images/records/s60/herbert-andrews-lucy-stacey-marriage-1888.jpg",
+   "imageAlt": "Marriage certificate"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-may-cousins-birth-death",
+   "personIds": [
+    "may-florence-cousins",
+    "ronald-andrews"
+   ],
+   "placeIds": [
+    "ashford-hospital-stanwell"
+   ],
+   "headline": "May Florence Cousins was born on 7 May 1886 in West Ham and died on 27 September 1971 at Ashford Hospital; her nephew Ron registered her death.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, May Florence Cousins, 27 September 1971, Ashford Hospital, Stanwell",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/188983140/media/0238fdc1-7d20-4dc3-906d-c67696b3e808"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Ledger C0905, C0906.",
+   "image": "images/records/s60/may-florence-cousins-death-1971.jpg",
+   "imageAlt": "Death certificate"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-amelia-birth-1877",
+   "personIds": [
+    "amelia-ann-cousins",
+    "william-cousins"
+   ],
+   "placeIds": [
+    "10-culloden-street-bow"
+   ],
+   "headline": "Amelia Cousins was born on 3 July 1877 at 10 Culloden Street, Bow; her father William was a wharf clerk.",
+   "findType": "record",
+   "source": {
+    "text": "Birth certificate, Amelia Cousins, 3 July 1877, 10 Culloden Street, Bow, entry 250",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/188978345/media/c947d004-635d-4d5b-b9f7-d4a35803047c"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Ledger C0907.",
+   "image": "images/records/s60/amelia-annie-cousins-birth-1877.jpg",
+   "imageAlt": "Birth certificate"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-herbert-siblings",
+   "personIds": [
+    "albert-andrews-1868",
+    "isabel-andrews-1871",
+    "mary-andrews-1878",
+    "lillie-andrews-1882",
+    "george-andrews",
+    "alice-andrews"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire",
+    "high-cross-aldenham"
+   ],
+   "headline": "Herbert Andrews had at least four brothers and sisters: Albert (1868), Isabel (1871), Mary (1878) and Lillie Catherine Alice (1882).",
+   "findType": "record",
+   "source": {
+    "text": "Birth certificates of Albert (1868), Isabel (1871), Mary (1878) and Lillie Catherine Alice Andrews (1882)",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/164953727/media/e7d89cb9-9141-47c1-a5c6-0c35b1ba0ac6"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Four new people. Ledger C0908.",
+   "image": "images/records/s60/albert-andrews-birth-1868.jpg",
+   "imageAlt": "Birth certificate of Albert Andrews"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-grave-45187-and-50257",
+   "personIds": [
+    "mr-hg-andrews",
+    "mrs-hg-andrews",
+    "sidney-andrews",
+    "herbert-andrews-sr",
+    "lucy-andrews"
+   ],
+   "placeIds": [
+    "east-london-cemetery"
+   ],
+   "headline": "Henry George, Rosina, Sidney and Herbert lie in private grave 45187 at East London Cemetery; Lucy is in grave 50257 nearby.",
+   "findType": "record",
+   "source": {
+    "text": "In loving memory card, Lucy Andrews, 1932",
+    "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155257009/media/45961a7b-8e5e-49c5-9cd7-8cefe5182450"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Lucy's card is new. Ledger C0889.",
+   "image": "images/records/s60/lucy-andrews-memorial-card-1932.jpg",
+   "imageAlt": "Memorial card for Lucy Andrews"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-ron-death-2009",
+   "personIds": [
+    "ronald-andrews",
+    "herbert-andrews"
+   ],
+   "placeIds": [],
+   "headline": "Ron died on 1 November 2009, ten months after his brother Herbert; the family's \"2010\" is the year of probate.",
+   "findType": "record",
+   "source": {
+    "text": "Probate calendar: Ronald Andrews, died 1 November 2009, grant 9 February 2010, Oxford",
+    "url": "https://probatesearch.service.gov.uk"
+   },
+   "confidence": "probable",
+   "changeNote": "Upgrades the 2026-12-03 probate lead. Ledger C0909.",
+   "image": "images/records/notebook/probate-andrews-ronald-2009.png",
+   "imageAlt": "Probate calendar entry"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-christina-knight-family",
+   "personIds": [
+    "christina-knight"
+   ],
+   "placeIds": [],
+   "headline": "Christina Margaret Knight, Herbert William's wife, was born in 1919 at West Ham and died in 2008.",
+   "findType": "record",
+   "source": {
+    "text": "FreeBMD index searches, session 60 (3 December 2026)",
+    "url": "https://www.freebmd.org.uk/cgi/search.pl"
+   },
+   "confidence": "probable",
+   "changeNote": "Only Christina is kept; her own family is not part of this family history (Seb, 3 December 2026). Ledger C0910.",
+   "image": "images/records/s60/herbert-william-andrews-marriage-1940-entry143-highlighted.jpg",
+   "imageAlt": "Marriage entry naming Christina's father"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-andrews-holt-ancestors",
+   "personIds": [
+    "george-andrews",
+    "james-andrews-1816",
+    "hannah-holt"
+   ],
+   "placeIds": [],
+   "headline": "The family tree names George Andrews's parents as James Andrews (about 1816 to 1890) and Hannah Holt (about 1818 to 1900); FreeBMD deaths at Luton in 1890 and 1900 fit.",
+   "findType": "connection",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): names and dates as shown",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/family"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD: ten new tree-only ancestors on the Andrews and Holt lines. Ledger C0913 to C0915.",
+   "image": "images/records/notebook/freebmd-death-george-andrews-1892q1-watford-3a-472.png",
+   "imageAlt": "FreeBMD death index"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-field-walter-ancestors",
+   "personIds": [
+    "charles-field",
+    "alice-andrews",
+    "john-walter-1771",
+    "robert-walter"
+   ],
+   "placeIds": [],
+   "headline": "The family tree adds Charles Field (1805 to 1876) as Alice Field's father, and John Walter as Robert Walter's father.",
+   "findType": "connection",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): names and dates as shown",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/family"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD. Ledger C0916.",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "imageAlt": "Birth certificate naming Alice formerly Field"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-portraits-from-tree",
+   "personIds": [
+    "mr-hg-andrews",
+    "mrs-hg-andrews",
+    "sidney-andrews",
+    "herbert-andrews-sr",
+    "herbert-andrews",
+    "may-florence-cousins"
+   ],
+   "placeIds": [],
+   "headline": "Portraits of Henry George, Rosina and Sidney Andrews, Herbert Andrews, Herbert William and Auntie May are now on their pages.",
+   "findType": "photo",
+   "source": {
+    "text": "Family photographs in the Christine Ellis family tree on Ancestry (tree 14741613)",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/family"
+   },
+   "confidence": "confirmed",
+   "changeNote": "From Christine Ellis's family tree.",
+   "image": "photos/andrews/rosina-maud-andrews-portrait.jpg",
+   "imageAlt": "Portrait of Rosina Maud Andrews"
+  },
+  {
+   "id": "herbert-and-lucy-stacey-andrews-photo-1928",
+   "personIds": [
+    "herbert-andrews-sr",
+    "lucy-andrews"
+   ],
+   "found": "2026-12-03",
+   "headline": "A family photograph, captioned 1928, shows Herbert Andrews and Lucy (Stacey) Andrews standing together in front of a window.",
+   "findType": "photo",
+   "foundBy": "Stuart - Genealogy British Family",
+   "source": {
+    "text": "Photograph from the family, sent by Sebastian Belfiore; caption by Sebastian.",
+    "url": ""
+   },
+   "confidence": "probable",
+   "image": "images/records/notebook/herbert-and-lucy-stacey-andrews-1928.png",
+   "imageAlt": "Black and white photograph of an older woman in a white apron and a man in a flat cap and waistcoat standing in front of a window",
+   "changeNote": "The names and year come from the family caption; nothing on the print gives a place. Lucy died in 1932, so 1928 fits. Original: evidence/s59/herbert-and-lucy-stacey-andrews-1928-family-original.png. Ledger C0874.",
+   "placeIds": []
+  },
+  {
+   "id": "andrews-memorial-cards-grave-45187",
+   "personIds": [
+    "mr-hg-andrews",
+    "mrs-hg-andrews",
+    "sidney-andrews",
+    "herbert-andrews-sr"
+   ],
+   "found": "2026-12-03",
+   "headline": "Funeral cards show Henry George, Rosina Maud and Sidney George Andrews (died 20 April 1941) and Herbert Andrews (died 1 January 1951, aged 84) all interred in private grave 45187, East London Cemetery.",
+   "findType": "record",
+   "foundBy": "Stuart - Genealogy British Family",
+   "source": {
+    "text": "Funeral cards kept by the family, sent by Sebastian Belfiore; the 1941 card names E. Hitchcock, Undertaker, 378 Barking Road, Plaistow.",
+    "url": ""
+   },
+   "confidence": "probable",
+   "image": "images/records/notebook/andrews-memorial-cards-1941-1951.png",
+   "imageAlt": "Two funeral cards: In Loving Memory of Herbert Andrews, and In Loving Memory of Henry George, Rosina Maud and Sidney George Andrews",
+   "changeNote": "The cards give 20 April 1941; the CWGC record has 19 April (conflict, both the night of the raid). Herbert's death is Q1 1951, Essex South Western 5a 209, age 84 in the GRO index, which agrees (FACT). Ledger C0869 to C0871.",
+   "placeIds": []
+  },
+  {
+   "id": "herbert-andrews-lucy-stacey-marriage-1888",
+   "personIds": [
+    "herbert-andrews-sr",
+    "lucy-andrews"
+   ],
+   "found": "2026-12-03",
+   "headline": "Herbert Andrews and Lucy Stacey are on the same GRO marriage page, Watford 3a 644, in the June quarter of 1888.",
+   "findType": "record",
+   "foundBy": "Stuart - Genealogy British Family",
+   "source": {
+    "text": "FreeBMD transcription of the GRO marriage index, searched 3 December 2026",
+    "url": "https://www.freebmd.org.uk/cgi/search.pl"
+   },
+   "confidence": "confirmed",
+   "image": "images/records/notebook/freebmd-marriage-herbert-andrews-lucy-stacey-1888q2-watford-3a-644.png",
+   "imageAlt": "FreeBMD marriages June 1888, Andrews Herbert, Watford 3a 644, boxed",
+   "changeNote": "Agrees with the church extract (Bushey, 17 May 1888). Ledger C0867.",
+   "placeIds": []
+  },
+  {
+   "id": "lucy-andrews-death-1932-west-ham",
+   "personIds": [
+    "lucy-andrews"
+   ],
+   "found": "2026-12-03",
+   "headline": "The likely death of Lucy Andrews is registered in the September quarter of 1932 at West Ham, aged 67, page 4a 153.",
+   "findType": "record",
+   "foundBy": "Stuart - Genealogy British Family",
+   "source": {
+    "text": "FreeBMD transcription of the GRO death index, searched 3 December 2026",
+    "url": "https://www.freebmd.org.uk/cgi/search.pl"
+   },
+   "confidence": "confirmed",
+   "image": "images/records/notebook/freebmd-death-lucy-andrews-1932q3-westham-4a-153.png",
+   "imageAlt": "FreeBMD deaths September 1932, Andrews Lucy 67 West Ham 4a 153, boxed",
+   "changeNote": "Only Lucy Andrews of the right age in West Ham in 1932; a certificate would make it a fact. Ledger C0868. Now confirmed by the certificate (session 60).",
+   "placeIds": []
+  },
+  {
+   "id": "henry-george-andrews-son-of-herbert-and-lucy",
+   "personIds": [
+    "mr-hg-andrews",
+    "herbert-andrews-sr",
+    "lucy-andrews"
+   ],
+   "found": "2026-12-03",
+   "headline": "Henry George Andrews, killed in April 1941, was the only child of Herbert Andrews and Lucy (Stacey) Andrews.",
+   "findType": "connection",
+   "foundBy": "Stuart - Genealogy British Family",
+   "source": {
+    "text": "1901 and 1911 census households (Hemel Hempstead, Canning Town), St Albans baptism extract, GRO birth index with mother Stacey (St Albans 3a 559, 1889), and the shared grave on the 1941 and 1951 funeral cards",
+    "url": ""
+   },
+   "confidence": "confirmed",
+   "changeNote": "Already FACT in the ledger (C0365, C0366); re-checked 3 December 2026 and now supported by the shared grave. Only the 1891 census is still missing (C0873).",
+   "placeIds": []
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-cousins-ancestors-tree",
+   "personIds": [
+    "william-cousins-elder",
+    "edward-cousins-1792",
+    "edward-cousins-1767",
+    "edward-cousins-1744",
+    "margaret-howard",
+    "susan-turner",
+    "mary-a-cousins-1791"
+   ],
+   "placeIds": [],
+   "headline": "The family tree adds six ancestors of William Cousins: Edward Cousins (1744 to 1805) and Margaret Howard, their son Edward (1767 to 1831) with Susan Turner, and Edward (born 1792) with Mary A. Cousins (born 1791).",
+   "findType": "connection",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): names and dates as shown",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/family"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD, tree only. The order of the generations is inferred from the screenshot; check on the Ancestry person pages and in parish registers.",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "imageAlt": "Certificate shown only as a placeholder image"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-hw-photos-more",
+   "personIds": [
+    "herbert-andrews",
+    "ronald-andrews"
+   ],
+   "placeIds": [],
+   "headline": "Five more photographs of Herbert William Andrews are on his page: the 1990 golden wedding portrait, his 90th birthday, and pictures of the Defence Medal, 1939-45 Star and Italy Star from the family tree. The 2001 photo of him with Ron is on both brothers' pages.",
+   "findType": "photo",
+   "source": {
+    "text": "Family photographs in the Christine Ellis family tree on Ancestry (tree 14741613)",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/family"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Corrects an earlier mistake: these were held back as possibly showing living people, but each shows only Herbert William, who has died.",
+   "image": "photos/andrews/herbert-william-andrews-1990.jpg",
+   "imageAlt": "Herbert William Andrews smiling, in glasses and a tie"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-christina-death-2008",
+   "personIds": [
+    "christina-knight",
+    "herbert-andrews"
+   ],
+   "placeIds": [],
+   "headline": "Christina Margaret (Peggy) Andrews died on 13 March 2008 at Clacton and District Hospital, aged 88; Herbert William registered her death as her widower. Her death certificate says she was born in Liverpool, but her birth certificate says East Ham on 25 May 1919.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Christina Margaret Andrews, 13 March 2008, Clacton and District Hospital, entry 286",
+    "url": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/4a14fdb3-2e4f-4197-a175-9a8bba7ae9b1?galleryindex=55&sort=-created"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Confirms the tree date (13 March 2008). New conflict on her birthplace; the birth certificate is preferred. Ledger C0918, C0919.",
+   "image": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
+   "imageAlt": "Death certificate with addresses covered"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-andrews-holt-siblings",
+   "personIds": [
+    "mary-andrews-1839",
+    "william-andrews-1845",
+    "levi-andrews-1849",
+    "john-andrews-1854",
+    "rose-andrews-1874",
+    "george-andrews",
+    "james-andrews-1816",
+    "hannah-holt"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "The tree list adds four brothers and sisters of George Andrews (Mary 1839, William about 1845, Levi 1849, John 1854) and a sister of Herbert, Rose (born at Aldenham on 7 August 1874).",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD, placed by dates and places. Mary's birth in 1839 fits the Luton-district marriage of Hannah Holt that year.",
+   "image": "images/records/s60/albert-andrews-birth-1868.jpg",
+   "imageAlt": "Birth certificate of Albert Andrews, a brother of Herbert"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-holt-fowler-families",
+   "personIds": [
+    "john-holt",
+    "hannah-holt",
+    "william-holt",
+    "elizabeth-fowler",
+    "ann-holt-1784",
+    "benjamin-holt-1786",
+    "eleanor-holt-1789",
+    "joseph-holt-1796",
+    "daniel-holt-1798",
+    "william-holt-1807",
+    "thomas-holt-1811",
+    "james-holt-1814",
+    "maria-holt-1826",
+    "sarah-holt-1832"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "Ten Holt brothers and sisters, all born at Totternhoe, join the tree: five in the generation of John Holt (born 1789) and five in the generation of his daughter Hannah (born 1818).",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD. Parents are inferred from dates and place only.",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "imageAlt": "Birth certificate naming Alice formerly Field"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-walter-aldenham-siblings",
+   "personIds": [
+    "robert-walter",
+    "john-walter-1771",
+    "william-walter-1800",
+    "ann-walter-1803",
+    "thomas-walter-1807",
+    "mary-walter-1810",
+    "rachel-walter-1812"
+   ],
+   "placeIds": [
+    "bushey"
+   ],
+   "headline": "Five brothers and sisters of Robert Walter, all born at Aldenham between 1800 and 1812, are in the tree list with full birth dates.",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD. Full birth dates suggest they come from the parish register, but the tree list names no source.",
+   "image": "images/records/s60/lucy-stacey-birth-1865.jpg",
+   "imageAlt": "Birth certificate of Lucy Stacey"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-stacey-siblings",
+   "personIds": [
+    "lucy-andrews",
+    "henry-stacey",
+    "mary-stacey",
+    "maria-stacey-1839",
+    "henry-albert-stacey-1863",
+    "walter-george-stacey-1867",
+    "julia-ann-stacey-1869",
+    "william-stacey-1870",
+    "louisa-stacey-1873",
+    "alfred-james-stacey-1875"
+   ],
+   "placeIds": [],
+   "headline": "Six Stacey children born in the Watford district and at Aldenham from 1863 to 1875 are listed in the tree, probably Lucy's brothers and sisters; William Stacey is shown dying at Bushey on 27 May 1953.",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD, POSSIBLE parents. Lucy's birth certificate names Henry Stacey and Mary, formerly Walter; the other children need their own certificates. Ledger C0920.",
+   "image": "images/records/s60/lucy-stacey-birth-1865.jpg",
+   "imageAlt": "Birth certificate of Lucy Stacey"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-cousins-siblings-hackney",
+   "personIds": [
+    "william-cousins",
+    "william-cousins-elder",
+    "elizabeth-cousins",
+    "amelia-jane-cousins-1858",
+    "edward-cousins-1860",
+    "sophia-cousins-1862",
+    "annie-cousins-1867"
+   ],
+   "placeIds": [
+    "st-john-hackney"
+   ],
+   "headline": "The tree list shows William Cousins (about 1827, Bethnal Green) and Elizabeth A. (about 1827, Hackney), and four children who may be William F Cousins's brothers and sisters: Amelia Jane (1858), Edward (1860), Sophia (1862) and Annie (about 1867).",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD, POSSIBLE parents. Check the 1861 and 1871 censuses. Ledger C0921.",
+   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg",
+   "imageAlt": "Birth certificate of Rosina Maud Cousins"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-field-siblings",
+   "personIds": [
+    "alice-andrews",
+    "charles-field",
+    "elizabeth-field",
+    "james-field-1840",
+    "william-field-1844"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "Two Fields born at Totternhoe, James (1840) and William (about 1844), may be Alice Field's brothers.",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople"
+   },
+   "confidence": "unverified",
+   "changeNote": "LEAD, POSSIBLE parents. A separate Field family at Great Baddow is held back until Charles Field's own record is found.",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "imageAlt": "Birth certificate naming Alice formerly Field"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-relationships-parent-links",
+   "personIds": [
+    "george-andrews",
+    "alice-andrews",
+    "lucy-andrews",
+    "william-cousins",
+    "mary-andrews-1839"
+   ],
+   "placeIds": [],
+   "headline": "The family tree's relationship panels name the parents of the Andrews, Stacey, Field, Walter, Holt and Cousins people already on the site, so those parent links are now drawn as solid lines, still as LEAD.",
+   "findType": "connection",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613"
+   },
+   "confidence": "unverified",
+   "changeNote": "Replaces parent links that had been inferred only from dates and places. Ledger C0923.",
+   "image": "images/records/s60/lucy-stacey-birth-1865.jpg",
+   "imageAlt": "Birth certificate of Lucy Stacey"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-william-stacey-merge",
+   "personIds": [
+    "william-stacey-1870",
+    "laura-sophia-timms",
+    "henry-james-stacey-1898"
+   ],
+   "placeIds": [],
+   "headline": "The tree has two records for William Stacey, Lucy's brother, dying on 27 May 1953: one born in 1870 and one in 1878. They are treated as one person, and his wife Laura Sophia Timms and nine children are now on the tree.",
+   "findType": "correction",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613"
+   },
+   "confidence": "unverified",
+   "changeNote": "Merge flagged. The 1870 record is kept; 1878 is a conflict. Ledger C0924.",
+   "image": "images/records/s60/lucy-stacey-birth-1865.jpg",
+   "imageAlt": "Birth certificate of Lucy Stacey"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-elizabeth-field-merge",
+   "personIds": [
+    "elizabeth-field",
+    "charles-field",
+    "alice-andrews"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "The tree has two records for Elizabeth Field, born about 1805. They are treated as one person. The tree also names Field children at Great Baddow as Alice Field's brothers and sisters, which does not sit easily with Alice's Totternhoe births.",
+   "findType": "correction",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613"
+   },
+   "confidence": "unverified",
+   "changeNote": "Merge flagged, plus the Great Baddow / Totternhoe conflict. Ledger C0925.",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "imageAlt": "Birth certificate naming Alice formerly Field"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-brooks-and-william-andrews-families",
+   "personIds": [
+    "mary-andrews-1839",
+    "thomas-brooks-1832",
+    "william-andrews-1845",
+    "jane-holland"
+   ],
+   "placeIds": [
+    "totternhoe-bedfordshire"
+   ],
+   "headline": "Mary Andrews (born 1839) married Thomas Brooks and had Jane, William and Eliza; William Andrews (born about 1845) married Jane Holland and had six children. Both families come from the tree.",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613"
+   },
+   "confidence": "unverified",
+   "changeNote": "Spouses and children added as LEAD. Ledger C0926.",
+   "image": "images/records/s60/albert-andrews-birth-1868.jpg",
+   "imageAlt": "Birth certificate of Albert Andrews"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-ada-amelia-rose-cousins",
+   "personIds": [
+    "ada-amelia-rose-cousins",
+    "robert-frederick-spall",
+    "robert-henry-cousins",
+    "elizabeth-kathleen-cousins"
+   ],
+   "placeIds": [],
+   "headline": "Ada Amelia Rose Cousins (12 May 1900 to September 1983), Herbert William's first cousin, is now on the tree with her husband Robert Frederick Spall (in-law only). Robert Henry's other children are added from the tree.",
+   "findType": "person",
+   "source": {
+    "text": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+    "url": "https://www.ancestry.com/family-tree/tree/14741613"
+   },
+   "confidence": "unverified",
+   "changeNote": "Spall's own parents and the 1911 Spall census (item 27) are held back. Ledger C0927.",
+   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg",
+   "imageAlt": "Birth certificate of Rosina Maud Cousins"
+  },
+  {
+   "found": "2026-12-03",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "s60-certs-uncovered",
+   "personIds": [
+    "christina-knight",
+    "herbert-andrews"
+   ],
+   "placeIds": [],
+   "headline": "Christina Margaret Andrews's 2008 death certificate and Herbert William's 2009 death certificate are republished in full, with the entry boxed and no addresses covered. Both give 134 Fleetwood Avenue, Holland-on-Sea, as the usual address.",
+   "findType": "record",
+   "source": {
+    "text": "Death certificate, Christina Margaret Andrews, 13 March 2008, Clacton and District Hospital, entry 286",
+    "url": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/4a14fdb3-2e4f-4197-a175-9a8bba7ae9b1?galleryindex=55&sort=-created"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Seb's rule is never to cover anything on a record. The 2009 certificate also shows the informant's address as written. Ledger C0928.",
+   "image": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
+   "imageAlt": "Death certificate, 13 March 2008, entry boxed, addresses shown"
   }
  ]
 }

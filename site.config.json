@@ -160,9 +160,7 @@
       "leftLabel_de": "Großvater Rons Familie",
       "rightLabel_de": "Großmutter Pats Familie"
     },
-    "hiddenRegions": [
-      "orkney"
-    ],
+    "hiddenRegions": [],
     "suspectedRelatives": {
       "cecil-8th": "patricia-andrews"
     },

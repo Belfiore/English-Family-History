@@ -302,6 +302,27 @@
      "confidence": "probable",
      "familyStatement": false,
      "summary": "1881 census, 118 Keeton Road, Bermondsey: William Cousens, 30, wharf foreman, with Annie and the children Arthur, Robert, Amelia and Horatio. Rosina was born in Bermondsey that November."
+    },
+    {
+     "id": "pe--118-keeton-road--born--1881-11-14--mrs-hg-andrews",
+     "type": "born",
+     "personIds": [
+      "mrs-hg-andrews"
+     ],
+     "date": "14 November 1881",
+     "dateStart": "1881-11-14",
+     "dateEnd": "1881-11-14",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-birth-rosina-1881"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Birth of Rosina Maud Cousins."
     }
    ],
    "status": "published",
@@ -704,7 +725,7 @@
   {
    "id": "23-sutton-court-road",
    "name": "23 Sutton Court Road, Plaistow",
-   "historicName": "23 Sutton Court Road, Plaistow",
+   "historicName": "23 Sutton Court Road, Plaistow, West Ham",
    "variants": [],
    "kind": "home",
    "address": "23 Sutton Court Road, Plaistow, London",
@@ -833,6 +854,72 @@
       "mrs-hg-andrews.death",
       "sidney-andrews.death"
      ]
+    },
+    {
+     "id": "pe--23-sutton-court-road--died--1941-04-19--mr-hg-andrews",
+     "type": "died",
+     "personIds": [
+      "mr-hg-andrews",
+      "mrs-hg-andrews"
+     ],
+     "date": "19 to 20 April 1941",
+     "dateStart": "1941-04-19",
+     "dateEnd": "1941-04-20",
+     "datePrecision": "range",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-death-henry-george-1941",
+      "cert-death-rosina-1941",
+      "cwgc-plaistow-1941"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Henry George and Rosina Maud Andrews were found dead here on 20 April 1941, after the raid of the night of 19 April."
+    },
+    {
+     "id": "pe--23-sutton-court-road--born--1916-07-17--herbert-andrews",
+     "type": "born",
+     "personIds": [
+      "herbert-andrews"
+     ],
+     "date": "17 July 1916",
+     "dateStart": "1916-07-17",
+     "dateEnd": "1916-07-17",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-birth-hw-1916"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Birth of Herbert William Andrews."
+    },
+    {
+     "id": "pe--23-sutton-court-road--born--1923-03-06--sidney-andrews",
+     "type": "born",
+     "personIds": [
+      "sidney-andrews"
+     ],
+     "date": "6 March 1923",
+     "dateStart": "1923-03-06",
+     "dateEnd": "1923-03-06",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-birth-sidney-1923"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Birth of Sidney George Andrews."
     }
    ],
    "status": "published",
@@ -1300,6 +1387,29 @@
      "confidence": "confirmed",
      "familyStatement": false,
      "summary": "1911 census: Herbert Andrews, journeyman baker, with Lucy and their son Henry George, sawyer's labourer, at 40 Fisher Street, Canning Town. Herbert was still there in 1921, 1939 and April 1941, when the war graves record of his son Henry George names him as \"Herbert Andrews, of 40 Fisher Street, Canning Town\"."
+    },
+    {
+     "id": "pe--40-fisher-street--lived--1932-07-23--herbert-andrews-sr",
+     "type": "lived",
+     "personIds": [
+      "herbert-andrews-sr",
+      "lucy-andrews"
+     ],
+     "date": "1932 to 1951",
+     "dateStart": "1932-07-23",
+     "dateEnd": "1951-01-01",
+     "datePrecision": "range",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-death-lucy-1932",
+      "cert-death-herbert-1951"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Herbert and Lucy Andrews's home in 1932; still Herbert's home at his death in 1951."
     }
    ],
    "status": "published",
@@ -6299,29 +6409,7 @@
    "standsToday": "unknown",
    "standsTodaySource": "Not yet checked against the historic OS maps and Street View. Listed in docs/map-audit.md for checking.",
    "significance": "J. Perriman, Camden Town School of Photography is on the site for the collection: photographed between 1865 and 1878.",
-   "events": [
-    {
-     "id": "pe--perriman-greenland-place--photographed--1865-01-01--unnamed",
-     "type": "photographed",
-     "personIds": [],
-     "date": "between 1865 and 1878",
-     "dateStart": "1865-01-01",
-     "dateEnd": "1878-12-31",
-     "datePrecision": "range",
-     "approximate": false,
-     "factRef": "",
-     "pages": [
-      "index.html"
-     ],
-     "recordCrops": [],
-     "sourceIds": [
-      "perriman-cdv"
-     ],
-     "confidence": "probable",
-     "familyStatement": false,
-     "summary": "The earliest photograph in the collection was taken at J. Perriman's studio near the Mother Red Cap pub in Camden Town. Neither sitter is named."
-    }
-   ],
+   "events": [],
    "status": "published",
    "noProvenLink": false,
    "coordinatePrecision": "point",
@@ -10875,6 +10963,27 @@
      "alsoFactRefs": [
       "herbert-andrews-sr.residences[0]"
      ]
+    },
+    {
+     "id": "pe--totternhoe-bedfordshire--born--1865-11-12--herbert-andrews-sr",
+     "type": "born",
+     "personIds": [
+      "herbert-andrews-sr"
+     ],
+     "date": "12 November 1865",
+     "dateStart": "1865-11-12",
+     "dateEnd": "1865-11-12",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-birth-herbert-1865"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Birth of Herbert Andrews, son of George and Alice."
     }
    ],
    "status": "published",
@@ -11125,6 +11234,27 @@
      "confidence": "family tradition",
      "familyStatement": true,
      "summary": "The family has it written down that he died in 1912, drowned in the Victoria Docks (family statement). No inquest report has been found yet."
+    },
+    {
+     "id": "pe--victoria-docks--died--1912-01-28--arthur-edward-cousins",
+     "type": "died",
+     "personIds": [
+      "arthur-edward-cousins"
+     ],
+     "date": "28 January 1912",
+     "dateStart": "1912-01-28",
+     "dateEnd": "1912-01-28",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-death-arthur-cousins-1912"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Arthur Edward Cousins was found drowned; an inquest followed."
     }
    ],
    "status": "published",
@@ -14835,6 +14965,646 @@
    "streetView": null,
    "streetViewReason": "Not precise enough for Street View: the place is known only to within about 500000 metres. The panel offers the Then and Today maps instead.",
    "blurbSourceIds": []
+  },
+  {
+   "id": "east-london-cemetery",
+   "name": "East London Cemetery, Plaistow",
+   "historicName": "East London Cemetery, Plaistow",
+   "variants": [],
+   "kind": "cemetery",
+   "address": "East London Cemetery, Grange Road, Plaistow, London E13",
+   "modernAddress": "",
+   "precision": "building",
+   "lat": 51.5251136,
+   "lng": 0.014581,
+   "coordinateMethod": "OpenStreetMap Nominatim search on 3 December 2026 (session 60). Point on the cemetery; the graves are not located.",
+   "uncertaintyMetres": 150,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Grave 45187 (Henry George, Rosina Maud, Sidney George and Herbert Andrews) and grave 50257 (Lucy Andrews).",
+   "events": [
+    {
+     "id": "pe--east-london-cemetery--buried--1932-07-23--lucy-andrews",
+     "type": "buried",
+     "personIds": [
+      "lucy-andrews"
+     ],
+     "date": "1932",
+     "dateStart": "1932-07-23",
+     "dateEnd": "1932-08-31",
+     "datePrecision": "range",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "card-lucy-1932"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Lucy Andrews, grave 50257."
+    },
+    {
+     "id": "pe--east-london-cemetery--buried--1941-04-20--mr-hg-andrews",
+     "type": "buried",
+     "personIds": [
+      "mr-hg-andrews",
+      "mrs-hg-andrews",
+      "sidney-andrews"
+     ],
+     "date": "April 1941",
+     "dateStart": "1941-04-20",
+     "dateEnd": "1941-05-31",
+     "datePrecision": "range",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cards-andrews-1941-1951"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Henry George, Rosina Maud and Sidney George Andrews, private grave 45187."
+    },
+    {
+     "id": "pe--east-london-cemetery--buried--1951-01-01--herbert-andrews-sr",
+     "type": "buried",
+     "personIds": [
+      "herbert-andrews-sr"
+     ],
+     "date": "January 1951",
+     "dateStart": "1951-01-01",
+     "dateEnd": "1951-01-31",
+     "datePrecision": "range",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cards-andrews-1941-1951"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Herbert Andrews, in the same grave 45187 as his son."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
+   ]
+  },
+  {
+   "id": "central-home-leytonstone",
+   "name": "Central Home, Langthorne Road, Leytonstone (later Langthorne Hospital)",
+   "historicName": "Central Home, Langthorne Road, Leytonstone (later Langthorne Hospital)",
+   "variants": [],
+   "kind": "hospital",
+   "address": "Langthorne Road, Leytonstone, London E11",
+   "modernAddress": "",
+   "precision": "street",
+   "lat": 51.5559116,
+   "lng": 0.0005914,
+   "coordinateMethod": "OpenStreetMap Nominatim search on 3 December 2026 (session 60). Point on Langthorne Road; the site of the former West Ham Union workhouse.",
+   "uncertaintyMetres": 250,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Lucy Andrews died here in 1932 and Herbert Andrews in 1951, when it was Langthorne Hospital.",
+   "events": [
+    {
+     "id": "pe--central-home-leytonstone--died--1932-07-23--lucy-andrews",
+     "type": "died",
+     "personIds": [
+      "lucy-andrews"
+     ],
+     "date": "23 July 1932",
+     "dateStart": "1932-07-23",
+     "dateEnd": "1932-07-23",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-death-lucy-1932"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Lucy Andrews died here of a cerebral haemorrhage, aged 67."
+    },
+    {
+     "id": "pe--central-home-leytonstone--died--1951-01-01--herbert-andrews-sr",
+     "type": "died",
+     "personIds": [
+      "herbert-andrews-sr"
+     ],
+     "date": "1 January 1951",
+     "dateStart": "1951-01-01",
+     "dateEnd": "1951-01-01",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-death-herbert-1951"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Herbert Andrews died here, then called Langthorne Hospital, aged 85 (84 on the certificate)."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
+   ]
+  },
+  {
+   "id": "29-haldane-road-east-ham",
+   "name": "29 Haldane Road, East Ham",
+   "historicName": "29 Haldane Road, East Ham",
+   "variants": [],
+   "kind": "home",
+   "address": "29 Haldane Road, East Ham, London E6",
+   "modernAddress": "",
+   "precision": "street",
+   "lat": 51.5268681,
+   "lng": 0.0471445,
+   "coordinateMethod": "OpenStreetMap Nominatim search on 3 December 2026 (session 60). The house number was not matched.",
+   "uncertaintyMetres": 150,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Herbert William Andrews lived here in 1951.",
+   "events": [
+    {
+     "id": "pe--29-haldane-road-east-ham--lived--1951-01-01--herbert-andrews",
+     "type": "lived",
+     "personIds": [
+      "herbert-andrews"
+     ],
+     "date": "1951",
+     "dateStart": "1951-01-01",
+     "dateEnd": "1951-01-01",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-death-herbert-1951"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Herbert William Andrews's address as informant for his grandfather's death."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
+   ]
+  },
+  {
+   "id": "27-haldane-road-east-ham",
+   "name": "27 Haldane Road, East Ham",
+   "historicName": "27 Haldane Road, East Ham",
+   "variants": [],
+   "kind": "home",
+   "address": "27 Haldane Road, East Ham, London E6",
+   "modernAddress": "",
+   "precision": "street",
+   "lat": 51.5268681,
+   "lng": 0.0471445,
+   "coordinateMethod": "OpenStreetMap Nominatim search on 3 December 2026 (session 60). The house number was not matched.",
+   "uncertaintyMetres": 150,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Christina Margaret Knight lived here when she married in 1940.",
+   "events": [
+    {
+     "id": "pe--27-haldane-road-east-ham--lived--1940-07-06--christina-knight",
+     "type": "lived",
+     "personIds": [
+      "christina-knight"
+     ],
+     "date": "1940",
+     "dateStart": "1940-07-06",
+     "dateEnd": "1940-07-06",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-marriage-andrews-knight-1940"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Christina Margaret Knight's address at her marriage."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
+   ]
+  },
+  {
+   "id": "st-georges-east-ham",
+   "name": "Parish Church of St George, East Ham",
+   "historicName": "Parish Church of St George, East Ham",
+   "variants": [],
+   "kind": "church",
+   "address": "St George, Burford Road area, East Ham, London E6",
+   "modernAddress": "",
+   "precision": "street",
+   "lat": 51.5257685,
+   "lng": 0.0485507,
+   "coordinateMethod": "OpenStreetMap Nominatim search on 3 December 2026 (session 60). Matched to the present St George and St Ethelbert church hall; the 1940 building is not confirmed.",
+   "uncertaintyMetres": 300,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Herbert William Andrews married Christina Margaret Knight here on 6 July 1940.",
+   "events": [
+    {
+     "id": "pe--st-georges-east-ham--married--1940-07-06--herbert-andrews",
+     "type": "married",
+     "personIds": [
+      "herbert-andrews",
+      "christina-knight"
+     ],
+     "date": "6 July 1940",
+     "dateStart": "1940-07-06",
+     "dateEnd": "1940-07-06",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-marriage-andrews-knight-1940"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Marriage of Herbert William Andrews and Christina Margaret Knight."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
+   ]
+  },
+  {
+   "id": "20-devonshire-road-custom-house",
+   "name": "20 Devonshire Road, Custom House",
+   "historicName": "20 Devonshire Road, Custom House",
+   "variants": [],
+   "kind": "home",
+   "address": "20 Devonshire Road, Custom House, London E16",
+   "modernAddress": "",
+   "precision": "street",
+   "lat": 51.513361,
+   "lng": 0.0307019,
+   "coordinateMethod": "OpenStreetMap Nominatim search on 3 December 2026 (session 60). The house number was not matched.",
+   "uncertaintyMetres": 150,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Home of Arthur Edward Cousins when he drowned in 1912.",
+   "events": [
+    {
+     "id": "pe--20-devonshire-road-custom-house--lived--1912-01-28--arthur-edward-cousins",
+     "type": "lived",
+     "personIds": [
+      "arthur-edward-cousins"
+     ],
+     "date": "1912",
+     "dateStart": "1912-01-28",
+     "dateEnd": "1912-01-28",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-death-arthur-cousins-1912"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Arthur Edward Cousins, meat porter, lived here."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
+   ]
+  },
+  {
+   "id": "sutton-court-road-upperton-road",
+   "name": "Corner of Sutton Court Road and Upperton Road, Plaistow",
+   "historicName": "Corner of Sutton Court Road and Upperton Road, Plaistow, West Ham",
+   "variants": [],
+   "kind": "street",
+   "address": "Sutton Court Road at Upperton Road, Plaistow, London E13",
+   "modernAddress": "",
+   "precision": "street",
+   "lat": 51.5274,
+   "lng": 0.0352,
+   "coordinateMethod": "OpenStreetMap Nominatim search on 3 December 2026 (session 60). Point between the two roads; the exact corner was not surveyed.",
+   "uncertaintyMetres": 120,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Sidney George Andrews was found here on 20 April 1941.",
+   "events": [
+    {
+     "id": "pe--sutton-court-road-upperton-road--died--1941-04-20--sidney-andrews",
+     "type": "died",
+     "personIds": [
+      "sidney-andrews"
+     ],
+     "date": "20 April 1941",
+     "dateStart": "1941-04-20",
+     "dateEnd": "1941-04-20",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-death-sidney-1941"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Sidney George Andrews was found here after the raid of 19 to 20 April 1941."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
+   ]
+  },
+  {
+   "id": "17-albert-street-st-albans",
+   "name": "17 Albert Street, St Albans",
+   "historicName": "17 Albert Street, St Albans",
+   "variants": [],
+   "kind": "home",
+   "address": "17 Albert Street, St Albans, Hertfordshire",
+   "modernAddress": "",
+   "precision": "street",
+   "lat": 51.7489874,
+   "lng": -0.3383871,
+   "coordinateMethod": "OpenStreetMap Nominatim search on 3 December 2026 (session 60). The house number was not matched.",
+   "uncertaintyMetres": 150,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Henry George Andrews was born here on 8 April 1889.",
+   "events": [
+    {
+     "id": "pe--17-albert-street-st-albans--born--1889-04-08--mr-hg-andrews",
+     "type": "born",
+     "personIds": [
+      "mr-hg-andrews"
+     ],
+     "date": "8 April 1889",
+     "dateStart": "1889-04-08",
+     "dateEnd": "1889-04-08",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-birth-henry-1889"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Birth of Henry George Andrews."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
+   ]
+  },
+  {
+   "id": "28-deynecourt-gardens-wanstead",
+   "name": "28 Deynecourt Gardens, Wanstead",
+   "historicName": "28 Deynecourt Gardens, Wanstead",
+   "variants": [],
+   "kind": "home",
+   "address": "28 Deynecourt Gardens, Wanstead, London E11",
+   "modernAddress": "",
+   "precision": "street",
+   "lat": 51.5830339,
+   "lng": 0.0365341,
+   "coordinateMethod": "OpenStreetMap Nominatim search on 3 December 2026 (session 60). The certificate spells it Deynecourt; the house number was not matched.",
+   "uncertaintyMetres": 120,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Ron Andrews's address on his marriage certificate, 11 February 1950.",
+   "events": [
+    {
+     "id": "pe--28-deynecourt-gardens-wanstead--lived--1950-02-11--ronald-andrews",
+     "type": "lived",
+     "personIds": [
+      "ronald-andrews"
+     ],
+     "date": "1950",
+     "dateStart": "1950-02-11",
+     "dateEnd": "1950-02-11",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-marriage-andrews-fitzmaurice-1950"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Ron's address when he married."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
+   ]
+  },
+  {
+   "id": "colchester-general-hospital",
+   "name": "Colchester General Hospital",
+   "historicName": "Colchester General Hospital",
+   "variants": [],
+   "kind": "hospital",
+   "address": "Colchester General Hospital, Turner Road, Colchester, Essex",
+   "modernAddress": "",
+   "precision": "building",
+   "lat": 51.9088659,
+   "lng": 0.8997426,
+   "coordinateMethod": "OpenStreetMap Nominatim search on 3 December 2026 (session 60).",
+   "uncertaintyMetres": 200,
+   "inHomeRegion": false,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Herbert William Andrews died here on 12 January 2009.",
+   "events": [
+    {
+     "id": "pe--colchester-general-hospital--died--2009-01-12--herbert-andrews",
+     "type": "died",
+     "personIds": [
+      "herbert-andrews"
+     ],
+     "date": "12 January 2009",
+     "dateStart": "2009-01-12",
+     "dateEnd": "2009-01-12",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-death-hw-2009"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Herbert William Andrews died here, aged 92."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-nominatim-2026-12-03"
+   ]
+  },
+  {
+   "id": "gammons-farm-watford",
+   "name": "Gammons Farm, Watford",
+   "historicName": "Gammons Farm, Watford",
+   "variants": [],
+   "kind": "farm",
+   "address": "Gammons Farm, Watford, Hertfordshire",
+   "modernAddress": "",
+   "precision": "town",
+   "lat": 51.6565,
+   "lng": -0.3903,
+   "coordinateMethod": "Not located; the point is Watford town centre (approximate).",
+   "uncertaintyMetres": 2500,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Lucy Stacey was born here on 27 March 1865.",
+   "events": [
+    {
+     "id": "pe--gammons-farm-watford--born--1865-03-27--lucy-andrews",
+     "type": "born",
+     "personIds": [
+      "lucy-andrews"
+     ],
+     "date": "27 March 1865",
+     "dateStart": "1865-03-27",
+     "dateEnd": "1865-03-27",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-birth-lucy-1865"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Birth of Lucy Stacey."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-openstreetmap-approximate"
+   ]
+  },
+  {
+   "id": "ashford-hospital-stanwell",
+   "name": "Ashford Hospital, Stanwell",
+   "historicName": "Ashford Hospital, Stanwell",
+   "variants": [],
+   "kind": "hospital",
+   "address": "Ashford Hospital, London Road, Ashford, Middlesex",
+   "modernAddress": "",
+   "precision": "building",
+   "lat": 51.4467,
+   "lng": -0.4807,
+   "coordinateMethod": "Approximate, from OpenStreetMap (London Road, Ashford).",
+   "uncertaintyMetres": 300,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "May Florence Cousins died here on 27 September 1971.",
+   "events": [
+    {
+     "id": "pe--ashford-hospital-stanwell--died--1971-09-27--may-florence-cousins",
+     "type": "died",
+     "personIds": [
+      "may-florence-cousins"
+     ],
+     "date": "27 September 1971",
+     "dateStart": "1971-09-27",
+     "dateEnd": "1971-09-27",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-death-may-1971"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "May Florence Cousins died here, aged 85."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-openstreetmap-approximate"
+   ]
+  },
+  {
+   "id": "10-culloden-street-bow",
+   "name": "10 Culloden Street, Bromley by Bow",
+   "historicName": "10 Culloden Street, Bromley by Bow",
+   "variants": [],
+   "kind": "home",
+   "address": "10 Culloden Street, Poplar, London E14",
+   "modernAddress": "",
+   "precision": "street",
+   "lat": 51.5148,
+   "lng": -0.0067,
+   "coordinateMethod": "Approximate, from OpenStreetMap (Culloden Street, Poplar).",
+   "uncertaintyMetres": 200,
+   "inHomeRegion": true,
+   "standsToday": "unknown",
+   "standsTodaySource": "Not checked in session 60.",
+   "significance": "Home of William and Annie Cousins when Amelia was born in 1877.",
+   "events": [
+    {
+     "id": "pe--10-culloden-street-bow--lived--1877-07-03--william-cousins",
+     "type": "lived",
+     "personIds": [
+      "william-cousins",
+      "annie-cousins",
+      "amelia-ann-cousins"
+     ],
+     "date": "1877",
+     "dateStart": "1877-07-03",
+     "dateEnd": "1877-07-03",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "cert-birth-amelia-1877"
+     ],
+     "confidence": "confirmed",
+     "familyStatement": false,
+     "summary": "Amelia was born here; William was a wharf clerk."
+    }
+   ],
+   "coordinateSourceIds": [
+    "osm-openstreetmap-approximate"
+   ]
   }
  ]
 }

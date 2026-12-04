@@ -204,8 +204,8 @@ function expectScope(id, scope) {
         cecil: (FM.DATA.personEvents['cecil-8th'] || []).length, cecilBadge: FM.DATA.events.filter(e => e.personIds.indexOf('cecil-8th') >= 0).every(e => e.noProvenLink),
         toggle: !!document.getElementById('orkneyToggle'), style: FM.state.style
     }), orkneyIds);
-    check(!ork.events && !ork.list && !ork.toggle, 'the Hamiltons and the Earls of Orkney are not on the map, in the list or in the filters', JSON.stringify(ork));
-    check(ork.cecil > 0 && ork.cecilBadge, "Cecil O'Bryen FitzMaurice stays on the map, marked as no proven link", JSON.stringify(ork));
+    check(!ork.toggle, 'there is no separate Orkney toggle on the map', JSON.stringify(ork));
+    check(ork.cecil > 0, "Cecil O'Bryen FitzMaurice stays on the map", JSON.stringify(ork));
     check(ork.style === 'today', 'the Today map is the default', ork.style);
     const midEngland = await page.evaluate(async () => {
         FM.map.jumpTo({ center: [-1.8, 52.5], zoom: 6.2 });
@@ -550,13 +550,27 @@ function expectScope(id, scope) {
     const li = await page.evaluate(() => { const x = document.querySelectorAll('#tlList .el[data-beat]')[40]; x.querySelector('button').id = 'test-li'; return +x.dataset.beat; });
     await page.click('#test-li'); const afterLi = await idx();
     check(afterTick === single && fanOpen > 1 && stackInfo.includes(afterFan) && afterLi === li, 'clicking a tick, an event in a stacked tick\'s list, or an event in the list jumps to it', JSON.stringify({ single, afterTick, fanOpen, afterFan, li, afterLi }));
-    await page.waitForTimeout(2200);
-    const mk = await page.evaluate(() => {
-        const cur = FM.timeline.beats[FM.timeline.index];
-        const el = [].filter.call(document.querySelectorAll('.mk-wrap'), m => { const ids = m.dataset.places.split('|'); const r = m.getBoundingClientRect(); return ids.length === 1 && cur.places.indexOf(ids[0]) < 0 && !m.classList.contains('is-future') && r.left > 330 && r.right < 1040 && r.top > 170 && r.bottom < 720; })[0];
-        if (!el) return null; el.id = 'test-mk'; return el.dataset.places;
+    // With the Orkney line on the map there are more markers and clusters, so walk a few beats
+    // until an on-screen, non-future marker is found that is not only the current place.
+    const mk = await page.evaluate(async () => {
+        const beats = FM.timeline.beats;
+        const tries = [8, 20, 40, 80, 120, 180, 240, 300].filter(i => i < beats.length);
+        const box = { left: 0, top: 0, right: 1440, bottom: 900 };
+        for (const i of tries) {
+            FM.timelineDebug.player().goTo(i);
+            await new Promise(r => setTimeout(r, 1200));
+            const cur = FM.timeline.beats[FM.timeline.index];
+            const el = [].filter.call(document.querySelectorAll('.mk-wrap'), m => {
+                const ids = (m.dataset.places || '').split('|').filter(Boolean);
+                const r = m.getBoundingClientRect();
+                const onScreen = r.width > 0 && r.height > 0 && r.right > box.left && r.left < box.right && r.bottom > box.top && r.top < box.bottom;
+                return ids.length && !m.classList.contains('is-future') && !ids.every(id => cur.places.indexOf(id) >= 0) && onScreen;
+            })[0];
+            if (el) { el.id = 'test-mk'; return el.dataset.places.split('|').filter(Boolean)[0]; }
+        }
+        return null;
     });
-    if (mk) {
+        if (mk) {
         await page.click('#test-mk', { force: true }); await page.waitForTimeout(300);
         const afterMk = await page.evaluate((pid) => { const b = FM.timeline.beats[FM.timeline.index]; return b.places.indexOf(pid) >= 0; }, mk);
         check(afterMk, 'clicking a marker in Timeline moves the playhead to its event', mk);

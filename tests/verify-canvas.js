@@ -250,7 +250,7 @@ const ok = (m) => console.log('  ok   ' + m);
                     ['venetia-austin', 'amanda-belfiore', 'sister'], ['reg-fitzmaurice', 'mrs-r-fitzmaurice', 'wife'],
                     ['sebastian-belfiore', 'ronald-andrews', 'grandfather'], ['sebastian-belfiore', 'mr-hg-andrews', 'great-grandfather']];
                 want.forEach(([a, b, l]) => { const g = r(a, b); if (g !== l) out.push(`${a} -> ${b}: "${g}", expected "${l}"`); });
-                if (t.D.byId['james-ii'] || t.D.byId['george-orkney']) out.push('the Orkney line should be switched off on the tree');
+                if (!t.D.byId['james-ii'] || !t.D.byId['george-orkney']) out.push('the Orkney line should be on the tree');
                 if (!t.D.byId['cecil-8th']) out.push('Cecil should stay on the tree');
                 else if (t.relInfo('sebastian-belfiore', 'cecil-8th').kind !== 'none') out.push('Cecil should have no proven link to Sebastian');
                 if (t.relInfo('sebastian-belfiore', 'edith-madeleine-fitzmaurice').label !== 'great-great-grandmother') out.push('Edith should be Sebastian\'s great-great-grandmother');

@@ -21,6 +21,12 @@
     --font-accent: 'EB Garamond', serif;
 }
 
+
+/* Discovery timeline text in the person panel (engine 2.5). The site gold-dark (#B8860B) is only 2.9:1 on parchment. */
+.tl-body, #drawer .tl-embed, html .tl-embed {
+    --tl-accent: #6b5210;
+}
+
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 html {

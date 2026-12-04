@@ -1857,6 +1857,382 @@
    "url": "https://www.ancestry.com/search/collections/8912/records/3467718",
    "date": "2026-12-01",
    "note": "John Herbert Fitzmaurice, registered July to September 1898, Leicester, volume 7a, page 277 (record 3467718). Mary Isabel Fitzmaurice, registered October to December 1899, Leicester, volume 7a, page 281 (record 3467852). Same data as FreeBMD, so not an independent second source. The GRO online index would give the mother's maiden name. Ledger C0812."
+  },
+  {
+   "id": "cert-death-henry-george-1941",
+   "title": "Death certificate, Henry George Andrews, 20 April 1941, West Ham, entry 142",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1941-04-22",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/f38f559a-3b94-4fc5-88e3-1c924a2b4f69",
+   "note": "Certified copy issued 8 May 1941. Entry 142, sub-district of Plaistow, West Ham. Read 3 December 2026 by Stuart.",
+   "file": "images/records/s60/henry-george-andrews-death-1941-entry142-highlighted.jpg"
+  },
+  {
+   "id": "cert-death-rosina-1941",
+   "title": "Death certificate, Rosina Maud Andrews, 20 April 1941, West Ham, entry 143",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1941-04-22",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155247271/media/91fc79df-3f8b-4b13-aa39-a06dfe8fac64",
+   "note": "Copy issued 19 May 1941 for the purposes of the Friendly Societies Acts. Also sent by Sebastian Belfiore.",
+   "file": "images/records/s60/rosina-maud-andrews-death-1941-entry143-highlighted.jpg"
+  },
+  {
+   "id": "cert-death-sidney-1941",
+   "title": "Death certificate, Sidney George Andrews, 20 April 1941, West Ham, entry 144",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1941-04-22",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155250202/media/242a1425-57b4-4450-a98f-b1cbbf39fd0f",
+   "note": "GRO copy issued 2009.",
+   "file": "images/records/s60/sidney-george-andrews-death-1941-entry144-highlighted.jpg"
+  },
+  {
+   "id": "cert-death-herbert-1951",
+   "title": "Death certificate, Herbert Andrews, 1 January 1951, Leyton, entry 374",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1951-01-01",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155255223/media/f50f98b7-8b00-4308-b5ce-e1c0c89f9ca7",
+   "note": "Industrial Assurance copy issued to Herbert William Andrews, grandchild. Also sent by Sebastian Belfiore.",
+   "file": "images/records/s60/herbert-andrews-death-1951-entry374-highlighted.jpg"
+  },
+  {
+   "id": "cert-birth-herbert-1865",
+   "title": "Birth certificate, Herbert Andrews, 12 November 1865, Totternhoe, entry 242",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1865-12-16",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155255223/media/718f61fa-2e83-487b-b8b8-3aeb1ccfef03",
+   "note": "Dunstable sub-district, Luton district. Also sent by Sebastian Belfiore.",
+   "file": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg"
+  },
+  {
+   "id": "cert-birth-rosina-1881",
+   "title": "Birth certificate, Rosina Maud Cousins, 14 November 1881, 118 Keetons Road, entry 183",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1881-12-27",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155247271/media/bccfd557-3560-40bd-8858-f45bfe0b6a32",
+   "note": "St James sub-district, St Olave Southwark. Also sent by Sebastian Belfiore.",
+   "file": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg"
+  },
+  {
+   "id": "cert-death-arthur-cousins-1912",
+   "title": "Death certificate, Arthur Edward Cousins, 28 January 1912, Victoria Dock, entry 298",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1912-01-31",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/188975892/media/9012c7fe-44d2-4ea5-a062-97250e46fe36",
+   "note": "Canning Town sub-district, West Ham. Coroner George E. Hilleary, inquest 30 January 1912. Also sent by Sebastian Belfiore.",
+   "file": "images/records/s60/arthur-edward-cousins-death-1912-entry298-highlighted.jpg"
+  },
+  {
+   "id": "cert-death-lucy-1932",
+   "title": "Death certificate, Lucy Andrews, 23 July 1932, Central Home, Leytonstone, entry 400",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1932-07",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155257009/media/5a09895d-7eca-42a8-9e9e-9ef8ef888a6e",
+   "note": "Registrar Francis James Peirson.",
+   "file": "images/records/s60/lucy-andrews-death-1932-entry400-highlighted.jpg"
+  },
+  {
+   "id": "card-lucy-1932",
+   "title": "In loving memory card, Lucy Andrews, 1932",
+   "type": "memorial card",
+   "repository": "Family card, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1932-07",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155257009/media/45961a7b-8e5e-49c5-9cd7-8cefe5182450",
+   "note": "Names East London Cemetery grave 50257 and C. E. Hitchcock, undertaker, 378 Barking Road, Plaistow.",
+   "file": "images/records/s60/lucy-andrews-memorial-card-1932.jpg"
+  },
+  {
+   "id": "cards-andrews-1941-1951",
+   "title": "In loving memory cards, Henry George, Rosina Maud and Sidney George Andrews (1941) and Herbert Andrews (1951)",
+   "type": "memorial card",
+   "repository": "Family cards, sent by Sebastian Belfiore; also in the Christine Ellis family tree on Ancestry",
+   "date": "1941",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/2ad64d75-c775-48d1-9dd4-a0e7ba1888f4",
+   "note": "Both cards name private grave 45187, East London Cemetery. Originals kept by the family and sent by Sebastian Belfiore; also on Ancestry (1951 card: https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155255223/media/002ae899-7633-4917-a06f-40db8cf65b42).",
+   "file": "images/records/s60/andrews-memorial-cards-1941-1951.jpg"
+  },
+  {
+   "id": "cert-marriage-andrews-cousins-1915",
+   "title": "Marriage certificate, Henry George Andrews and Rosina Maud Cousins, St Andrew, Plaistow, 18 April 1915, entry 160",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1915-04-18",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/4c5c108e-ad70-45d4-b08d-5212ab97bcd8",
+   "note": "Second copy: https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/5a854a50-8927-4684-b3ab-4935535a29d0.",
+   "file": "images/records/s60/henry-george-andrews-marriage-1915-entry160-highlighted.jpg"
+  },
+  {
+   "id": "cert-marriage-andrews-knight-1940",
+   "title": "Marriage certificate, Herbert William Andrews and Christina Margaret Knight, St George, East Ham, 6 July 1940, entry 143",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1940-07-06",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155240812/media/5cda1858-79c7-4d63-80ca-410a42f4e267",
+   "note": "",
+   "file": "images/records/s60/herbert-william-andrews-marriage-1940-entry143-highlighted.jpg"
+  },
+  {
+   "id": "cert-marriage-andrews-fitzmaurice-1950",
+   "title": "Marriage certificate, Ronald Andrews and Patricia Mary FitzMaurice, Wanstead parish church, 11 February 1950, entry 400",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1950-02-11",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155247976/media/23a85a38-c018-43fb-9fe0-e25bd78177e6",
+   "note": "Essex South Western district. Ancestry's index wrongly gives 11 May 1950. Pat's copy: https://www.ancestry.com/mediaui-viewer/tree/14741613/person/235171202/media/fbdc9d6d-6f93-437c-9a9a-cd1d7dd5b7c1.",
+   "file": "images/records/s60/ron-andrews-patricia-fitzmaurice-marriage-1950-entry400-highlighted.jpg"
+  },
+  {
+   "id": "cert-birth-hw-1916",
+   "title": "Birth certificate, Herbert William Andrews, 17 July 1916, 23 Sutton Court Road",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1916",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155240812/media/a2b3e563-9f8b-472b-92dd-c259fea20072",
+   "note": "Plaistow sub-district, West Ham.",
+   "file": "images/records/s60/herbert-william-andrews-birth-1916.jpg"
+  },
+  {
+   "id": "cert-birth-sidney-1923",
+   "title": "Birth certificate, Sidney George Andrews, 6 March 1923, 23 Sutton Court Road, entry 398",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1923-04-04",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155250202/media/6cc2715a-e948-49e9-aad9-457eafa85a3d",
+   "note": "Plaistow sub-district, West Ham.",
+   "file": "images/records/s60/sidney-george-andrews-birth-1923.jpg"
+  },
+  {
+   "id": "cert-birth-henry-1889",
+   "title": "Birth certificate, Henry George Andrews, 8 April 1889, 17 Albert Street, St Albans, entry 380",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1889-05-01",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155245881/media/7f4bd1fb-c960-4e2e-9f45-c08b39d4580f",
+   "note": "St Albans sub-district.",
+   "file": "images/records/s60/henry-george-andrews-birth-1889.jpg"
+  },
+  {
+   "id": "cert-birth-lucy-1865",
+   "title": "Birth certificate, Lucy Stacey, 27 March 1865, Gammons Farm, Watford, entry 338",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1865-05-05",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155257009/media/ce9be46f-d4fa-49d3-b3fd-26a6e85e5108",
+   "note": "Watford sub-district, Watford Union.",
+   "file": "images/records/s60/lucy-stacey-birth-1865.jpg"
+  },
+  {
+   "id": "cert-marriage-andrews-stacey-1888",
+   "title": "Marriage certificate, Herbert Andrews and Lucy Stacey, parish church, Bushey, 17 May 1888, entry 40",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1888-05-17",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155255223/media/505a149c-8a3f-4a91-b261-c898827a2b34",
+   "note": "Second copy: https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155257009/media/463c8960-dbb8-41ed-8f1d-1f750bc7b290.",
+   "file": "images/records/s60/herbert-andrews-lucy-stacey-marriage-1888.jpg"
+  },
+  {
+   "id": "cert-birth-may-1886",
+   "title": "Birth certificate, May Florence Cousins, 7 May 1886, West Ham, entry 173",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1886-06-18",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/188983140/media/41035d45-e2bd-479e-8814-09a385bc4caf",
+   "note": "",
+   "file": "images/records/s60/may-florence-cousins-birth-1886.jpg"
+  },
+  {
+   "id": "cert-death-may-1971",
+   "title": "Death certificate, May Florence Cousins, 27 September 1971, Ashford Hospital, Stanwell",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1971-09",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/188983140/media/0238fdc1-7d20-4dc3-906d-c67696b3e808",
+   "note": "Informant Ronald Andrews, nephew.",
+   "file": "images/records/s60/may-florence-cousins-death-1971.jpg"
+  },
+  {
+   "id": "cert-birth-amelia-1877",
+   "title": "Birth certificate, Amelia Cousins, 3 July 1877, 10 Culloden Street, Bow, entry 250",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1877-08-10",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/188978345/media/c947d004-635d-4d5b-b9f7-d4a35803047c",
+   "note": "Bow sub-district, Poplar.",
+   "file": "images/records/s60/amelia-annie-cousins-birth-1877.jpg"
+  },
+  {
+   "id": "cert-births-george-andrews-children",
+   "title": "Birth certificates of Albert (1868), Isabel (1871), Mary (1878) and Lillie Catherine Alice Andrews (1882)",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1868",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/164953727/media/e7d89cb9-9141-47c1-a5c6-0c35b1ba0ac6",
+   "note": "Isabel: https://www.ancestry.com/mediaui-viewer/tree/14741613/person/164954101/media/f1db03bc-561e-4aca-8744-aeefd3522cfc ; Mary: https://www.ancestry.com/mediaui-viewer/tree/14741613/person/164958699/media/d0b56882-9665-45e6-a680-51bd52252642 ; Lillie: https://www.ancestry.com/mediaui-viewer/tree/14741613/person/164958958/media/07746434-86d2-4151-82e0-caf24a79dd3b"
+  },
+  {
+   "id": "cert-death-hw-2009",
+   "title": "Death certificate, Herbert William Andrews, 12 January 2009, Colchester General Hospital",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "2009-01",
+   "url": "https://www.ancestry.com/mediaui-viewer/tree/14741613/person/155240812/media/5bb8abd8-f3cb-4b88-a2cc-e2d2180a7d6c",
+   "note": "Informant Christine Ellis, daughter. Usual address of the deceased: 134 Fleetwood Avenue, Holland-on-Sea, Essex. Usual address of the informant, as written on the certificate: 16 Aragon Road, Kingston upon Thames, Surrey. The site copy is the full certificate, with the entry boxed; nothing is covered.",
+   "file": "images/records/s60/herbert-william-andrews-death-2009.jpg"
+  },
+  {
+   "id": "cert-birth-ron-1921",
+   "title": "Birth certificate, Ronald Andrews, 1921",
+   "type": "certificate",
+   "repository": "Family papers",
+   "date": "1921",
+   "url": "",
+   "note": "Family copy, sent by Sebastian Belfiore (session 58).",
+   "file": "images/records/s60/ronald-andrews-birth-1921.jpg"
+  },
+  {
+   "id": "photos-ellis-tree",
+   "title": "Family photographs in the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "type": "photograph",
+   "repository": "Ancestry member tree 14741613 (Christine Ellis)",
+   "date": null,
+   "url": "https://www.ancestry.com/family-tree/tree/14741613/family",
+   "note": "Photographs uploaded by Christine Ellis, Herbert William Andrews's daughter. Harvested 3 December 2026; each caption links to its own page."
+  },
+  {
+   "id": "ellis-tree-14741613",
+   "title": "Christine Ellis family tree on Ancestry (tree 14741613): names and dates as shown",
+   "type": "family tree",
+   "repository": "Ancestry member tree 14741613",
+   "date": null,
+   "url": "https://www.ancestry.com/family-tree/tree/14741613/family",
+   "note": "Tree data without a record behind it is a LEAD on this site. Screenshots sent by Sebastian Belfiore on 3 December 2026; person pages listed in the session 60 report."
+  },
+  {
+   "id": "freebmd-s60",
+   "title": "FreeBMD index searches, session 60 (3 December 2026)",
+   "type": "index",
+   "repository": "FreeBMD",
+   "date": null,
+   "url": "https://www.freebmd.org.uk/cgi/search.pl",
+   "note": "Each entry is quoted with district, volume and page in the person story."
+  },
+  {
+   "id": "hansard-1940-war-operations",
+   "title": "Hansard, written answers, 19 September 1940: war casualties, death certificates",
+   "type": "official record",
+   "repository": "UK Parliament",
+   "date": "1940-09-19",
+   "url": "https://api.parliament.uk/historic-hansard/written-answers/1940/sep/19/war-casualties-death-certificates",
+   "note": "Explains certification of air raid deaths without an inquest."
+  },
+  {
+   "id": "hyperwar-social-policy-xvi",
+   "title": "Titmuss, Problems of Social Policy (HMSO 1950), chapter XVI",
+   "type": "book",
+   "repository": "HyperWar",
+   "date": "1950",
+   "url": "http://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-16.html",
+   "note": "The raids of April 1941 on London."
+  },
+  {
+   "id": "workhouses-west-ham",
+   "title": "The West Ham Union workhouse and Central Home, Leytonstone",
+   "type": "web page",
+   "repository": "workhouses.org.uk",
+   "date": null,
+   "url": "https://www.workhouses.org.uk/WestHam/",
+   "note": "The Central Home, Langthorne Road, became Langthorne Hospital in 1948."
+  },
+  {
+   "id": "probate-ron-2009",
+   "title": "Probate calendar: Ronald Andrews, died 1 November 2009, grant 9 February 2010, Oxford",
+   "type": "probate calendar",
+   "repository": "GOV.UK Find a will",
+   "date": "2010-02-09",
+   "url": "https://probatesearch.service.gov.uk",
+   "note": "Index entry only; matches the death date in the Christine Ellis tree.",
+   "file": "images/records/notebook/probate-andrews-ronald-2009.png"
+  },
+  {
+   "id": "freebmd-cullingford",
+   "title": "FreeBMD: Laurence R Cullingford, birth, March quarter 1922, Hammersmith 1a 298, mother Bailey",
+   "type": "index",
+   "repository": "FreeBMD",
+   "date": "1922",
+   "url": "https://www.freebmd.org.uk/cgi/search.pl",
+   "note": "A candidate for the witness L. R. Cullingford; not proved.",
+   "file": "images/records/notebook/freebmd-birth-laurence-r-cullingford-1922q1-hammersmith.png"
+  },
+  {
+   "id": "freebmd-george-andrews-1892",
+   "title": "FreeBMD: George Andrews, death, aged 49, March quarter 1892, Watford 3a 472",
+   "type": "index",
+   "repository": "FreeBMD",
+   "date": "1892",
+   "url": "https://www.freebmd.org.uk/cgi/search.pl",
+   "note": "One of two candidates for George Andrews's death.",
+   "file": "images/records/notebook/freebmd-death-george-andrews-1892q1-watford-3a-472.png"
+  },
+  {
+   "id": "ellis-tree-people",
+   "title": "Christine Ellis family tree on Ancestry (tree 14741613): list of all people, read 3 December 2026",
+   "type": "family tree",
+   "repository": "Ancestry member tree 14741613 (Christine Ellis)",
+   "date": null,
+   "url": "https://www.ancestry.com/family-tree/tree/14741613/listofallpeople",
+   "note": "The list gives names, dates and places, not parents. Everything taken only from it is a LEAD. Where a person is placed as a brother or sister, or as a child of someone, the link is worked out from the dates and places and is shown as a dashed line."
+  },
+  {
+   "id": "cert-death-christina-2008",
+   "title": "Death certificate, Christina Margaret Andrews, 13 March 2008, Clacton and District Hospital, entry 286",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "2008-03",
+   "url": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/4a14fdb3-2e4f-4197-a175-9a8bba7ae9b1?galleryindex=55&sort=-created",
+   "note": "Colchester district, Essex. Informant Herbert Andrews, widower. Usual address of the deceased and of the informant: 134 Fleetwood Avenue, Holland-on-Sea, Clacton-on-Sea, Essex. The site copy is the full certificate, with the entry boxed; nothing is covered.",
+   "file": "images/records/s60/christina-margaret-andrews-death-2008.jpg"
+  },
+  {
+   "id": "cert-birth-christina-1919",
+   "title": "Birth certificate, Christina Margaret Knight, 25 May 1919, South East Ham, entry 473",
+   "type": "certificate",
+   "repository": "GRO certified copy, uploaded to the Christine Ellis family tree on Ancestry (tree 14741613)",
+   "date": "1919-07-04",
+   "url": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/14741613/media/5a39d586-4500-447b-8e88-3724c5957ca2?galleryindex=56&sort=-created",
+   "note": "West Ham county borough, registered 4 July 1919. Held in the family tree gallery; the image is not shown on the site because it is mainly about her parents, who are not part of this family history."
+  },
+  {
+   "id": "ellis-tree-relationships",
+   "title": "Christine Ellis family tree on Ancestry (tree 14741613): relationship panels, read 3 December 2026",
+   "type": "family tree",
+   "repository": "Ancestry member tree 14741613 (Christine Ellis)",
+   "date": "2026-12-03",
+   "url": "https://www.ancestry.com/family-tree/tree/14741613",
+   "note": "Parents, spouses and children as stated on each person page. This is still a compiled tree, so every fact taken only from it is a LEAD. Written up in evidence/s60/ancestry/relationships.md."
+  },
+  {
+   "id": "osm-nominatim-2026-12-03",
+   "title": "OpenStreetMap Nominatim place search, 3 December 2026",
+   "type": "map",
+   "repository": "OpenStreetMap, nominatim.openstreetmap.org",
+   "date": "2026-12-03",
+   "note": "Used only to place a historic address or a named building on the modern map, in session 60. Not a source for any family fact."
+  },
+  {
+   "id": "osm-openstreetmap-approximate",
+   "title": "OpenStreetMap, approximate location when the exact building was not found",
+   "type": "map",
+   "repository": "OpenStreetMap",
+   "date": "2026-12-03",
+   "note": "Used only to place a historic address or a named building on the modern map, to within a street or a town centre. Not a source for any family fact."
   }
  ]
 }

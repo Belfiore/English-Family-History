@@ -2233,6 +2233,16 @@
    "repository": "OpenStreetMap",
    "date": "2026-12-03",
    "note": "Used only to place a historic address or a named building on the modern map, to within a street or a town centre. Not a source for any family fact."
+  },
+  {
+   "id": "fold3-hga-service-file",
+   "title": "WWI British Army service record of Henry George Andrews, 220072, Fold3 file 414348638 (TNA WO 363)",
+   "type": "military",
+   "repository": "Fold3, \"UK, WWI, British Army Service Records, 1914-1920\"; original at The National Archives, WO 363. 17 images, read 4 December 2026.",
+   "url": "https://www.fold3.com/file/414348638",
+   "date": "1915-12-07",
+   "note": "Fold3 copy of the same file as ww1-andrews-file. Pages 1, 2, 5 and 6: Short Service attestation, Stratford, 7 December 1915, Army Service Corps, clerk, 23 Sutton Court Road, Plaistow. Pages 3, 4, 7 and 8: descriptive report on enlistment, next of kin his wife Rosina Maud Andrews, marriage to Rosina Maud Cousins at St Andrews, Plaistow, 18 April 1915, son Herbert William. Pages 12, 13, 15 and 16: statement of services, France 9 January 1917 to 6 November 1919, Class Z Army Reserve 3 December 1919. Page 14: protection certificate, T4/220072, born 1889. The child's date of birth is written 17/9/16 on pages 3 and 4 and 17/7/16 on pages 7 and 8; the birth certificate gives 17 July 1916. Ledger C0929, C0930, C0932.",
+   "file": "images/records/s61/hga-p05-attestation-220072-boxed.jpg"
   }
  ]
 }

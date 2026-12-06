@@ -92,7 +92,7 @@
    },
    "confidence": "confirmed",
    "image": "images/records/notebook/1832-watsons-almanack-p110-ordnance-civil-branch-dublin.jpg",
-   "imageAlt": "1832 Watson's Almanack, printed page 110, the heading Ordnance, Civil Branch, Office, Lower Castle Yard, boxed",
+   "imageAlt": "1832 Watson's Almanack, printed page 110, the heading Ordnance, Civil Branch, Office, Lower Castle Yard",
    "changeNote": "This is two years later than the 1830 lists already on the site, and still before Robert Thomas married in October 1833 as of the Ordnance Office, Dublin. F. A. Jennings is still on the list.",
    "headline_de": "Watson's Almanack von 1832, gedruckte Seite 110, führt die Schreiber der Civil Branch des Dubliner Ordnance in Lower Castle Yard auf und nennt keinen Fitzmaurice.",
    "changeNote_de": "Das ist zwei Jahre später als die Listen von 1830, die schon auf der Website stehen, und noch vor der Heirat von Robert Thomas im Oktober 1833 als vom Ordnance Office, Dublin. F. A. Jennings steht noch auf der Liste.",
@@ -1200,8 +1200,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "Explains the 19 or 20 April question: the war graves date is the raid, the certificate date is when he was found. Ledger C0880 to C0882.",
-   "image": "images/records/s60/henry-george-andrews-death-1941-entry142-highlighted.jpg",
-   "imageAlt": "Death certificate entry 142, boxed in red"
+   "image": "images/records/s60/henry-george-andrews-death-1941-entry142.jpg",
+   "imageAlt": "Death certificate entry 142, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1221,8 +1221,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "New. Ledger C0883.",
-   "image": "images/records/s60/rosina-maud-andrews-death-1941-entry143-highlighted.jpg",
-   "imageAlt": "Death certificate entry 143, boxed in red"
+   "image": "images/records/s60/rosina-maud-andrews-death-1941-entry143.jpg",
+   "imageAlt": "Death certificate entry 143, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1242,8 +1242,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "New place of death. Ledger C0884.",
-   "image": "images/records/s60/sidney-george-andrews-death-1941-entry144-highlighted.jpg",
-   "imageAlt": "Death certificate entry 144, boxed in red"
+   "image": "images/records/s60/sidney-george-andrews-death-1941-entry144.jpg",
+   "imageAlt": "Death certificate entry 144, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1265,7 +1265,7 @@
    },
    "confidence": "confirmed",
    "changeNote": "Context for the deaths. Bomb Sight was down, so no bomb map for the street yet.",
-   "image": "images/records/s60/henry-george-andrews-death-1941-entry142-highlighted.jpg",
+   "image": "images/records/s60/henry-george-andrews-death-1941-entry142.jpg",
    "imageAlt": "Death certificate of Henry George Andrews"
   },
   {
@@ -1288,8 +1288,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "Proves Alice's maiden name Field and shows Herbert was 85, not 84, at his death. Ledger C0885, C0886.",
-   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
-   "imageAlt": "Birth certificate entry 242, boxed in red"
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242.jpg",
+   "imageAlt": "Birth certificate entry 242, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1311,8 +1311,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "Replaces the index estimate. Ledger C0887.",
-   "image": "images/records/s60/herbert-andrews-death-1951-entry374-highlighted.jpg",
-   "imageAlt": "Death certificate entry 374, boxed in red"
+   "image": "images/records/s60/herbert-andrews-death-1951-entry374.jpg",
+   "imageAlt": "Death certificate entry 374, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1333,8 +1333,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "Confirms the 2026-12-03 index find. Herbert died in the same institution in 1951. Ledger C0888, C0889.",
-   "image": "images/records/s60/lucy-andrews-death-1932-entry400-highlighted.jpg",
-   "imageAlt": "Death certificate entry 400, boxed in red"
+   "image": "images/records/s60/lucy-andrews-death-1932-entry400.jpg",
+   "imageAlt": "Death certificate entry 400, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1356,8 +1356,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "Certificate now seen. Ledger C0890.",
-   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg",
-   "imageAlt": "Birth certificate entry 183, boxed in red"
+   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183.jpg",
+   "imageAlt": "Birth certificate entry 183, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1378,8 +1378,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "Proves the family story. Ledger C0891.",
-   "image": "images/records/s60/arthur-edward-cousins-death-1912-entry298-highlighted.jpg",
-   "imageAlt": "Death certificate entry 298, boxed in red"
+   "image": "images/records/s60/arthur-edward-cousins-death-1912-entry298.jpg",
+   "imageAlt": "Death certificate entry 298, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1402,8 +1402,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "Witnesses are new. Ledger C0892.",
-   "image": "images/records/s60/henry-george-andrews-marriage-1915-entry160-highlighted.jpg",
-   "imageAlt": "Marriage entry 160, boxed in red"
+   "image": "images/records/s60/henry-george-andrews-marriage-1915-entry160.jpg",
+   "imageAlt": "Marriage entry 160, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1426,8 +1426,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "Upgrades the index match to a fact. Ledger C0893.",
-   "image": "images/records/s60/herbert-william-andrews-marriage-1940-entry143-highlighted.jpg",
-   "imageAlt": "Marriage entry 143, boxed in red"
+   "image": "images/records/s60/herbert-william-andrews-marriage-1940-entry143.jpg",
+   "imageAlt": "Marriage entry 143, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1471,8 +1471,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "\"Clerk (Dec.)\" for Ron's father is logged as a minor conflict. Ledger C0895 to C0898.",
-   "image": "images/records/s60/ron-andrews-patricia-fitzmaurice-marriage-1950-entry400-highlighted.jpg",
-   "imageAlt": "Marriage entry 400 and witnesses, boxed in red"
+   "image": "images/records/s60/ron-andrews-patricia-fitzmaurice-marriage-1950-entry400.jpg",
+   "imageAlt": "Marriage entry 400 and witnesses, highlighted"
   },
   {
    "found": "2026-12-03",
@@ -1714,7 +1714,7 @@
    },
    "confidence": "probable",
    "changeNote": "Only Christina is kept; her own family is not part of this family history (Seb, 3 December 2026). Ledger C0910.",
-   "image": "images/records/s60/herbert-william-andrews-marriage-1940-entry143-highlighted.jpg",
+   "image": "images/records/s60/herbert-william-andrews-marriage-1940-entry143.jpg",
    "imageAlt": "Marriage entry naming Christina's father"
   },
   {
@@ -1757,7 +1757,7 @@
    },
    "confidence": "unverified",
    "changeNote": "LEAD. Ledger C0916.",
-   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242.jpg",
    "imageAlt": "Birth certificate naming Alice formerly Field"
   },
   {
@@ -1906,7 +1906,7 @@
    },
    "confidence": "unverified",
    "changeNote": "LEAD, tree only. The order of the generations is inferred from the screenshot; check on the Ancestry person pages and in parish registers.",
-   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242.jpg",
    "imageAlt": "Certificate shown only as a placeholder image"
   },
   {
@@ -2008,7 +2008,7 @@
    },
    "confidence": "unverified",
    "changeNote": "LEAD. Parents are inferred from dates and place only.",
-   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242.jpg",
    "imageAlt": "Birth certificate naming Alice formerly Field"
   },
   {
@@ -2090,7 +2090,7 @@
    },
    "confidence": "unverified",
    "changeNote": "LEAD, POSSIBLE parents. Check the 1861 and 1871 censuses. Ledger C0921.",
-   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg",
+   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183.jpg",
    "imageAlt": "Birth certificate of Rosina Maud Cousins"
   },
   {
@@ -2115,7 +2115,7 @@
    },
    "confidence": "unverified",
    "changeNote": "LEAD, POSSIBLE parents. A separate Field family at Great Baddow is held back until Charles Field's own record is found.",
-   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242.jpg",
    "imageAlt": "Birth certificate naming Alice formerly Field"
   },
   {
@@ -2182,7 +2182,7 @@
    },
    "confidence": "unverified",
    "changeNote": "Merge flagged, plus the Great Baddow / Totternhoe conflict. Ledger C0925.",
-   "image": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg",
+   "image": "images/records/s60/herbert-andrews-birth-1865-entry242.jpg",
    "imageAlt": "Birth certificate naming Alice formerly Field"
   },
   {
@@ -2228,7 +2228,7 @@
    },
    "confidence": "unverified",
    "changeNote": "Spall's own parents and the 1911 Spall census (item 27) are held back. Ledger C0927.",
-   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg",
+   "image": "images/records/s60/rosina-maud-cousins-birth-1881-entry183.jpg",
    "imageAlt": "Birth certificate of Rosina Maud Cousins"
   },
   {
@@ -2240,7 +2240,7 @@
     "herbert-andrews"
    ],
    "placeIds": [],
-   "headline": "Christina Margaret Andrews's 2008 death certificate and Herbert William's 2009 death certificate are republished in full, with the entry boxed and no addresses covered. Both give 134 Fleetwood Avenue, Holland-on-Sea, as the usual address.",
+   "headline": "Christina Margaret Andrews's 2008 death certificate and Herbert William's 2009 death certificate are republished in full, with the entry highlighted and no addresses covered. Both give 134 Fleetwood Avenue, Holland-on-Sea, as the usual address.",
    "findType": "record",
    "source": {
     "text": "Death certificate, Christina Margaret Andrews, 13 March 2008, Clacton and District Hospital, entry 286",
@@ -2249,7 +2249,7 @@
    "confidence": "confirmed",
    "changeNote": "Seb's rule is never to cover anything on a record. The 2009 certificate also shows the informant's address as written. Ledger C0928.",
    "image": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
-   "imageAlt": "Death certificate, 13 March 2008, entry boxed, addresses shown"
+   "imageAlt": "Death certificate, 13 March 2008, entry highlighted, addresses shown"
   },
   {
    "found": "2026-12-04",
@@ -2262,7 +2262,7 @@
    "placeIds": [
     "23-sutton-court-road"
    ],
-   "headline": "The Fold3 copy of Henry George Andrews's First World War army service file is now on his profile, with a military service section and the key pages boxed: attested at Stratford on 7 December 1915 for the Army Service Corps, number 220072; in France from 9 January 1917 to 6 November 1919; Class Z Army Reserve on 3 December 1919; British War Medal and Victory Medal.",
+   "headline": "The Fold3 copy of Henry George Andrews's First World War army service file is now on his profile, with a military service section and the key pages highlighted: attested at Stratford on 7 December 1915 for the Army Service Corps, number 220072; in France from 9 January 1917 to 6 November 1919; Class Z Army Reserve on 3 December 1919; British War Medal and Victory Medal.",
    "findType": "record",
    "source": {
     "text": "Fold3, \"UK, WWI, British Army Service Records, 1914-1920\", file 414348638 (The National Archives, WO 363), 17 images, read 4 December 2026",
@@ -2270,8 +2270,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "Proven: the file names his wife and next of kin Rosina and the 18 April 1915 marriage, agreeing with the certificates. The child's date is 17/9/16 on pages 3 and 4 and 17/7/16 on pages 7 and 8; the birth certificate gives 17 July 1916. Ledger C0929, C0930, C0932.",
-   "image": "images/records/s61/hga-p05-attestation-220072-boxed.jpg",
-   "imageAlt": "Attestation form of Henry George Andrews, number 220072, boxed in red"
+   "image": "images/records/s61/HGA_page_05.jpg",
+   "imageAlt": "Attestation form of Henry George Andrews, number 220072, highlighted"
   },
   {
    "found": "2026-12-04",
@@ -2287,7 +2287,7 @@
     "23-sutton-court-road",
     "40-fisher-street"
    ],
-   "headline": "The Fold3 copies of the Commonwealth War Graves Commission registers for Henry George, Rosina Maud and Sidney George Andrews, all Civilian War Dead who died on 19 April 1941 at 23 Sutton Court Road, Plaistow, are now shown boxed on their profiles. Henry's entry names his father as \"Herbert Andrews, of 40 Fisher Street, Canning Town\", now cited on Herbert's residence there.",
+   "headline": "The Fold3 copies of the Commonwealth War Graves Commission registers for Henry George, Rosina Maud and Sidney George Andrews, all Civilian War Dead who died on 19 April 1941 at 23 Sutton Court Road, Plaistow, are now shown highlighted on their profiles. Henry's entry names his father as \"Herbert Andrews, of 40 Fisher Street, Canning Town\", now cited on Herbert's residence there.",
    "findType": "record",
    "source": {
     "text": "Fold3, UK, WWI & WWII, Commonwealth War Graves Commission Death Registers, records 746927422, 746927530 and 746927538, read 4 December 2026",
@@ -2295,8 +2295,8 @@
    },
    "confidence": "confirmed",
    "changeNote": "Confirms what the site already said about the 1941 deaths. The register gives Rosina's birth year as 1882; her birth certificate gives 14 November 1881, which is kept. Ledger C0933, C0935, C0936.",
-   "image": "images/records/s61/cwgc-henry-george-andrews-boxed.jpg",
-   "imageAlt": "Fold3 index record for Andrews, Henry George, Civilian War Dead, boxed in red"
+   "image": "images/records/s61/cwgc-henry-george-andrews.png",
+   "imageAlt": "Fold3 index record for Andrews, Henry George, Civilian War Dead, highlighted"
   }
  ]
 }

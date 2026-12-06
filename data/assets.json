@@ -1,0 +1,404 @@
+{
+  "assets": [
+    {
+      "id": "images-records-1916-03-balmoral-castle-edward-departure",
+      "file": "images/records/1916-03-balmoral-castle-edward-departure.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "crop of the one passenger line cited"
+    },
+    {
+      "id": "images-records-1923-10-armadale-castle-edward-arrival",
+      "file": "images/records/1923-10-armadale-castle-edward-arrival.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "crop of the one passenger line cited"
+    },
+    {
+      "id": "images-records-1923-12-arundel-castle-edward-departure",
+      "file": "images/records/1923-12-arundel-castle-edward-departure.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "crop of the one passenger line cited"
+    },
+    {
+      "id": "images-records-1916-llanstephan-castle-fitzmaurice-rows",
+      "file": "images/records/1916-llanstephan-castle-fitzmaurice-rows.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "crop of the family's four passenger lines, nothing else on it"
+    },
+    {
+      "id": "images-records-1925-saxon-edith-fitzmaurice-arrival",
+      "file": "images/records/1925-saxon-edith-fitzmaurice-arrival.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "crop of the one passenger line cited"
+    },
+    {
+      "id": "images-records-1925-02-baron-fitzmaurice-departure-liverpool-montrose-7-north-la",
+      "file": "images/records/1925-02-baron-fitzmaurice-departure-liverpool-montrose-7-north-lane-clapham.jpg",
+      "highlights": [
+        {
+          "id": "h1",
+          "label": "Ticket 72742, the first line",
+          "region": {
+            "type": "rect",
+            "x": 0.015,
+            "y": 0.5,
+            "w": 0.97,
+            "h": 0.13
+          },
+          "supports": {
+            "personId": "reg-fitzmaurice"
+          },
+          "transcription": "72742 FITZMAURICE BARON 1 7 North Lane. Clapham Common. S.W. Clerk 30 1",
+          "verification": "unchecked",
+          "locatedBy": "stuart",
+          "method": "placed by reading the page: the row is anchored to the printed line or ticket number"
+        }
+      ]
+    },
+    {
+      "id": "images-records-1925-02-baron-reg-fitzmaurice-arrival-saint-john-montrose-line-8",
+      "file": "images/records/1925-02-baron-reg-fitzmaurice-arrival-saint-john-montrose-line-8.jpg",
+      "highlights": [
+        {
+          "id": "h1",
+          "label": "Line 8",
+          "region": {
+            "type": "rect",
+            "x": 0.0,
+            "y": 0.83,
+            "w": 1.0,
+            "h": 0.085
+          },
+          "supports": {
+            "personId": "reg-fitzmaurice"
+          },
+          "transcription": "[...]on Reg; None 20 S London; line 8 Clerk, Farming, Y.M.C.A. St John N.B.",
+          "verification": "unchecked",
+          "locatedBy": "stuart",
+          "method": "placed by reading the page: the row is anchored to the printed line or ticket number"
+        }
+      ]
+    },
+    {
+      "id": "images-records-1925-banon-reg-fitzmaurice-arrival-southampton-marburn",
+      "file": "images/records/1925-banon-reg-fitzmaurice-arrival-southampton-marburn.jpg",
+      "highlights": [
+        {
+          "id": "h1",
+          "label": "Passenger 17",
+          "region": {
+            "type": "rect",
+            "x": 0.0,
+            "y": 0.895,
+            "w": 0.76,
+            "h": 0.05
+          },
+          "supports": {
+            "personId": "reg-fitzmaurice"
+          },
+          "transcription": "17. FITZMAURICE Banon.Reg. 7 North St.Clapham Common,Ldn. Salesman 20",
+          "verification": "unchecked",
+          "locatedBy": "stuart",
+          "method": "placed by reading the page: the row is anchored to the printed line or ticket number"
+        }
+      ]
+    },
+    {
+      "id": "images-records-s60-andrews-memorial-cards-1941-1951",
+      "file": "images/records/s60/andrews-memorial-cards-1941-1951.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "memorial cards, the whole of each card is the evidence"
+    },
+    {
+      "id": "images-records-s60-herbert-william-andrews-birth-1916",
+      "file": "images/records/s60/herbert-william-andrews-birth-1916.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate"
+    },
+    {
+      "id": "images-records-s60-sidney-george-andrews-birth-1923",
+      "file": "images/records/s60/sidney-george-andrews-birth-1923.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate"
+    },
+    {
+      "id": "images-records-s60-henry-george-andrews-birth-1889",
+      "file": "images/records/s60/henry-george-andrews-birth-1889.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate"
+    },
+    {
+      "id": "images-records-s60-ronald-andrews-birth-1921",
+      "file": "images/records/s60/ronald-andrews-birth-1921.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate"
+    },
+    {
+      "id": "images-records-s60-marriage-1915-scan-c",
+      "file": "images/records/s60/marriage-1915-scan-c.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate, a second scan of its lower half"
+    },
+    {
+      "id": "images-records-s60-marriage-1915-scan-b",
+      "file": "images/records/s60/marriage-1915-scan-b.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate, the church copy"
+    },
+    {
+      "id": "images-records-s61-hga-page-01",
+      "file": "images/records/s61/HGA_page_01.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "one soldier's attestation form, a further copy; the whole form is about him"
+    },
+    {
+      "id": "images-records-s61-hga-page-02",
+      "file": "images/records/s61/HGA_page_02.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "one soldier's attestation form, a further copy; the whole form is about him"
+    },
+    {
+      "id": "images-records-s61-hga-page-04",
+      "file": "images/records/s61/HGA_page_04.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "one soldier's descriptive report, a further copy; the whole form is about him"
+    },
+    {
+      "id": "images-records-s61-hga-page-06",
+      "file": "images/records/s61/HGA_page_06.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "one soldier's attestation form, a further copy; the whole form is about him"
+    },
+    {
+      "id": "images-records-s61-hga-page-08",
+      "file": "images/records/s61/HGA_page_08.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "one soldier's descriptive report, a further copy; the whole form is about him"
+    },
+    {
+      "id": "images-records-s61-hga-page-09",
+      "file": "images/records/s61/HGA_page_09.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "one soldier's clothing statement, the whole form is about him"
+    },
+    {
+      "id": "images-records-s61-hga-page-10",
+      "file": "images/records/s61/HGA_page_10.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "one soldier's form, the whole page is relevant"
+    },
+    {
+      "id": "images-records-s61-hga-page-11",
+      "file": "images/records/s61/HGA_page_11.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "filing note of a few words, the whole page is relevant"
+    },
+    {
+      "id": "images-records-s61-hga-page-12",
+      "file": "images/records/s61/HGA_page_12.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "one soldier's statement of services, a further copy; the whole form is about him"
+    },
+    {
+      "id": "images-records-s61-hga-page-13",
+      "file": "images/records/s61/HGA_page_13.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "one soldier's statement of services, a further copy; the whole form is about him"
+    },
+    {
+      "id": "images-records-s61-hga-page-16",
+      "file": "images/records/s61/HGA_page_16.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "one soldier's statement of services, a further copy; the whole form is about him"
+    },
+    {
+      "id": "images-records-s61-hga-page-17",
+      "file": "images/records/s61/HGA_page_17.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "cover of the file, no entry to mark"
+    },
+    {
+      "id": "images-records-s60-herbert-william-andrews-death-2009",
+      "file": "images/records/s60/herbert-william-andrews-death-2009.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-s60-christina-margaret-andrews-death-2008",
+      "file": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-s60-may-florence-cousins-death-1971",
+      "file": "images/records/s60/may-florence-cousins-death-1971.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate"
+    },
+    {
+      "id": "photos-ruby-wedding-invitation-and-photos",
+      "file": "photos/ruby-wedding-invitation-and-photos.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "family paper: an invitation and two prints, the whole picture is relevant"
+    },
+    {
+      "id": "photos-korea-news-clipping",
+      "file": "photos/korea-news-clipping.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "newspaper clipping of one article, the whole clipping is the evidence"
+    },
+    {
+      "id": "photos-orkney-marries-clipping",
+      "file": "photos/orkney-marries-clipping.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "newspaper clipping of one article, the whole clipping is the evidence"
+    },
+    {
+      "id": "images-records-s60-lucy-stacey-birth-1865",
+      "file": "images/records/s60/lucy-stacey-birth-1865.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate"
+    },
+    {
+      "id": "images-records-s60-herbert-andrews-lucy-stacey-marriage-1888",
+      "file": "images/records/s60/herbert-andrews-lucy-stacey-marriage-1888.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate"
+    },
+    {
+      "id": "images-records-s60-lucy-andrews-memorial-card-1932",
+      "file": "images/records/s60/lucy-andrews-memorial-card-1932.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "memorial card, the whole card is the evidence"
+    },
+    {
+      "id": "images-records-s60-may-florence-cousins-birth-1886",
+      "file": "images/records/s60/may-florence-cousins-birth-1886.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate"
+    },
+    {
+      "id": "images-records-s60-amelia-annie-cousins-birth-1877",
+      "file": "images/records/s60/amelia-annie-cousins-birth-1877.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry certificate"
+    },
+    {
+      "id": "images-records-notebook-1871-robert-w-fitzmaurice-household-coleshill-road-littl",
+      "file": "images/records/notebook/1871-robert-w-fitzmaurice-household-coleshill-road-little-bromwich.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-1912-q1-arthur-e-cousins-death-index-west-ham-4a-136-freebmd",
+      "file": "images/records/1912-q1-arthur-e-cousins-death-index-west-ham-4a-136-freebmd.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "extract of the index showing the one entry cited"
+    },
+    {
+      "id": "images-records-1861-turner-falcke-household-battersea-elm-terrace",
+      "file": "images/records/1861-turner-falcke-household-battersea-elm-terrace.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "crop of the household's rows, with one neighbouring line above"
+    },
+    {
+      "id": "images-records-1925-10-30-marriage-edward-robert-fitzmaurice-eileen-alice-yallop",
+      "file": "images/records/1925-10-30-marriage-edward-robert-fitzmaurice-eileen-alice-yallop-st-georges-cathedral-cape-town.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "single entry register form"
+    },
+    {
+      "id": "images-records-1926-07-25-baptism-edward-scott-fitzmaurice-woodstock-entry-1565-",
+      "file": "images/records/1926-07-25-baptism-edward-scott-fitzmaurice-woodstock-entry-1565-row.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "crop of the one register entry cited"
+    },
+    {
+      "id": "images-records-1981-edward-robert-fitzmaurice-western-cape-deceased-estate-index",
+      "file": "images/records/1981-edward-robert-fitzmaurice-western-cape-deceased-estate-index.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "index record for one person, the whole record is relevant"
+    },
+    {
+      "id": "images-records-notebook-1833-marriage-robert-thomas-fitzmaurice-georgiana-elizab",
+      "file": "images/records/notebook/1833-marriage-robert-thomas-fitzmaurice-georgiana-elizabeth-evans-lambeth-entry106.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1851-john-r-and-robert-w-fitzmaurice-lodgers-4-william-s",
+      "file": "images/records/notebook/1851-john-r-and-robert-w-fitzmaurice-lodgers-4-william-street-birmingham.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1861-john-richd-fitzmaurice-and-anne-edgbaston-schedule2",
+      "file": "images/records/notebook/1861-john-richd-fitzmaurice-and-anne-edgbaston-schedule265.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1871-john-r-fitzmaurice-household-367-pershore-road-edgb",
+      "file": "images/records/notebook/1871-john-r-fitzmaurice-household-367-pershore-road-edgbaston.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1841-john-fitzmaurice-clerk-chiswick-lead",
+      "file": "images/records/notebook/1841-john-fitzmaurice-clerk-chiswick-lead.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1844-burial-john-fitzmaurice-infant-st-martin-ruled-out",
+      "file": "images/records/notebook/1844-burial-john-fitzmaurice-infant-st-martin-ruled-out.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1840-q3-marriage-index-st-martin-1-152-whole-page-freebm",
+      "file": "images/records/notebook/1840-q3-marriage-index-st-martin-1-152-whole-page-freebmd.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1827-royal-kalendar-p217-ordnance-junior-clerks-john-and",
+      "file": "images/records/notebook/1827-royal-kalendar-p217-ordnance-junior-clerks-john-and-robert-j-fitzmaurice.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1841-royal-kalendar-p212-ordnance-surveyor-general-john-",
+      "file": "images/records/notebook/1841-royal-kalendar-p212-ordnance-surveyor-general-john-fitzmaurice.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1830-watsons-almanack-p109-ordnance-civil-branch-dublin",
+      "file": "images/records/notebook/1830-watsons-almanack-p109-ordnance-civil-branch-dublin.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1832-watsons-almanack-p110-ordnance-civil-branch-dublin",
+      "file": "images/records/notebook/1832-watsons-almanack-p110-ordnance-civil-branch-dublin.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1904-08-21-baptism-baron-reginald-fitzmaurice-ascension-",
+      "file": "images/records/notebook/1904-08-21-baptism-baron-reginald-fitzmaurice-ascension-balham-hill-entry604-full-page.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1840-12-15-burial-john-fitzmaurice-st-giles-in-the-field",
+      "file": "images/records/notebook/1840-12-15-burial-john-fitzmaurice-st-giles-in-the-fields-entry1098-full-page.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-1879-kelly-birmingham-p592-stone-merchants-jones-and-fit",
+      "file": "images/records/notebook/1879-kelly-birmingham-p592-stone-merchants-jones-and-fitzmaurice-full-page.jpg",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-probate-andrews-ronald-2009",
+      "file": "images/records/notebook/probate-andrews-ronald-2009.png",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-freebmd-birth-laurence-r-cullingford-1922q1-hammersmith",
+      "file": "images/records/notebook/freebmd-birth-laurence-r-cullingford-1922q1-hammersmith.png",
+      "bakedHighlight": true
+    },
+    {
+      "id": "images-records-notebook-freebmd-death-george-andrews-1892q1-watford-3a-472",
+      "file": "images/records/notebook/freebmd-death-george-andrews-1892q1-watford-3a-472.png",
+      "bakedHighlight": true
+    }
+  ]
+}

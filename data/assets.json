@@ -2227,6 +2227,18 @@
    "highlightNote": "Negative evidence: the Dublin Ordnance Civil Branch lists on this page name no Fitzmaurice, so there is no entry to box. The whole page is the evidence."
   },
   {
+   "id": "photos-korea-news-clipping",
+   "file": "photos/korea-news-clipping.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A newspaper clipping of one article. The whole clipping is the evidence."
+  },
+  {
+   "id": "photos-orkney-marries-clipping",
+   "file": "photos/orkney-marries-clipping.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A newspaper clipping of one article. The whole clipping is the evidence."
+  },
+  {
    "id": "images-records-notebook-1871-robert-w-fitzmaurice-household-coleshill-road-littl",
    "file": "images/records/notebook/1871-robert-w-fitzmaurice-household-coleshill-road-little-bromwich.jpg",
    "bakedHighlight": true

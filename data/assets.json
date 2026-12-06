@@ -1,404 +1,2337 @@
 {
-  "assets": [
+ "$comment": "Record highlights for the document pictures. Regions are fractions (x, y, w, h) of the clean file, measured from the top left. Only verified regions are drawn.",
+ "assets": [
+  {
+   "id": "images-records-1925-02-baron-fitzmaurice-departure-liverpool-montrose-7-north-la",
+   "file": "images/records/1925-02-baron-fitzmaurice-departure-liverpool-montrose-7-north-lane-clapham.jpg",
+   "highlights": [
     {
-      "id": "images-records-1916-03-balmoral-castle-edward-departure",
-      "file": "images/records/1916-03-balmoral-castle-edward-departure.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "crop of the one passenger line cited"
-    },
-    {
-      "id": "images-records-1923-10-armadale-castle-edward-arrival",
-      "file": "images/records/1923-10-armadale-castle-edward-arrival.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "crop of the one passenger line cited"
-    },
-    {
-      "id": "images-records-1923-12-arundel-castle-edward-departure",
-      "file": "images/records/1923-12-arundel-castle-edward-departure.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "crop of the one passenger line cited"
-    },
-    {
-      "id": "images-records-1916-llanstephan-castle-fitzmaurice-rows",
-      "file": "images/records/1916-llanstephan-castle-fitzmaurice-rows.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "crop of the family's four passenger lines, nothing else on it"
-    },
-    {
-      "id": "images-records-1925-saxon-edith-fitzmaurice-arrival",
-      "file": "images/records/1925-saxon-edith-fitzmaurice-arrival.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "crop of the one passenger line cited"
-    },
-    {
-      "id": "images-records-1925-02-baron-fitzmaurice-departure-liverpool-montrose-7-north-la",
-      "file": "images/records/1925-02-baron-fitzmaurice-departure-liverpool-montrose-7-north-lane-clapham.jpg",
-      "highlights": [
-        {
-          "id": "h1",
-          "label": "Ticket 72742, the first line",
-          "region": {
-            "type": "rect",
-            "x": 0.015,
-            "y": 0.5,
-            "w": 0.97,
-            "h": 0.13
-          },
-          "supports": {
-            "personId": "reg-fitzmaurice"
-          },
-          "transcription": "72742 FITZMAURICE BARON 1 7 North Lane. Clapham Common. S.W. Clerk 30 1",
-          "verification": "unchecked",
-          "locatedBy": "stuart",
-          "method": "placed by reading the page: the row is anchored to the printed line or ticket number"
-        }
-      ]
-    },
-    {
-      "id": "images-records-1925-02-baron-reg-fitzmaurice-arrival-saint-john-montrose-line-8",
-      "file": "images/records/1925-02-baron-reg-fitzmaurice-arrival-saint-john-montrose-line-8.jpg",
-      "highlights": [
-        {
-          "id": "h1",
-          "label": "Line 8",
-          "region": {
-            "type": "rect",
-            "x": 0.0,
-            "y": 0.83,
-            "w": 1.0,
-            "h": 0.085
-          },
-          "supports": {
-            "personId": "reg-fitzmaurice"
-          },
-          "transcription": "[...]on Reg; None 20 S London; line 8 Clerk, Farming, Y.M.C.A. St John N.B.",
-          "verification": "unchecked",
-          "locatedBy": "stuart",
-          "method": "placed by reading the page: the row is anchored to the printed line or ticket number"
-        }
-      ]
-    },
-    {
-      "id": "images-records-1925-banon-reg-fitzmaurice-arrival-southampton-marburn",
-      "file": "images/records/1925-banon-reg-fitzmaurice-arrival-southampton-marburn.jpg",
-      "highlights": [
-        {
-          "id": "h1",
-          "label": "Passenger 17",
-          "region": {
-            "type": "rect",
-            "x": 0.0,
-            "y": 0.895,
-            "w": 0.76,
-            "h": 0.05
-          },
-          "supports": {
-            "personId": "reg-fitzmaurice"
-          },
-          "transcription": "17. FITZMAURICE Banon.Reg. 7 North St.Clapham Common,Ldn. Salesman 20",
-          "verification": "unchecked",
-          "locatedBy": "stuart",
-          "method": "placed by reading the page: the row is anchored to the printed line or ticket number"
-        }
-      ]
-    },
-    {
-      "id": "images-records-s60-andrews-memorial-cards-1941-1951",
-      "file": "images/records/s60/andrews-memorial-cards-1941-1951.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "memorial cards, the whole of each card is the evidence"
-    },
-    {
-      "id": "images-records-s60-herbert-william-andrews-birth-1916",
-      "file": "images/records/s60/herbert-william-andrews-birth-1916.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate"
-    },
-    {
-      "id": "images-records-s60-sidney-george-andrews-birth-1923",
-      "file": "images/records/s60/sidney-george-andrews-birth-1923.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate"
-    },
-    {
-      "id": "images-records-s60-henry-george-andrews-birth-1889",
-      "file": "images/records/s60/henry-george-andrews-birth-1889.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate"
-    },
-    {
-      "id": "images-records-s60-ronald-andrews-birth-1921",
-      "file": "images/records/s60/ronald-andrews-birth-1921.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate"
-    },
-    {
-      "id": "images-records-s60-marriage-1915-scan-c",
-      "file": "images/records/s60/marriage-1915-scan-c.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate, a second scan of its lower half"
-    },
-    {
-      "id": "images-records-s60-marriage-1915-scan-b",
-      "file": "images/records/s60/marriage-1915-scan-b.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate, the church copy"
-    },
-    {
-      "id": "images-records-s61-hga-page-01",
-      "file": "images/records/s61/HGA_page_01.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "one soldier's attestation form, a further copy; the whole form is about him"
-    },
-    {
-      "id": "images-records-s61-hga-page-02",
-      "file": "images/records/s61/HGA_page_02.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "one soldier's attestation form, a further copy; the whole form is about him"
-    },
-    {
-      "id": "images-records-s61-hga-page-04",
-      "file": "images/records/s61/HGA_page_04.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "one soldier's descriptive report, a further copy; the whole form is about him"
-    },
-    {
-      "id": "images-records-s61-hga-page-06",
-      "file": "images/records/s61/HGA_page_06.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "one soldier's attestation form, a further copy; the whole form is about him"
-    },
-    {
-      "id": "images-records-s61-hga-page-08",
-      "file": "images/records/s61/HGA_page_08.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "one soldier's descriptive report, a further copy; the whole form is about him"
-    },
-    {
-      "id": "images-records-s61-hga-page-09",
-      "file": "images/records/s61/HGA_page_09.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "one soldier's clothing statement, the whole form is about him"
-    },
-    {
-      "id": "images-records-s61-hga-page-10",
-      "file": "images/records/s61/HGA_page_10.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "one soldier's form, the whole page is relevant"
-    },
-    {
-      "id": "images-records-s61-hga-page-11",
-      "file": "images/records/s61/HGA_page_11.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "filing note of a few words, the whole page is relevant"
-    },
-    {
-      "id": "images-records-s61-hga-page-12",
-      "file": "images/records/s61/HGA_page_12.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "one soldier's statement of services, a further copy; the whole form is about him"
-    },
-    {
-      "id": "images-records-s61-hga-page-13",
-      "file": "images/records/s61/HGA_page_13.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "one soldier's statement of services, a further copy; the whole form is about him"
-    },
-    {
-      "id": "images-records-s61-hga-page-16",
-      "file": "images/records/s61/HGA_page_16.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "one soldier's statement of services, a further copy; the whole form is about him"
-    },
-    {
-      "id": "images-records-s61-hga-page-17",
-      "file": "images/records/s61/HGA_page_17.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "cover of the file, no entry to mark"
-    },
-    {
-      "id": "images-records-s60-herbert-william-andrews-death-2009",
-      "file": "images/records/s60/herbert-william-andrews-death-2009.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-s60-christina-margaret-andrews-death-2008",
-      "file": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-s60-may-florence-cousins-death-1971",
-      "file": "images/records/s60/may-florence-cousins-death-1971.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate"
-    },
-    {
-      "id": "photos-ruby-wedding-invitation-and-photos",
-      "file": "photos/ruby-wedding-invitation-and-photos.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "family paper: an invitation and two prints, the whole picture is relevant"
-    },
-    {
-      "id": "photos-korea-news-clipping",
-      "file": "photos/korea-news-clipping.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "newspaper clipping of one article, the whole clipping is the evidence"
-    },
-    {
-      "id": "photos-orkney-marries-clipping",
-      "file": "photos/orkney-marries-clipping.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "newspaper clipping of one article, the whole clipping is the evidence"
-    },
-    {
-      "id": "images-records-s60-lucy-stacey-birth-1865",
-      "file": "images/records/s60/lucy-stacey-birth-1865.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate"
-    },
-    {
-      "id": "images-records-s60-herbert-andrews-lucy-stacey-marriage-1888",
-      "file": "images/records/s60/herbert-andrews-lucy-stacey-marriage-1888.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate"
-    },
-    {
-      "id": "images-records-s60-lucy-andrews-memorial-card-1932",
-      "file": "images/records/s60/lucy-andrews-memorial-card-1932.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "memorial card, the whole card is the evidence"
-    },
-    {
-      "id": "images-records-s60-may-florence-cousins-birth-1886",
-      "file": "images/records/s60/may-florence-cousins-birth-1886.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate"
-    },
-    {
-      "id": "images-records-s60-amelia-annie-cousins-birth-1877",
-      "file": "images/records/s60/amelia-annie-cousins-birth-1877.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry certificate"
-    },
-    {
-      "id": "images-records-notebook-1871-robert-w-fitzmaurice-household-coleshill-road-littl",
-      "file": "images/records/notebook/1871-robert-w-fitzmaurice-household-coleshill-road-little-bromwich.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-1912-q1-arthur-e-cousins-death-index-west-ham-4a-136-freebmd",
-      "file": "images/records/1912-q1-arthur-e-cousins-death-index-west-ham-4a-136-freebmd.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "extract of the index showing the one entry cited"
-    },
-    {
-      "id": "images-records-1861-turner-falcke-household-battersea-elm-terrace",
-      "file": "images/records/1861-turner-falcke-household-battersea-elm-terrace.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "crop of the household's rows, with one neighbouring line above"
-    },
-    {
-      "id": "images-records-1925-10-30-marriage-edward-robert-fitzmaurice-eileen-alice-yallop",
-      "file": "images/records/1925-10-30-marriage-edward-robert-fitzmaurice-eileen-alice-yallop-st-georges-cathedral-cape-town.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "single entry register form"
-    },
-    {
-      "id": "images-records-1926-07-25-baptism-edward-scott-fitzmaurice-woodstock-entry-1565-",
-      "file": "images/records/1926-07-25-baptism-edward-scott-fitzmaurice-woodstock-entry-1565-row.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "crop of the one register entry cited"
-    },
-    {
-      "id": "images-records-1981-edward-robert-fitzmaurice-western-cape-deceased-estate-index",
-      "file": "images/records/1981-edward-robert-fitzmaurice-western-cape-deceased-estate-index.jpg",
-      "highlightsNeeded": false,
-      "highlightNote": "index record for one person, the whole record is relevant"
-    },
-    {
-      "id": "images-records-notebook-1833-marriage-robert-thomas-fitzmaurice-georgiana-elizab",
-      "file": "images/records/notebook/1833-marriage-robert-thomas-fitzmaurice-georgiana-elizabeth-evans-lambeth-entry106.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1851-john-r-and-robert-w-fitzmaurice-lodgers-4-william-s",
-      "file": "images/records/notebook/1851-john-r-and-robert-w-fitzmaurice-lodgers-4-william-street-birmingham.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1861-john-richd-fitzmaurice-and-anne-edgbaston-schedule2",
-      "file": "images/records/notebook/1861-john-richd-fitzmaurice-and-anne-edgbaston-schedule265.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1871-john-r-fitzmaurice-household-367-pershore-road-edgb",
-      "file": "images/records/notebook/1871-john-r-fitzmaurice-household-367-pershore-road-edgbaston.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1841-john-fitzmaurice-clerk-chiswick-lead",
-      "file": "images/records/notebook/1841-john-fitzmaurice-clerk-chiswick-lead.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1844-burial-john-fitzmaurice-infant-st-martin-ruled-out",
-      "file": "images/records/notebook/1844-burial-john-fitzmaurice-infant-st-martin-ruled-out.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1840-q3-marriage-index-st-martin-1-152-whole-page-freebm",
-      "file": "images/records/notebook/1840-q3-marriage-index-st-martin-1-152-whole-page-freebmd.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1827-royal-kalendar-p217-ordnance-junior-clerks-john-and",
-      "file": "images/records/notebook/1827-royal-kalendar-p217-ordnance-junior-clerks-john-and-robert-j-fitzmaurice.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1841-royal-kalendar-p212-ordnance-surveyor-general-john-",
-      "file": "images/records/notebook/1841-royal-kalendar-p212-ordnance-surveyor-general-john-fitzmaurice.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1830-watsons-almanack-p109-ordnance-civil-branch-dublin",
-      "file": "images/records/notebook/1830-watsons-almanack-p109-ordnance-civil-branch-dublin.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1832-watsons-almanack-p110-ordnance-civil-branch-dublin",
-      "file": "images/records/notebook/1832-watsons-almanack-p110-ordnance-civil-branch-dublin.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1904-08-21-baptism-baron-reginald-fitzmaurice-ascension-",
-      "file": "images/records/notebook/1904-08-21-baptism-baron-reginald-fitzmaurice-ascension-balham-hill-entry604-full-page.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1840-12-15-burial-john-fitzmaurice-st-giles-in-the-field",
-      "file": "images/records/notebook/1840-12-15-burial-john-fitzmaurice-st-giles-in-the-fields-entry1098-full-page.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-1879-kelly-birmingham-p592-stone-merchants-jones-and-fit",
-      "file": "images/records/notebook/1879-kelly-birmingham-p592-stone-merchants-jones-and-fitzmaurice-full-page.jpg",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-probate-andrews-ronald-2009",
-      "file": "images/records/notebook/probate-andrews-ronald-2009.png",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-freebmd-birth-laurence-r-cullingford-1922q1-hammersmith",
-      "file": "images/records/notebook/freebmd-birth-laurence-r-cullingford-1922q1-hammersmith.png",
-      "bakedHighlight": true
-    },
-    {
-      "id": "images-records-notebook-freebmd-death-george-andrews-1892q1-watford-3a-472",
-      "file": "images/records/notebook/freebmd-death-george-andrews-1892q1-watford-3a-472.png",
-      "bakedHighlight": true
+     "id": "r1",
+     "label": "Baron Fitzmaurice, 7 North Lane, Clapham Common, clerk, 30",
+     "region": {
+      "type": "rect",
+      "x": 0.045,
+      "y": 0.49,
+      "w": 0.665,
+      "h": 0.13
+     },
+     "supports": {
+      "personId": "reg-fitzmaurice"
+     },
+     "transcription": "72742 FITZMAURICE BARON 7 North Lane Clapham Common SW Clerk 30",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
     }
-  ]
+   ]
+  },
+  {
+   "id": "images-records-1925-02-baron-reg-fitzmaurice-arrival-saint-john-montrose-line-8",
+   "file": "images/records/1925-02-baron-reg-fitzmaurice-arrival-saint-john-montrose-line-8.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Line 8, clerk, aged 20, born London, to Y.M.C.A., St John",
+     "region": {
+      "type": "rect",
+      "x": 0.0,
+      "y": 0.745,
+      "w": 0.995,
+      "h": 0.09
+     },
+     "supports": {
+      "personId": "reg-fitzmaurice"
+     },
+     "transcription": "None 20 London Clerk Farming Y.M.C.A. St John N.B.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1925-banon-reg-fitzmaurice-arrival-southampton-marburn",
+   "file": "images/records/1925-banon-reg-fitzmaurice-arrival-southampton-marburn.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Line 17, Fitzmaurice Banon Reg, 7 North St Clapham Common, salesman",
+     "region": {
+      "type": "rect",
+      "x": 0.1,
+      "y": 0.885,
+      "w": 0.56,
+      "h": 0.095
+     },
+     "supports": {
+      "personId": "reg-fitzmaurice"
+     },
+     "transcription": "17. FITZMAURICE Banon.Reg. 7 North St Clapham Common Ldn Salesman",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-andrews-memorial-cards-1941-1951",
+   "file": "images/records/s60/andrews-memorial-cards-1941-1951.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Herbert Andrews, entered into rest 1 January 1951, aged 84",
+     "region": {
+      "type": "rect",
+      "x": 0.57,
+      "y": 0.12,
+      "w": 0.36,
+      "h": 0.17
+     },
+     "supports": {
+      "personId": "herbert-andrews-sr"
+     },
+     "transcription": "HERBERT ANDREWS who entered into rest 1st January, 1951 AGED 84 YEARS",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Herbert's card: East London Cemetery, grave 45187, section 12",
+     "region": {
+      "type": "rect",
+      "x": 0.545,
+      "y": 0.33,
+      "w": 0.41,
+      "h": 0.05
+     },
+     "supports": {
+      "personId": "herbert-andrews-sr"
+     },
+     "transcription": "Interred in East London Cemetery Grave No. 45187 Section 12",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Henry George Andrews, aged 52",
+     "region": {
+      "type": "rect",
+      "x": 0.565,
+      "y": 0.612,
+      "w": 0.34,
+      "h": 0.065
+     },
+     "supports": {
+      "personId": "mr-hg-andrews"
+     },
+     "transcription": "HENRY GEORGE ANDREWS Aged 52 Years",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r4",
+     "label": "Rosina Maud Andrews, aged 59",
+     "region": {
+      "type": "rect",
+      "x": 0.575,
+      "y": 0.678,
+      "w": 0.325,
+      "h": 0.068
+     },
+     "supports": {
+      "personId": "mrs-hg-andrews"
+     },
+     "transcription": "ROSINA MAUD ANDREWS Aged 59 Years",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r5",
+     "label": "Sidney George Andrews, aged 18",
+     "region": {
+      "type": "rect",
+      "x": 0.56,
+      "y": 0.742,
+      "w": 0.35,
+      "h": 0.07
+     },
+     "supports": {
+      "personId": "sidney-andrews"
+     },
+     "transcription": "SIDNEY GEORGE ANDREWS Aged 18 Years",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r6",
+     "label": "Who passed away 20 April 1941, interred East London Cemetery, private grave 45187",
+     "region": {
+      "type": "rect",
+      "x": 0.595,
+      "y": 0.81,
+      "w": 0.3,
+      "h": 0.13
+     },
+     "supports": {
+      "personId": "mr-hg-andrews"
+     },
+     "transcription": "Who passed away, 20th April 1941. Interred at East London Cemetery. Private Grave No. 45187 Square 12",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-herbert-william-andrews-birth-1916",
+   "file": "images/records/s60/herbert-william-andrews-birth-1916.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Birth entry 254, Herbert William, 17 July 1916",
+     "region": {
+      "type": "rect",
+      "x": 0.045,
+      "y": 0.505,
+      "w": 0.85,
+      "h": 0.165
+     },
+     "supports": {
+      "personId": "herbert-andrews"
+     },
+     "transcription": "Seventeenth July 1916, 23 Sutton Court Road. Herbert William. Boy. Henry George Andrews. Rosina Maud Andrews formerly Cousins. Dock Clerk",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-sidney-george-andrews-birth-1923",
+   "file": "images/records/s60/sidney-george-andrews-birth-1923.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Birth entry 398, Sidney George, 6 March 1923",
+     "region": {
+      "type": "rect",
+      "x": 0.05,
+      "y": 0.51,
+      "w": 0.85,
+      "h": 0.16
+     },
+     "supports": {
+      "personId": "sidney-andrews"
+     },
+     "transcription": "Sixth March 1923, 23 Sutton Court Road. Sidney George. Boy. Henry George Andrews. Rosina Maud Andrews formerly Cousins. Dock Clerk",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-henry-george-andrews-birth-1889",
+   "file": "images/records/s60/henry-george-andrews-birth-1889.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Birth entry 380, Henry George, 8 April 1889",
+     "region": {
+      "type": "rect",
+      "x": 0.045,
+      "y": 0.503,
+      "w": 0.845,
+      "h": 0.165
+     },
+     "supports": {
+      "personId": "mr-hg-andrews"
+     },
+     "transcription": "Eighth April 1889, 17 Albert Street, St Albans. Henry George. Boy. Herbert Andrews. Lucy Andrews formerly Stacey. Baker",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-ronald-andrews-birth-1921",
+   "file": "images/records/s60/ronald-andrews-birth-1921.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Birth entry 491, Ronald, 5 August 1921",
+     "region": {
+      "type": "rect",
+      "x": 0.06,
+      "y": 0.58,
+      "w": 0.87,
+      "h": 0.155
+     },
+     "supports": {
+      "personId": "ronald-andrews"
+     },
+     "transcription": "Fifth August 1921, 23 Sutton Court Road. Ronald. Boy. Henry George Andrews. Rosina Maud Andrews formerly Cousins. Dock Labourer",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-lucy-stacey-birth-1865",
+   "file": "images/records/s60/lucy-stacey-birth-1865.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Birth entry 338, Lucy Stacey, 27 March 1865",
+     "region": {
+      "type": "rect",
+      "x": 0.045,
+      "y": 0.503,
+      "w": 0.86,
+      "h": 0.16
+     },
+     "supports": {
+      "personId": "lucy-andrews"
+     },
+     "transcription": "Twenty seventh March 1865, Gammons Farm, Watford. Lucy. Girl. Henry Stacey. Mary Stacey formerly Walter. Farm Labourer",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-may-florence-cousins-birth-1886",
+   "file": "images/records/s60/may-florence-cousins-birth-1886.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Birth entry 173, May Florence, 7 May 1886",
+     "region": {
+      "type": "rect",
+      "x": 0.05,
+      "y": 0.507,
+      "w": 0.865,
+      "h": 0.155
+     },
+     "supports": {
+      "personId": "may-florence-cousins"
+     },
+     "transcription": "Seventh May 1886, 23 Wightman Street, Plaistow. May Florence. Girl. William Cousins. Annie Cousins formerly Gall. Dock Contractor",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-amelia-annie-cousins-birth-1877",
+   "file": "images/records/s60/amelia-annie-cousins-birth-1877.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Birth entry 250, Amelia Annie, 3 July 1877",
+     "region": {
+      "type": "rect",
+      "x": 0.045,
+      "y": 0.507,
+      "w": 0.865,
+      "h": 0.155
+     },
+     "supports": {
+      "personId": "amelia-ann-cousins"
+     },
+     "transcription": "Third July 1877, 10 Culloden Street. Amelia Annie. Girl. William Cousins. Anne Cousins formerly Gall. Wharf Clerk",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-herbert-andrews-lucy-stacey-marriage-1888",
+   "file": "images/records/s60/herbert-andrews-lucy-stacey-marriage-1888.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Herbert Andrews, 22, bachelor, baker, of St Albans, father George Andrews, labourer",
+     "region": {
+      "type": "rect",
+      "x": 0.035,
+      "y": 0.425,
+      "w": 0.9,
+      "h": 0.052
+     },
+     "supports": {
+      "personId": "herbert-andrews-sr"
+     },
+     "transcription": "17th May 1888. Herbert Andrews 22 Bachelor Baker St Albans George Andrews Labourer",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Lucy Stacey, 23, spinster, of Bushey, father Henry Stacey, labourer",
+     "region": {
+      "type": "rect",
+      "x": 0.17,
+      "y": 0.475,
+      "w": 0.765,
+      "h": 0.05
+     },
+     "supports": {
+      "personId": "lucy-andrews"
+     },
+     "transcription": "Lucy Stacey 23 Spinster Bushey Henry Stacey Labourer",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-may-florence-cousins-death-1971",
+   "file": "images/records/s60/may-florence-cousins-death-1971.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Date and place of death, name: 27 September 1971, Ashford Hospital, May Florence Cousins",
+     "region": {
+      "type": "rect",
+      "x": 0.17,
+      "y": 0.195,
+      "w": 0.73,
+      "h": 0.098
+     },
+     "supports": {
+      "personId": "may-florence-cousins"
+     },
+     "transcription": "Twentyseventh September 1971 Ashford Hospital Stanwell. May Florence Cousins",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Born May 1886; hospital ward maid, retired; 205 Highfield, Feltham",
+     "region": {
+      "type": "rect",
+      "x": 0.17,
+      "y": 0.3,
+      "w": 0.73,
+      "h": 0.1
+     },
+     "supports": {
+      "personId": "may-florence-cousins"
+     },
+     "transcription": "May 1886 England. Hospital Ward Maid, Retired. 205 Highfield, Feltham",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Informant: Ronald Andrews, nephew",
+     "region": {
+      "type": "rect",
+      "x": 0.17,
+      "y": 0.418,
+      "w": 0.73,
+      "h": 0.06
+     },
+     "supports": {
+      "personId": "ronald-andrews"
+     },
+     "transcription": "Ronald Andrews. Nephew",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-lucy-andrews-memorial-card-1932",
+   "file": "images/records/s60/lucy-andrews-memorial-card-1932.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Lucy Andrews, died 23 July 1932, aged 67, East London Cemetery, grave 50257",
+     "region": {
+      "type": "rect",
+      "x": 0.55,
+      "y": 0.17,
+      "w": 0.43,
+      "h": 0.72
+     },
+     "supports": {
+      "personId": "lucy-andrews"
+     },
+     "transcription": "In Loving Memory of Lucy Andrews. Who died 23rd July 1932. Aged 67 Years. Interred at East London Cemetery. Grave No. 50257",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1912-q1-arthur-e-cousins-death-index-west-ham-4a-136-freebmd",
+   "file": "images/records/1912-q1-arthur-e-cousins-death-index-west-ham-4a-136-freebmd.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Cousins, Arthur E, 40, W.Ham, volume 4a, page 136",
+     "region": {
+      "type": "rect",
+      "x": 0.01,
+      "y": 0.81,
+      "w": 0.49,
+      "h": 0.15
+     },
+     "supports": {
+      "personId": "arthur-edward-cousins"
+     },
+     "transcription": "Cousins Arthur E 40 W.Ham 4a 136",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1861-turner-falcke-household-battersea-elm-terrace",
+   "file": "images/records/1861-turner-falcke-household-battersea-elm-terrace.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Emily C. Falcke, sister-in-law, in the Turner household",
+     "region": {
+      "type": "rect",
+      "x": 0.245,
+      "y": 0.525,
+      "w": 0.745,
+      "h": 0.15
+     },
+     "supports": {
+      "personId": "emily-falcke"
+     },
+     "transcription": "Emily C. Falcke sister-in-law",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Elizabeth Falcke, visitor",
+     "region": {
+      "type": "rect",
+      "x": 0.245,
+      "y": 0.7,
+      "w": 0.745,
+      "h": 0.145
+     },
+     "supports": {
+      "personId": "elizabeth-falcke-dau"
+     },
+     "transcription": "Elizabeth Falcke visitor",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1925-10-30-marriage-edward-robert-fitzmaurice-eileen-alice-yallop",
+   "file": "images/records/1925-10-30-marriage-edward-robert-fitzmaurice-eileen-alice-yallop-st-georges-cathedral-cape-town.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Edward Robert Fitzmaurice, 24, bachelor, tramway engineer, Three Anchor Bay",
+     "region": {
+      "type": "rect",
+      "x": 0.09,
+      "y": 0.375,
+      "w": 0.84,
+      "h": 0.165
+     },
+     "supports": {
+      "personId": "bob-fitzmaurice"
+     },
+     "transcription": "30th October 1925. Edward Robert Fitzmaurice 24 England Bachelor Tramway Engineer Auleta Three Anchor Bay",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Eileen Alice Yallop, 23, spinster, 7 Bertram Road, Sea Point",
+     "region": {
+      "type": "rect",
+      "x": 0.09,
+      "y": 0.545,
+      "w": 0.84,
+      "h": 0.085
+     },
+     "supports": {
+      "personId": "eileen-alice-yallop"
+     },
+     "transcription": "Eileen Alice Yallop 23 S. Africa Spinster 7 Bertram Rd Sea Point",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1981-edward-robert-fitzmaurice-western-cape-deceased-estate-index",
+   "file": "images/records/1981-edward-robert-fitzmaurice-western-cape-deceased-estate-index.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Edward Robert Fitzmaurice, born 1901 London, death registered 27 May 1981, Cape Town",
+     "region": {
+      "type": "rect",
+      "x": 0.25,
+      "y": 0.01,
+      "w": 0.73,
+      "h": 0.28
+     },
+     "supports": {
+      "personId": "bob-fitzmaurice"
+     },
+     "transcription": "Name Edward Robert Fitzmaurice. Birth Date 1901. Birthplace London. Event Date 27 May 1981. Event Place Cape Town",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-marriage-1915-scan-c",
+   "file": "images/records/s60/marriage-1915-scan-c.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Groom's father: Herbert Andrews, baker",
+     "region": {
+      "type": "rect",
+      "x": 0.23,
+      "y": 0.165,
+      "w": 0.405,
+      "h": 0.095
+     },
+     "supports": {
+      "personId": "herbert-andrews-sr"
+     },
+     "transcription": "Herbert Andrews Baker",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Bride's father: William Cousins, labourer",
+     "region": {
+      "type": "rect",
+      "x": 0.23,
+      "y": 0.272,
+      "w": 0.405,
+      "h": 0.095
+     },
+     "supports": {
+      "personId": "william-cousins"
+     },
+     "transcription": "William Cousins Labourer",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Witnesses: Annie Amelia Mann and Robert Cecil Curd",
+     "region": {
+      "type": "rect",
+      "x": 0.1,
+      "y": 0.49,
+      "w": 0.38,
+      "h": 0.09
+     },
+     "supports": {
+      "personId": "mr-hg-andrews"
+     },
+     "transcription": "Annie Amelia Mann. Robert Cecil Curd",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-marriage-1915-scan-b",
+   "file": "images/records/s60/marriage-1915-scan-b.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Groom's father: Herbert Andrews, baker",
+     "region": {
+      "type": "rect",
+      "x": 0.23,
+      "y": 0.165,
+      "w": 0.405,
+      "h": 0.095
+     },
+     "supports": {
+      "personId": "herbert-andrews-sr"
+     },
+     "transcription": "Herbert Andrews Baker",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Bride's father: William Cousins, labourer",
+     "region": {
+      "type": "rect",
+      "x": 0.23,
+      "y": 0.272,
+      "w": 0.405,
+      "h": 0.095
+     },
+     "supports": {
+      "personId": "william-cousins"
+     },
+     "transcription": "William Cousins Labourer",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Witnesses: Annie Amelia Mann and Robert Cecil Curd",
+     "region": {
+      "type": "rect",
+      "x": 0.1,
+      "y": 0.49,
+      "w": 0.38,
+      "h": 0.09
+     },
+     "supports": {
+      "personId": "mr-hg-andrews"
+     },
+     "transcription": "Annie Amelia Mann. Robert Cecil Curd",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-01",
+   "file": "images/records/s61/HGA_page_01.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Answers 1 to 5: name, address 23 Sutton Court Road, age 26, clerk",
+     "region": {
+      "type": "rect",
+      "x": 0.02,
+      "y": 0.236,
+      "w": 0.93,
+      "h": 0.092
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Henry George Andrews. 23 Sutton Court Road, Plaistow. 26. Clerk",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Magistrate's date, December 1915",
+     "region": {
+      "type": "rect",
+      "x": 0.08,
+      "y": 0.697,
+      "w": 0.62,
+      "h": 0.026
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "day of December 1915",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-02",
+   "file": "images/records/s61/HGA_page_02.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Answers 1 to 5: name, address 23 Sutton Court Road, age 26, clerk",
+     "region": {
+      "type": "rect",
+      "x": 0.02,
+      "y": 0.236,
+      "w": 0.93,
+      "h": 0.092
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Henry George Andrews. 23 Sutton Court Road, Plaistow. 26. Clerk",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Magistrate's date, December 1915",
+     "region": {
+      "type": "rect",
+      "x": 0.08,
+      "y": 0.698,
+      "w": 0.62,
+      "h": 0.026
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "day of December 1915",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-06",
+   "file": "images/records/s61/HGA_page_06.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Number 220072, name Henry George Andrews, Corps ASC",
+     "region": {
+      "type": "rect",
+      "x": 0.04,
+      "y": 0.229,
+      "w": 0.9,
+      "h": 0.028
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "No. 220072 Name Henry George Andrews Corps A.S.C.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Answers 1 to 5: name, address 23 Sutton Court Road, age 26, clerk",
+     "region": {
+      "type": "rect",
+      "x": 0.03,
+      "y": 0.261,
+      "w": 0.95,
+      "h": 0.103
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Henry George Andrews. 23 Sutton Court Road, Plaistow. 26. Clerk",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Magistrate's date, 7th December 1915",
+     "region": {
+      "type": "rect",
+      "x": 0.1,
+      "y": 0.787,
+      "w": 0.68,
+      "h": 0.032
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "this 7th day of Dec 1915",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-04",
+   "file": "images/records/s61/HGA_page_04.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Next of kin: Rosina Maud Andrews, wife, 23 Sutton Court Road",
+     "region": {
+      "type": "rect",
+      "x": 0.08,
+      "y": 0.272,
+      "w": 0.9,
+      "h": 0.06
+     },
+     "supports": {
+      "personId": "mrs-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Rosina Maud Andrews. 23 Sutton Court Road, Plaistow. Relationship Wife",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Marriage: Rosina Maud Cousins, spinster, St Andrews, Plaistow, 18/4/15",
+     "region": {
+      "type": "rect",
+      "x": 0.03,
+      "y": 0.372,
+      "w": 0.93,
+      "h": 0.065
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Rosina Maud Cousins Spinster St Andrews Plaistow 18/4/15",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Child: Herbert William, 17/9/16, West Ham",
+     "region": {
+      "type": "rect",
+      "x": 0.1,
+      "y": 0.484,
+      "w": 0.85,
+      "h": 0.054
+     },
+     "supports": {
+      "personId": "herbert-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Herbert William 17/9/16 West Ham",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-08",
+   "file": "images/records/s61/HGA_page_08.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Next of kin: Rosina Maud Andrews, wife, 23 Sutton Court Rd",
+     "region": {
+      "type": "rect",
+      "x": 0.05,
+      "y": 0.341,
+      "w": 0.9,
+      "h": 0.054
+     },
+     "supports": {
+      "personId": "mrs-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Rosina Maud Andrews. 23 Sutton Court Rd Plaistow. Relationship Wife",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Marriage: Rosina Maud Cousins, spinster, St Andrews, Plaistow, 18/4/15",
+     "region": {
+      "type": "rect",
+      "x": 0.0,
+      "y": 0.425,
+      "w": 0.96,
+      "h": 0.06
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Rosina Maud Cousins Spinster St Andrews Plaistow 18/4/15",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Child: Herbert William, 17/7/16, West Ham",
+     "region": {
+      "type": "rect",
+      "x": 0.1,
+      "y": 0.526,
+      "w": 0.86,
+      "h": 0.05
+     },
+     "supports": {
+      "personId": "herbert-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Herbert William 17/7/16 West Ham",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-09",
+   "file": "images/records/s61/HGA_page_09.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Transfer statement: No. 220072, Pte Andrews H.G., from K Coy ASC, clothed 13-11-1916",
+     "region": {
+      "type": "rect",
+      "x": 0.05,
+      "y": 0.12,
+      "w": 0.9,
+      "h": 0.172
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "No. 220072 Pte. Andrews H.G. proceeding from K Coy A.S.C. Date Clothed 13-11-1916",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-10",
+   "file": "images/records/s61/HGA_page_10.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Request for discharge documents: R.A.S.C., T4/220072, Pte, Andrews H. Geo",
+     "region": {
+      "type": "rect",
+      "x": 0.12,
+      "y": 0.38,
+      "w": 0.35,
+      "h": 0.19
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Regt. R.A.S.C. Regtl. No. T4/220072 Rank Pte Name Andrews H. Geo",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-11",
+   "file": "images/records/s61/HGA_page_11.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Filing note: Sent to MoP Burton Crt 18/8/20",
+     "region": {
+      "type": "rect",
+      "x": 0.58,
+      "y": 0.13,
+      "w": 0.37,
+      "h": 0.31
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Sent to MoP Burton Crt 18/8/20",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-12",
+   "file": "images/records/s61/HGA_page_12.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Statement of services, 220072: attested 7.12.15, mobilised 6 Nov 1916, embarked for France 1 Jan 1917",
+     "region": {
+      "type": "rect",
+      "x": 0.03,
+      "y": 0.115,
+      "w": 0.94,
+      "h": 0.215
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Statement of the Services of No. 220072. Attested 7.12.15. Mobilized 6 Nov 1916. ASC K Joined 7-11-16. Embarked for B.E.F. France 1 Jan 1917",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-13",
+   "file": "images/records/s61/HGA_page_13.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Statement of services, 220072: attested, mobilised 6 Nov 1916, embarked for France 1 Jan 1917",
+     "region": {
+      "type": "rect",
+      "x": 0.03,
+      "y": 0.045,
+      "w": 0.94,
+      "h": 0.23
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Statement of the Services of No. 220072. Attested. Mobilized 6 Nov 1916. ASC K Joined 7-11-16. Embarked for B.E.F. France 1 Jan 1917",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s61-hga-page-16",
+   "file": "images/records/s61/HGA_page_16.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Statement of services, 220072: attested, mobilised 6 Nov 1916, joined K, France 1917 to 1919",
+     "region": {
+      "type": "rect",
+      "x": 0.02,
+      "y": 0.042,
+      "w": 0.96,
+      "h": 0.27
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Statement of the Services of No. 220072. Attested. Mobilized 6 Nov 1916. ASC K Joined 7-11-16. France 6.11.19",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Transferred to Class Z Army Reserve, 3/12/1919, Woolwich Dockyard, 23 Sutton Court Rd",
+     "region": {
+      "type": "rect",
+      "x": 0.05,
+      "y": 0.43,
+      "w": 0.92,
+      "h": 0.13
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Transferred Class Z Army Reserve 3/12/1919. Place Woolwich Dockyard. Home Address 23 Sutton Court Rd Plaistow",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-records-s60-herbert-william-andrews-death-2009",
+   "file": "images/records/s60/herbert-william-andrews-death-2009.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Death entry 222: 12 January 2009, Colchester General Hospital, Herbert William Andrews",
+     "region": {
+      "type": "rect",
+      "x": 0.15,
+      "y": 0.195,
+      "w": 0.5,
+      "h": 0.09
+     },
+     "supports": {
+      "personId": "herbert-andrews"
+     },
+     "transcription": "Twelfth January 2009. Colchester General Hospital Colchester. Herbert William ANDREWS",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Born 17 July 1916, Plaistow; company director (retired); widower of Christina Margaret Andrews; 134 Fleetwood Avenue",
+     "region": {
+      "type": "rect",
+      "x": 0.15,
+      "y": 0.31,
+      "w": 0.8,
+      "h": 0.09
+     },
+     "supports": {
+      "personId": "herbert-andrews"
+     },
+     "transcription": "Seventeenth July 1916 Plaistow, Newham. Company Director (retired). Widower of Christina Margaret ANDREWS. 134 Fleetwood Avenue, Holland On Sea, Essex",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ],
+   "replaces": "a3484ff2aa"
+  },
+  {
+   "id": "images-records-s60-christina-margaret-andrews-death-2008",
+   "file": "images/records/s60/christina-margaret-andrews-death-2008.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Death entry 286: 13 March 2008, Clacton and District Hospital, Christina Margaret Andrews, maiden surname Knight",
+     "region": {
+      "type": "rect",
+      "x": 0.15,
+      "y": 0.19,
+      "w": 0.8,
+      "h": 0.11
+     },
+     "supports": {
+      "personId": "christina-knight"
+     },
+     "transcription": "Thirteenth March 2008. Clacton And District Hospital Clacton On Sea. Christina Margaret ANDREWS. Female. KNIGHT",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Born 25 May 1919, Liverpool; wife of Herbert William Andrews; 134 Fleetwood Avenue",
+     "region": {
+      "type": "rect",
+      "x": 0.15,
+      "y": 0.299,
+      "w": 0.8,
+      "h": 0.099
+     },
+     "supports": {
+      "personId": "christina-knight"
+     },
+     "transcription": "Twenty-fifth May 1919 Liverpool. Wife of Herbert William ANDREWS. 134 Fleetwood Avenue Holland-On-Sea Clacton-On-Sea Essex",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Informant: Herbert Andrews, widower",
+     "region": {
+      "type": "rect",
+      "x": 0.15,
+      "y": 0.4,
+      "w": 0.8,
+      "h": 0.075
+     },
+     "supports": {
+      "personId": "herbert-andrews"
+     },
+     "transcription": "Herbert ANDREWS. Widower. 134 Fleetwood Avenue",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ],
+   "replaces": "7bf58ecd6c"
+  },
+  {
+   "id": "images-records-s61-hga-page-14",
+   "file": "images/records/s61/HGA_page_14.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Surname Andrews, Christian names Henry George, regimental number T4/220072, rank Pte, unit R.A.S.C.",
+     "region": {
+      "type": "rect",
+      "x": 0.05,
+      "y": 0.24,
+      "w": 0.58,
+      "h": 0.17
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "ANDREWS Henry George T4/220072 Pte R.A.S.C.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Address for pay: 23 Sutton Court Rd, Plaistow E.13",
+     "region": {
+      "type": "rect",
+      "x": 0.6,
+      "y": 0.407,
+      "w": 0.35,
+      "h": 0.058
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Address for Pay 23 Sutton Court Rd Plaistow E.13",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Born in the Year 1889",
+     "region": {
+      "type": "rect",
+      "x": 0.54,
+      "y": 0.503,
+      "w": 0.36,
+      "h": 0.05
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Born in the Year 1889",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r4",
+     "label": "Dispersal stamp, Crystal Palace, 5 Nov 1919",
+     "region": {
+      "type": "rect",
+      "x": 0.575,
+      "y": 0.255,
+      "w": 0.36,
+      "h": 0.092
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "5 NOV 1919 CRYSTAL PALACE",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r5",
+     "label": "Transfer to Reserve, Class Z",
+     "region": {
+      "type": "rect",
+      "x": 0.55,
+      "y": 0.84,
+      "w": 0.4,
+      "h": 0.07
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Trans to Reserve Class Z",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ],
+   "replaces": "images/records/s61/hga-p14-protection-certificate-born-1889-boxed.jpg"
+  },
+  {
+   "id": "images-records-s61-hga-page-03",
+   "file": "images/records/s61/HGA_page_03.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Next of kin: Rosina Maud Andrews, wife, 23 Sutton Court Road",
+     "region": {
+      "type": "rect",
+      "x": 0.08,
+      "y": 0.298,
+      "w": 0.88,
+      "h": 0.05
+     },
+     "supports": {
+      "personId": "mrs-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Rosina Maud Andrews. 23 Sutton Court Road, Plaistow. Relationship Wife",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Marriage: Rosina Maud Cousins, spinster, St Andrews, Plaistow, 18/4/15",
+     "region": {
+      "type": "rect",
+      "x": 0.03,
+      "y": 0.368,
+      "w": 0.94,
+      "h": 0.068
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Rosina Maud Cousins Spinster St Andrews Plaistow 18/4/15 as above",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Child: Herbert William, 17/9/16, West Ham",
+     "region": {
+      "type": "rect",
+      "x": 0.12,
+      "y": 0.468,
+      "w": 0.86,
+      "h": 0.058
+     },
+     "supports": {
+      "personId": "herbert-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Herbert William 17/9/16 West Ham",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ],
+   "replaces": "images/records/s61/hga-p03-next-of-kin-marriage-child-boxed.jpg"
+  },
+  {
+   "id": "images-records-s61-hga-page-07",
+   "file": "images/records/s61/HGA_page_07.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Next of kin: Rosina Maud Andrews, wife, 23 Sutton Court Rd",
+     "region": {
+      "type": "rect",
+      "x": 0.08,
+      "y": 0.332,
+      "w": 0.9,
+      "h": 0.05
+     },
+     "supports": {
+      "personId": "mrs-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Rosina Maud Andrews. 23 Sutton Court Rd Plaistow. Relationship Wife",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Marriage: Rosina Maud Cousins, spinster, St Andrews, Plaistow, 18/4/15",
+     "region": {
+      "type": "rect",
+      "x": 0.0,
+      "y": 0.418,
+      "w": 0.97,
+      "h": 0.065
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Rosina Maud Cousins Spinster St Andrews Plaistow 18/4/15 as above",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Child: Herbert William, 17/7/16, West Ham",
+     "region": {
+      "type": "rect",
+      "x": 0.15,
+      "y": 0.517,
+      "w": 0.8,
+      "h": 0.057
+     },
+     "supports": {
+      "personId": "herbert-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Herbert William 17/7/16 West Ham",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ],
+   "replaces": "images/records/s61/hga-p07-marriage-child-17-7-16-boxed.jpg"
+  },
+  {
+   "id": "images-records-s61-hga-page-05",
+   "file": "images/records/s61/HGA_page_05.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Number 220072, name Henry George Andrews, Corps ASC",
+     "region": {
+      "type": "rect",
+      "x": 0.04,
+      "y": 0.152,
+      "w": 0.86,
+      "h": 0.035
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "No. 220072 Name Henry George Andrews Corps A.S.C.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Answers 1 to 5: name, address 23 Sutton Court Road, age 26, clerk",
+     "region": {
+      "type": "rect",
+      "x": 0.03,
+      "y": 0.195,
+      "w": 0.94,
+      "h": 0.1
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Henry George Andrews. 23 Sutton Court Road, Plaistow. Yes. 26. Clerk",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Magistrate's date, 7th December 1915",
+     "region": {
+      "type": "rect",
+      "x": 0.05,
+      "y": 0.76,
+      "w": 0.9,
+      "h": 0.045
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "this 7th day of Dec 1915",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ],
+   "replaces": "images/records/s61/hga-p05-attestation-220072-boxed.jpg"
+  },
+  {
+   "id": "images-records-s61-hga-page-15",
+   "file": "images/records/s61/HGA_page_15.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Statement of services, 220072: attested 7.12.15, mobilised 6 Nov 1916, ASC K joined 7-11-16, France 9-1-17 to 6.11.19",
+     "region": {
+      "type": "rect",
+      "x": 0.02,
+      "y": 0.05,
+      "w": 0.96,
+      "h": 0.26
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Statement of the Services of No. 220072. Attested 7.12.15. Mobilized 6 Nov 1916. ASC K Joined 7-11-16. France 9-1-17 to 6.11.19",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "Transferred to Class Z Army Reserve, 3/12/1919, Woolwich Dockyard, 23 Sutton Court Rd",
+     "region": {
+      "type": "rect",
+      "x": 0.04,
+      "y": 0.43,
+      "w": 0.93,
+      "h": 0.12
+     },
+     "supports": {
+      "personId": "mr-hg-andrews",
+      "sourceId": "fold3-hga-service-file"
+     },
+     "transcription": "Transferred Class Z Army Reserve 3/12/1919. Place Woolwich Dockyard. Home Address 23 Sutton Court Rd Plaistow",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the page on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ],
+   "replaces": "images/records/s61/hga-p15-statement-of-services-boxed.jpg"
+  },
+  {
+   "id": "images-records-s60-henry-george-andrews-death-1941-entry142",
+   "file": "images/records/s60/henry-george-andrews-death-1941-entry142.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Death entry 142: Henry George Andrews, found 20 April 1941, 23 Sutton Court Road, cause War Operations",
+     "region": {
+      "type": "rect",
+      "x": 0.0295,
+      "y": 0.3191,
+      "w": 0.9687,
+      "h": 0.4416
+     },
+     "supports": {
+      "personId": "mr-hg-andrews"
+     },
+     "transcription": "No. 142. Dead body found Twentieth April 1941, 23 Sutton Court Road U.D. Henry George Andrews, male, 52 years, Munition Worker. Cause of death: War Operations",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/henry-george-andrews-death-1941-entry142-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s60-rosina-maud-andrews-death-1941-entry143",
+   "file": "images/records/s60/rosina-maud-andrews-death-1941-entry143.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Death entry 143: Rosina Maud Andrews, found 20 April 1941, 23 Sutton Court Road",
+     "region": {
+      "type": "rect",
+      "x": 0.0294,
+      "y": 0.285,
+      "w": 0.9687,
+      "h": 0.2553
+     },
+     "supports": {
+      "personId": "mrs-hg-andrews"
+     },
+     "transcription": "No. 143. Dead body found Twentieth April 1941, 23 Sutton Court Road U.D. Rosina Maud Andrews, female, 59 years, wife of Henry George Andrews",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/rosina-maud-andrews-death-1941-entry143-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s60-sidney-george-andrews-death-1941-entry144",
+   "file": "images/records/s60/sidney-george-andrews-death-1941-entry144.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Death entry 144: Sidney George Andrews, found 20 April 1941, Sutton Court Road and Upperton Road",
+     "region": {
+      "type": "rect",
+      "x": 0.0318,
+      "y": 0.4594,
+      "w": 0.8545,
+      "h": 0.1412
+     },
+     "supports": {
+      "personId": "sidney-andrews"
+     },
+     "transcription": "No. 144. Dead body found twentieth April 1941, junction of Sutton Court Road and Upperton Road. Sidney George Andrews, male, 18 years, Clerk. Due to War Operations",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/sidney-george-andrews-death-1941-entry144-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s60-herbert-andrews-birth-1865-entry242",
+   "file": "images/records/s60/herbert-andrews-birth-1865-entry242.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Birth entry 242: Herbert, 12 November 1865, Totternhoe",
+     "region": {
+      "type": "rect",
+      "x": 0.0149,
+      "y": 0.3892,
+      "w": 0.9832,
+      "h": 0.3458
+     },
+     "supports": {
+      "personId": "herbert-andrews-sr"
+     },
+     "transcription": "No. 242. Twelfth November 1865, Totternhoe. Herbert, boy. Father George Andrews. Mother Alice Andrews formerly Field. Farm Labourer",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/herbert-andrews-birth-1865-entry242-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s60-rosina-maud-cousins-birth-1881-entry183",
+   "file": "images/records/s60/rosina-maud-cousins-birth-1881-entry183.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Birth entry 183: Rosina Maud, 14 November 1881, 118 Keetons Road, Bermondsey",
+     "region": {
+      "type": "rect",
+      "x": 0.0395,
+      "y": 0.4899,
+      "w": 0.8657,
+      "h": 0.1603
+     },
+     "supports": {
+      "personId": "mrs-hg-andrews"
+     },
+     "transcription": "No. 183. Fourteenth November 1881, 118 Keetons Road. Rosina Maud, girl. Father William Cousins. Mother Annie Cousins formerly Gall",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/rosina-maud-cousins-birth-1881-entry183-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s60-arthur-edward-cousins-death-1912-entry298",
+   "file": "images/records/s60/arthur-edward-cousins-death-1912-entry298.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Death entry 298: Arthur Edward Cousins, found drowned, Victoria Dock, 28 January 1912",
+     "region": {
+      "type": "rect",
+      "x": 0.0348,
+      "y": 0.4297,
+      "w": 0.8777,
+      "h": 0.1106
+     },
+     "supports": {
+      "personId": "arthur-edward-cousins"
+     },
+     "transcription": "No. 298. Twenty eighth January 1912, Victoria Dock U.D. Arthur Edward Cousins, male, 40 years, Meat Porter. Found drowned",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/arthur-edward-cousins-death-1912-entry298-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s60-lucy-andrews-death-1932-entry400",
+   "file": "images/records/s60/lucy-andrews-death-1932-entry400.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Death entry 400: Lucy Andrews, 23 July 1932, Central Home, Leytonstone",
+     "region": {
+      "type": "rect",
+      "x": 0.0245,
+      "y": 0.305,
+      "w": 0.9736,
+      "h": 0.2956
+     },
+     "supports": {
+      "personId": "lucy-andrews"
+     },
+     "transcription": "No. 400. Twenty third July 1932, Central Home, Leytonstone U.D. Lucy Andrews, female, 67 years, wife of Herbert Andrews, Baker",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/lucy-andrews-death-1932-entry400-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s60-herbert-william-andrews-marriage-1940-entry143",
+   "file": "images/records/s60/herbert-william-andrews-marriage-1940-entry143.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Marriage entry 143: Herbert William Andrews and Christina Margaret Knight, 6 July 1940",
+     "region": {
+      "type": "rect",
+      "x": 0.0,
+      "y": 0.265,
+      "w": 0.9755,
+      "h": 0.175
+     },
+     "supports": {
+      "personId": "herbert-andrews"
+     },
+     "transcription": "No. 143. 6 July 1940, Parish Church of S. George, East Ham. Herbert William Andrews, 23, bachelor, Photographer's Assistant. Christina Margaret Knight, 21, spinster, Typist",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/herbert-william-andrews-marriage-1940-entry143-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s60-henry-george-andrews-marriage-1915-entry160",
+   "file": "images/records/s60/henry-george-andrews-marriage-1915-entry160.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Marriage entry 160: Henry George Andrews and Rosina Maud Cousins, St Andrew, Plaistow, 18 April 1915",
+     "region": {
+      "type": "rect",
+      "x": 0.0418,
+      "y": 0.1694,
+      "w": 0.6405,
+      "h": 0.2356
+     },
+     "supports": {
+      "personId": "mr-hg-andrews"
+     },
+     "transcription": "No. 160. 18 April 1915. Henry George Andrews and Rosina Maud Cousins, St Andrew, Plaistow",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/henry-george-andrews-marriage-1915-entry160-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s60-ron-andrews-patricia-fitzmaurice-marriage-1950-entry400",
+   "file": "images/records/s60/ron-andrews-patricia-fitzmaurice-marriage-1950-entry400.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Marriage entry 400: Ronald Andrews and Patricia Mary FitzMaurice, 11 February 1950",
+     "region": {
+      "type": "rect",
+      "x": 0.0,
+      "y": 0.5,
+      "w": 0.9982,
+      "h": 0.1406
+     },
+     "supports": {
+      "personId": "ronald-andrews"
+     },
+     "transcription": "No. 400. 11 February 1950. Ronald Andrews, 28, bachelor, Solicitor's Managing Clerk, of 28 Deynecourt Gardens, Wanstead. Patricia Mary FitzMaurice, 21, spinster",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    },
+    {
+     "id": "r2",
+     "label": "Signatures and witnesses",
+     "region": {
+      "type": "rect",
+      "x": 0.0,
+      "y": 0.7094,
+      "w": 0.82,
+      "h": 0.0813
+     },
+     "supports": {
+      "personId": "patricia-andrews"
+     },
+     "transcription": "This marriage was solemnized between us. In the presence of",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/ron-andrews-patricia-fitzmaurice-marriage-1950-entry400-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s60-herbert-andrews-death-1951-entry374",
+   "file": "images/records/s60/herbert-andrews-death-1951-entry374.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Death entry 374: Herbert Andrews, 1 January 1951, Langthorne Hospital",
+     "region": {
+      "type": "rect",
+      "x": 0.0082,
+      "y": 0.415,
+      "w": 0.9473,
+      "h": 0.2569
+     },
+     "supports": {
+      "personId": "herbert-andrews-sr"
+     },
+     "transcription": "No. 374. First January 1951, Langthorne Hospital U.D. Herbert Andrews, male, 84 years, of 40 Fisher Street, West Ham U.D., Retired Journeyman Baker",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    },
+    {
+     "id": "r2",
+     "label": "Person to whom the certificate was issued: Herbert William Andrews, 29 Haldane Road, East Ham",
+     "region": {
+      "type": "rect",
+      "x": 0.0995,
+      "y": 0.7294,
+      "w": 0.7009,
+      "h": 0.1013
+     },
+     "supports": {
+      "personId": "herbert-andrews"
+     },
+     "transcription": "Person to whom issued: Herbert William ANDREWS. Address 29 Haldane Road, East Ham",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s60/herbert-andrews-death-1951-entry374-highlighted.jpg"
+  },
+  {
+   "id": "images-records-s61-cwgc-henry-george-andrews",
+   "file": "images/records/s61/cwgc-henry-george-andrews.png",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "CWGC index record: Andrews, Henry George, Civilian War Dead, died 19 Apr 1941",
+     "region": {
+      "type": "rect",
+      "x": 0.3349,
+      "y": 0.1995,
+      "w": 0.3654,
+      "h": 0.2908
+     },
+     "supports": {
+      "personId": "mr-hg-andrews"
+     },
+     "transcription": "Andrews, Henry George. Civilian War Dead. 19 Apr 1941. of 23 Sutton Court Road, Plaistow",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s61/cwgc-henry-george-andrews-boxed.jpg"
+  },
+  {
+   "id": "images-records-s61-cwgc-rosina-maud-andrews",
+   "file": "images/records/s61/cwgc-rosina-maud-andrews.png",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "CWGC index record: Andrews, Rosina Maud, Civilian War Dead, died 19 Apr 1941",
+     "region": {
+      "type": "rect",
+      "x": 0.3349,
+      "y": 0.2,
+      "w": 0.3654,
+      "h": 0.2905
+     },
+     "supports": {
+      "personId": "mrs-hg-andrews"
+     },
+     "transcription": "Andrews, Rosina Maud. Civilian War Dead. 19 Apr 1941. of 23 Sutton Court Road, Plaistow",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s61/cwgc-rosina-maud-andrews-boxed.jpg"
+  },
+  {
+   "id": "images-records-s61-cwgc-sidney-george-andrews",
+   "file": "images/records/s61/cwgc-sidney-george-andrews.png",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "CWGC index record: Andrews, Sidney George, Civilian War Dead, died 19 Apr 1941",
+     "region": {
+      "type": "rect",
+      "x": 0.3349,
+      "y": 0.2,
+      "w": 0.3654,
+      "h": 0.2905
+     },
+     "supports": {
+      "personId": "sidney-andrews"
+     },
+     "transcription": "Andrews, Sidney George. Civilian War Dead. 19 Apr 1941. of 23 Sutton Court Road, Plaistow",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "images/records/s61/cwgc-sidney-george-andrews-boxed.jpg"
+  },
+  {
+   "id": "images-records-notebook-1827-royal-kalendar-p217-ordnance-junior-clerks-john-and",
+   "file": "images/records/notebook/1827-royal-kalendar-p217-ordnance-junior-clerks-john-and-robert-j-fitzmaurice.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Junior Clerks: John Fitzmaurice,",
+     "region": {
+      "type": "rect",
+      "x": 0.5643,
+      "y": 0.4679,
+      "w": 0.2436,
+      "h": 0.0228
+     },
+     "supports": {
+      "personId": "john-fitzmaurice"
+     },
+     "transcription": "John Fitzmaurice,",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "f0af44b6a3"
+  },
+  {
+   "id": "images-records-notebook-1841-royal-kalendar-p212-ordnance-surveyor-general-john-",
+   "file": "images/records/notebook/1841-royal-kalendar-p212-ordnance-surveyor-general-john-fitzmaurice.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Heading: Clerks under the Surveyor General",
+     "region": {
+      "type": "rect",
+      "x": 0.0814,
+      "y": 0.4964,
+      "w": 0.4093,
+      "h": 0.023
+     },
+     "supports": {
+      "personId": "john-fitzmaurice"
+     },
+     "transcription": "Clerks under the Surveyor General.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    },
+    {
+     "id": "r2",
+     "label": "Junior Clerks: John Fitzmaurice,",
+     "region": {
+      "type": "rect",
+      "x": 0.195,
+      "y": 0.7156,
+      "w": 0.2314,
+      "h": 0.0209
+     },
+     "supports": {
+      "personId": "john-fitzmaurice"
+     },
+     "transcription": "John Fitzmaurice,",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "c0e366e558"
+  },
+  {
+   "id": "images-records-notebook-1879-kelly-birmingham-p592-stone-merchants-jones-and-fit",
+   "file": "images/records/notebook/1879-kelly-birmingham-p592-stone-merchants-jones-and-fitzmaurice-full-page.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Stone merchants: Jones & Fitzmaurice, Tindal st. Ladywood",
+     "region": {
+      "type": "rect",
+      "x": 0.6892,
+      "y": 0.5579,
+      "w": 0.2758,
+      "h": 0.0111
+     },
+     "supports": {
+      "personId": "robert-william-fitzmaurice"
+     },
+     "transcription": "Jones & Fitzmaurice, Tindal st. Ladywood",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Seb (the site owner), approved when the marked copy was published",
+     "method": "recovered-from-published-marked-copy"
+    }
+   ],
+   "replaces": "0e5be03399"
+  },
+  {
+   "id": "images-records-1916-03-balmoral-castle-edward-departure",
+   "file": "images/records/1916-03-balmoral-castle-edward-departure.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A crop of the one passenger line and its index row. The whole strip is the evidence, so a box would add nothing."
+  },
+  {
+   "id": "images-records-1923-10-armadale-castle-edward-arrival",
+   "file": "images/records/1923-10-armadale-castle-edward-arrival.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A crop of the single passenger line. The whole strip is the evidence."
+  },
+  {
+   "id": "images-records-1923-12-arundel-castle-edward-departure",
+   "file": "images/records/1923-12-arundel-castle-edward-departure.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A crop of the single passenger line. The whole strip is the evidence."
+  },
+  {
+   "id": "images-records-1916-llanstephan-castle-fitzmaurice-rows",
+   "file": "images/records/1916-llanstephan-castle-fitzmaurice-rows.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A crop of the four family lines (Mrs, two Masters and Miss Fitzmaurice). The whole strip is the evidence."
+  },
+  {
+   "id": "images-records-1925-saxon-edith-fitzmaurice-arrival",
+   "file": "images/records/1925-saxon-edith-fitzmaurice-arrival.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A crop of the single passenger line. The whole strip is the evidence."
+  },
+  {
+   "id": "images-records-s61-hga-page-17",
+   "file": "images/records/s61/HGA_page_17.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "The cover sheet of the file (NEW SOLDIER'S RECORD). It carries no entry; the whole page is the item."
+  },
+  {
+   "id": "photos-ruby-wedding-invitation-and-photos",
+   "file": "photos/ruby-wedding-invitation-and-photos.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A family keepsake: an invitation and two prints. It names living relatives, so no region is added."
+  },
+  {
+   "id": "images-records-1926-07-25-baptism-edward-scott-fitzmaurice-woodstock-entry-1565-",
+   "file": "images/records/1926-07-25-baptism-edward-scott-fitzmaurice-woodstock-entry-1565-row.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A crop of the single baptism row (entry 1565) with its column headings. The whole crop is the evidence."
+  },
+  {
+   "id": "images-records-notebook-1832-watsons-almanack-p110-ordnance-civil-branch-dublin",
+   "file": "images/records/notebook/1832-watsons-almanack-p110-ordnance-civil-branch-dublin.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "Negative evidence: the Dublin Ordnance Civil Branch lists on this page name no Fitzmaurice, so there is no entry to box. The whole page is the evidence.",
+   "replaces": "49c203d602"
+  },
+  {
+   "id": "photos-korea-news-clipping",
+   "file": "photos/korea-news-clipping.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A newspaper clipping of one article. The whole clipping is the evidence."
+  },
+  {
+   "id": "photos-orkney-marries-clipping",
+   "file": "photos/orkney-marries-clipping.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A newspaper clipping of one article. The whole clipping is the evidence."
+  },
+  {
+   "id": "images-records-notebook-1871-robert-w-fitzmaurice-household-coleshill-road-littl",
+   "file": "images/records/notebook/1871-robert-w-fitzmaurice-household-coleshill-road-little-bromwich.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-1851-john-r-and-robert-w-fitzmaurice-lodgers-4-william-s",
+   "file": "images/records/notebook/1851-john-r-and-robert-w-fitzmaurice-lodgers-4-william-street-birmingham.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-1861-john-richd-fitzmaurice-and-anne-edgbaston-schedule2",
+   "file": "images/records/notebook/1861-john-richd-fitzmaurice-and-anne-edgbaston-schedule265.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-1871-john-r-fitzmaurice-household-367-pershore-road-edgb",
+   "file": "images/records/notebook/1871-john-r-fitzmaurice-household-367-pershore-road-edgbaston.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-1833-marriage-robert-thomas-fitzmaurice-georgiana-elizab",
+   "file": "images/records/notebook/1833-marriage-robert-thomas-fitzmaurice-georgiana-elizabeth-evans-lambeth-entry106.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-1841-john-fitzmaurice-clerk-chiswick-lead",
+   "file": "images/records/notebook/1841-john-fitzmaurice-clerk-chiswick-lead.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-1844-burial-john-fitzmaurice-infant-st-martin-ruled-out",
+   "file": "images/records/notebook/1844-burial-john-fitzmaurice-infant-st-martin-ruled-out.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-1840-q3-marriage-index-st-martin-1-152-whole-page-freebm",
+   "file": "images/records/notebook/1840-q3-marriage-index-st-martin-1-152-whole-page-freebmd.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-1830-watsons-almanack-p109-ordnance-civil-branch-dublin",
+   "file": "images/records/notebook/1830-watsons-almanack-p109-ordnance-civil-branch-dublin.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-1904-08-21-baptism-baron-reginald-fitzmaurice-ascension-",
+   "file": "images/records/notebook/1904-08-21-baptism-baron-reginald-fitzmaurice-ascension-balham-hill-entry604-full-page.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-1840-12-15-burial-john-fitzmaurice-st-giles-in-the-field",
+   "file": "images/records/notebook/1840-12-15-burial-john-fitzmaurice-st-giles-in-the-fields-entry1098-full-page.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-probate-andrews-ronald-2009",
+   "file": "images/records/notebook/probate-andrews-ronald-2009.png",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-freebmd-birth-laurence-r-cullingford-1922q1-hammersmith",
+   "file": "images/records/notebook/freebmd-birth-laurence-r-cullingford-1922q1-hammersmith.png",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-notebook-freebmd-death-george-andrews-1892q1-watford-3a-472",
+   "file": "images/records/notebook/freebmd-death-george-andrews-1892q1-watford-3a-472.png",
+   "bakedHighlight": true
+  }
+ ]
 }

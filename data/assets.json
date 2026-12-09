@@ -2301,12 +2301,131 @@
   {
    "id": "images-records-notebook-1840-q3-marriage-index-st-martin-1-152-whole-page-freebm",
    "file": "images/records/notebook/1840-q3-marriage-index-st-martin-1-152-whole-page-freebmd.jpg",
-   "bakedHighlight": true
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "September quarter 1840, St Martin 1 152: Mary Clark",
+     "region": {
+      "type": "rect",
+      "x": 0.005,
+      "y": 0.4795,
+      "w": 0.365,
+      "h": 0.0094
+     },
+     "supports": {
+      "sourceId": "freebmd-1840-st-martin-marriage"
+     },
+     "transcription": "CLARK Mary St. Martin 1 152",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the clean picture on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the picture"
+    },
+    {
+     "id": "r2",
+     "label": "September quarter 1840, St Martin 1 152: John Fitzmaurice, the lead",
+     "region": {
+      "type": "rect",
+      "x": 0.005,
+      "y": 0.4895,
+      "w": 0.365,
+      "h": 0.0094
+     },
+     "supports": {
+      "personId": "john-fitzmaurice",
+      "sourceId": "freebmd-1840-st-martin-marriage"
+     },
+     "transcription": "FITZMAURICE John St. Martin 1 152",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the clean picture on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the picture"
+    },
+    {
+     "id": "r3",
+     "label": "September quarter 1840, St Martin 1 152: Selina Kempson",
+     "region": {
+      "type": "rect",
+      "x": 0.005,
+      "y": 0.4994,
+      "w": 0.365,
+      "h": 0.0094
+     },
+     "supports": {
+      "sourceId": "freebmd-1840-st-martin-marriage"
+     },
+     "transcription": "KEMPSON Selina St.Martin 1 152",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the clean picture on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the picture"
+    },
+    {
+     "id": "r4",
+     "label": "September quarter 1840, St Martin 1 152: Mary Ann Simmons Sparks",
+     "region": {
+      "type": "rect",
+      "x": 0.005,
+      "y": 0.5195,
+      "w": 0.365,
+      "h": 0.0094
+     },
+     "supports": {
+      "sourceId": "freebmd-1840-st-martin-marriage"
+     },
+     "transcription": "SPARKS Mary Ann Simmons St. Martin 1 152",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the clean picture on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the picture"
+    },
+    {
+     "id": "r5",
+     "label": "September quarter 1840, St Martin 1 152: Elizabeth Kirk Stubbington",
+     "region": {
+      "type": "rect",
+      "x": 0.005,
+      "y": 0.5295,
+      "w": 0.365,
+      "h": 0.0094
+     },
+     "supports": {
+      "sourceId": "freebmd-1840-st-martin-marriage"
+     },
+     "transcription": "STUBBINGTON Elizabeth Kirk St. Martin 1 152",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the clean picture on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the picture"
+    }
+   ],
+   "replaces": "f21caa9cbb"
   },
   {
    "id": "images-records-notebook-1830-watsons-almanack-p109-ordnance-civil-branch-dublin",
    "file": "images/records/notebook/1830-watsons-almanack-p109-ordnance-civil-branch-dublin.jpg",
-   "bakedHighlight": true
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Printed page 109: the heading Ordnance, Civil Branch, Office, Lower Castle-Yard",
+     "region": {
+      "type": "rect",
+      "x": 0.04,
+      "y": 0.6915,
+      "w": 0.86,
+      "h": 0.0215
+     },
+     "supports": {
+      "sourceId": "watsons-almanack-1830-dublin-ordnance"
+     },
+     "transcription": "ORDNANCE, CIVIL BRANCH, OFFICE, LOWER CASTLE-YARD.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the clean picture on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the picture"
+    }
+   ],
+   "replaces": "9a77b45333"
   },
   {
    "id": "images-records-notebook-1904-08-21-baptism-baron-reginald-fitzmaurice-ascension-",
@@ -2321,17 +2440,82 @@
   {
    "id": "images-records-notebook-probate-andrews-ronald-2009",
    "file": "images/records/notebook/probate-andrews-ronald-2009.png",
-   "bakedHighlight": true
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Andrews, Ronald: died 1 November 2009, probate 9 February 2010, no. 3209519, Oxford",
+     "region": {
+      "type": "rect",
+      "x": 0.125,
+      "y": 0.508,
+      "w": 0.75,
+      "h": 0.062
+     },
+     "supports": {
+      "personId": "ronald-andrews",
+      "sourceId": "probate-ron-2009"
+     },
+     "transcription": "Andrews Ronald 1 November 2009 9 February 2010 3209519 PROBATE Oxford",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the clean picture on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the picture"
+    }
+   ],
+   "replaces": "bc552cfc17"
   },
   {
    "id": "images-records-notebook-freebmd-birth-laurence-r-cullingford-1922q1-hammersmith",
    "file": "images/records/notebook/freebmd-birth-laurence-r-cullingford-1922q1-hammersmith.png",
-   "bakedHighlight": true
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Births March 1922: Cullingford, Laurence R, mother Bailey, Hammersmith 1a 298 (a candidate only)",
+     "region": {
+      "type": "rect",
+      "x": 0.005,
+      "y": 0.673,
+      "w": 0.355,
+      "h": 0.034
+     },
+     "supports": {
+      "sourceId": "freebmd-cullingford"
+     },
+     "transcription": "Cullingford Laurence R Bailey Hammersmith 1a 298",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the clean picture on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the picture"
+    }
+   ],
+   "replaces": "9ea1a10bb9"
   },
   {
    "id": "images-records-notebook-freebmd-death-george-andrews-1892q1-watford-3a-472",
    "file": "images/records/notebook/freebmd-death-george-andrews-1892q1-watford-3a-472.png",
-   "bakedHighlight": true
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "Deaths March 1892: Andrews, George, aged 49, Watford 3a 472 (one of two candidates)",
+     "region": {
+      "type": "rect",
+      "x": 0.005,
+      "y": 0.563,
+      "w": 0.37,
+      "h": 0.024
+     },
+     "supports": {
+      "personId": "george-andrews",
+      "sourceId": "freebmd-george-andrews-1892"
+     },
+     "transcription": "ANDREWS George 49 Watford 3a 472",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the clean picture on the contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the picture"
+    }
+   ],
+   "replaces": "1ec3456a2b"
   }
  ]
 }

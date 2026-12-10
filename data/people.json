@@ -27072,7 +27072,7 @@
    "immigration": null,
    "cardPlace": null,
    "summary": "First Constable (castellan) of Windsor Castle under William the Conqueror. The chart's opening line: 'Walter FitzOtho, Castellan of Windsor Castle'. This is the 'keeper of the keys' on the chart.",
-   "story": "Walter FitzOther was a feudal baron of Eton and the first Constable of Windsor Castle, a principal residence of William the Conqueror. In 1086 he held 21 manors from the king in Berkshire, Buckinghamshire, Surrey, Hampshire and Middlesex. He married Beatrice, and his sons included William, Robert and Gerald, called Gerald de Windsor.[^wiki-walter-fitzother]\n\nGrandma Pat's chart begins with him: 'Walter FitzOtho, Castellan of Windsor Castle in the reign of William the Conqueror ... was father of Gerald FitzWalter'.[^fitzmaurice-chart] A castellan or constable was the keeper of a royal castle, the man who held its keys for the king. That is the most likely meaning of the family's 'keeper of the keys' story: it belongs to the first name on the chart, about 750 years before John FitzMaurice worked as a clerk at the Tower of London.\n\nThe chart is a family pedigree. Walter himself is well documented, but every step between him and Pat's family rests on the chart and on published pedigrees.",
+   "story": "Walter FitzOther was a feudal baron of Eton and the first Constable of Windsor Castle, a principal residence of William the Conqueror. In 1086 he held 21 manors from the king in Berkshire, Buckinghamshire, Surrey, Hampshire and Middlesex. He married Beatrice, and his sons included William, Robert and Gerald, called Gerald de Windsor.[^wiki-walter-fitzother]\n\nGrandma Pat's chart begins with him: 'Walter FitzOtho, Castellan of Windsor Castle in the reign of William the Conqueror ... was father of Gerald FitzWalter'.[^fitzmaurice-chart] A castellan or constable was the keeper of a royal castle, the man who held its keys for the king. That is the most likely meaning of the family's 'keeper of the keys' story. It belongs to Walter, the first person on the chart, about 750 years before John FitzMaurice worked as a clerk at the Tower of London.\n\nThe chart is a family pedigree. Walter himself is well documented, but every step between him and Pat's family rests on the chart and on published pedigrees.",
    "timeline": [],
    "facts": [
     {
@@ -30180,13 +30180,22 @@
   },
   {
    "id": "francis-thomas-3rd-earl",
-   "displayName": "Francis Thomas FitzMaurice, 3rd Earl of Kerry",
+   "displayName": "Francis FitzMaurice",
    "disambiguator": "3rd Earl of Kerry",
    "givenNames": "Francis Thomas",
    "surname": "FitzMaurice",
    "sex": "M",
    "generation": 22,
-   "nameVariants": [],
+   "nameVariants": [
+    {
+     "name": "Francis Thomas FitzMaurice, 3rd Earl of Kerry",
+     "sourceIds": [
+      "fitzmaurice-chart",
+      "wiki-2nd-earl-kerry"
+     ],
+     "note": "full name and title"
+    }
+   ],
    "confidence": "confirmed",
    "birth": {
     "date": "1740-09-09",
@@ -30363,7 +30372,7 @@
    "immigration": null,
    "cardPlace": null,
    "summary": "Named on the chart only as the sister of Anastasia, wife of the 3rd Earl of Kerry. Not identified.",
-   "story": "The chart describes Anastasia, wife of the 3rd Earl of Kerry, as 'sister to the Countess of Louth'.[^fitzmaurice-chart] Which Countess of Louth is meant has not been worked out. She is drawn beside her sister with no proven link.",
+   "story": "The chart describes Anastasia, wife of the 3rd Earl of Kerry, as 'sister to the Countess of Louth'.[^fitzmaurice-chart] Which Countess of Louth is meant has not been worked out. She is on the tree with no proved link to her sister.",
    "timeline": [],
    "facts": [],
    "media": [
@@ -30396,7 +30405,6 @@
    "layoutJoin": null,
    "burial": null,
    "voyages": [],
-   "uncertainBeside": "anastasia-countess-kerry",
    "nameUncertain": true
   },
   {
@@ -31506,13 +31514,22 @@
   },
   {
    "id": "henry-3rd-marquess",
-   "displayName": "Henry Petty-FitzMaurice, 3rd Marquess of Lansdowne",
+   "displayName": "Henry Petty-FitzMaurice",
    "disambiguator": "3rd Marquess of Lansdowne",
    "givenNames": "Henry",
    "surname": "Petty-FitzMaurice",
    "sex": "M",
    "generation": 23,
-   "nameVariants": [],
+   "nameVariants": [
+    {
+     "name": "Henry Petty-FitzMaurice, 3rd Marquess of Lansdowne",
+     "sourceIds": [
+      "wiki-3rd-marquess",
+      "fitzmaurice-chart"
+     ],
+     "note": "full name and title"
+    }
+   ],
    "confidence": "confirmed",
    "birth": {
     "date": "1780-07-02",
@@ -32009,13 +32026,22 @@
   },
   {
    "id": "henry-4th-marquess",
-   "displayName": "Henry Petty-FitzMaurice, 4th Marquess of Lansdowne",
+   "displayName": "Henry Petty-FitzMaurice",
    "disambiguator": "4th Marquess of Lansdowne",
    "givenNames": "Henry",
    "surname": "Petty-FitzMaurice",
    "sex": "M",
    "generation": 24,
-   "nameVariants": [],
+   "nameVariants": [
+    {
+     "name": "Henry Petty-FitzMaurice, 4th Marquess of Lansdowne",
+     "sourceIds": [
+      "wiki-4th-marquess",
+      "fitzmaurice-chart"
+     ],
+     "note": "full name and title"
+    }
+   ],
    "confidence": "confirmed",
    "birth": {
     "date": "1816-01-07",
@@ -32177,13 +32203,22 @@
   },
   {
    "id": "emily-de-flahaut",
-   "displayName": "Emily de Flahaut, Marchioness of Lansdowne",
+   "displayName": "Emily de Flahaut",
    "disambiguator": "Marchioness of Lansdowne",
    "givenNames": "Emily",
    "surname": "de Flahaut",
    "sex": "F",
    "generation": 24,
-   "nameVariants": [],
+   "nameVariants": [
+    {
+     "name": "Emily de Flahaut, Marchioness of Lansdowne",
+     "sourceIds": [
+      "wiki-emily-flahaut",
+      "fitzmaurice-chart"
+     ],
+     "note": "full name and title"
+    }
+   ],
    "confidence": "confirmed",
    "birth": {
     "date": "1819-05-16",

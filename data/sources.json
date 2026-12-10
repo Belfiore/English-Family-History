@@ -898,9 +898,9 @@
    "title": "FitzMaurice of Kerry, the Carlow account of John",
    "type": "secondary account",
    "repository": "fitzmaurice-family.com, read November 2026.",
-   "note": "A published family history. It says John was born on 6 July 1803, son of John FitzMaurice of Kelvin Grove, Killeshin, County Carlow, and Henrietta Frances Cary. The London details in that account, Eliza Taylor, the three sons, and William's birth date, now agree with the parish registers. No record found so far states John's birthplace or his parents. Treated as likely but not proved. Not drawn as a parent on the tree.",
+   "note": "A published family history, compiled by John A. FitzMaurice. It says John was born on 6 July 1803, the fourth of twenty children of John FitzMaurice of Kelvin Grove, Killeshin, County Carlow, and Henrietta Frances Cary, and lists all the children with their godparents. The London details in that account, Eliza Taylor, the three sons and William's birth date, agree with the parish registers. Grandma Pat's FitzMaurice chart, found in December 2026, gives the same descent. No original record found so far states John's birthplace or his parents, so the link is drawn dashed and graded probable.",
    "date": "2026-11-23",
-   "note_de": "Eine veröffentlichte Familiengeschichte. Sie sagt, John sei am 6. Juli 1803 geboren, als Sohn von John FitzMaurice von Kelvin Grove, Killeshin, County Carlow, und Henrietta Frances Cary. Die Londoner Angaben in diesem Bericht, Eliza Taylor, die drei Söhne und Williams Geburtsdatum, stimmen nun mit den Kirchenregistern überein. Bisher ist kein Beleg gefunden worden, der Johns Geburtsort oder seine Eltern nennt. Als wahrscheinlich behandelt, aber nicht bewiesen. Im Stammbaum nicht als Elternteil eingezeichnet."
+   "url": "https://www.fitzmaurice-family.com/John_FitzMaurice_of_Carlow.html"
   },
   {
    "id": "family-testimony",
@@ -2243,6 +2243,215 @@
    "date": "1915-12-07",
    "note": "Fold3 copy of the same file as ww1-andrews-file. Pages 1, 2, 5 and 6: Short Service attestation, Stratford, 7 December 1915, Army Service Corps, clerk, 23 Sutton Court Road, Plaistow. Pages 3, 4, 7 and 8: descriptive report on enlistment, next of kin his wife Rosina Maud Andrews, marriage to Rosina Maud Cousins at St Andrews, Plaistow, 18 April 1915, son Herbert William. Pages 12, 13, 15 and 16: statement of services, France 9 January 1917 to 6 November 1919, Class Z Army Reserve 3 December 1919. Page 14: protection certificate, T4/220072, born 1889. The child's date of birth is written 17/9/16 on pages 3 and 4 and 17/7/16 on pages 7 and 8; the birth certificate gives 17 July 1916. Ledger C0929, C0930, C0932.",
    "file": "images/records/s61/HGA_page_05.jpg"
+  },
+  {
+   "id": "fitzmaurice-chart",
+   "title": "Hand-drawn FitzMaurice pedigree chart, 'Coat of Arms and Motto', from Walter FitzOtho to the children of Edward FitzMaurice",
+   "type": "family document",
+   "repository": "Grandma Pat's papers, family collection, photographed by Sebastian Belfiore (December 2026)",
+   "file": "images/chart/fitzmaurice-chart-full.jpg",
+   "url": "fitzmaurice-chart.html",
+   "note": "A large hand-lettered chart, reproduced as a print or photocopy, with the arms, the motto Virtute non verbis and a centaur crest. Marked 'COPY 10-7-05' at the bottom right. It names Edward FitzMaurice's four children, so the version copied was drawn after late 1907. The upper part, about the Marquesses of Lansdowne, reads as it would have between 1843 and 1863. Who drew it is not known. It is a compiled family pedigree, not a record: every link on it needs a record to prove it. Read in full from the photographs for this revision."
+  },
+  {
+   "id": "fitzmaurice-family-harman",
+   "title": "FitzMaurice of Kerry: Harman FitzMaurice and his descendants",
+   "type": "secondary account",
+   "repository": "fitzmaurice-family.com, compiled by John A. FitzMaurice, read 10 December 2026",
+   "url": "https://www.fitzmaurice-family.com/Harman_FitzMaurice.html",
+   "note": "A published family history. Gives Harman's birth (26 May 1704, Kilmihill), his marriage to Margaret FitzGerald (17 December 1732) and death (20 March 1749), citing the Chancery case Fitzmaurice v Sadlier (1846); and his son James (24 June 1735 to 14 October 1813, Carlow), married first Catherine Moore (1755) and second Juliana Cooper (25 March 1776). Not seen in the original records."
+  },
+  {
+   "id": "thepeerage-p16098",
+   "title": "thepeerage.com, pages 16098 and 16099: John FitzMaurice (born 6 July 1803) and his family",
+   "type": "secondary account",
+   "repository": "thepeerage.com, compiled by Darryl Lundy, read 10 December 2026; cites a letter from Jim Fitzmaurice of New Zealand, 2005",
+   "url": "https://www.thepeerage.com/p16098.htm",
+   "note": "Agrees that John, born 6 July 1803, was a son of John FitzMaurice and Henrietta Frances Cary. It makes that elder John a son of James by his second wife, Juliana Cooper; the chart and fitzmaurice-family.com say the first wife, Miss Moore. Not independent of the family's own papers."
+  },
+  {
+   "id": "freebmd-s62",
+   "title": "FreeBMD index searches for the FitzMaurice chart, 10 December 2026",
+   "type": "civil registration index",
+   "repository": "FreeBMD transcription of the GRO indexes, freebmd.org.uk, searched 10 December 2026",
+   "url": "https://www.freebmd.org.uk/cgi/search.pl",
+   "note": "John Richard (also indexed John Reihard) Fitzmaurice and Anne Randell, marriage, December quarter 1857, Lambeth 1d 633. Eliza Ada Fitzmaurice and Edward Kendrick, marriage, June quarter 1886, Aston 6d 418. Walter Fitzmaurice and Ellen Mabel May, marriage, March quarter 1895, King's Norton 6c 479. Robert Fitzmaurice, birth, March quarter 1896, Birmingham 6d 37. Patrick Fitzmaurice, birth, June quarter 1900, King's Norton 6c 416. Robert Fitzmaurice and Mary I. Fitzmaurice, marriage, December quarter 1926, Nottingham 7b 693. Patrick Fitzmaurice and Winifred J. Ward, marriage, December quarter 1931, Stratford 6d 1775. Arthur Percy Fitzmaurice, marriage, September quarter 1909, Rochford 4a 1214 (the brides on that page are Evelyn Maud Horner and Emily Ann Livermore). No marriage was found for William Robert FitzMaurice and an Isabel Vernon, or for Harry FitzMaurice and a Miss Harris."
+  },
+  {
+   "id": "commons-images",
+   "title": "Wikimedia Commons: portraits and views used on the chart pages",
+   "type": "photograph",
+   "repository": "Wikimedia Commons; the artist, licence and page of each image are given in its caption",
+   "url": "https://commons.wikimedia.org/",
+   "note": "Public domain paintings and engravings, and photographs under Creative Commons licences, credited where used."
+  },
+  {
+   "id": "wiki-walter-fitzother",
+   "title": "Walter FitzOther",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Walter_FitzOther"
+  },
+  {
+   "id": "wiki-gerald-de-windsor",
+   "title": "Gerald de Windsor",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Gerald_de_Windsor"
+  },
+  {
+   "id": "wiki-raymond-le-gros",
+   "title": "Raymond FitzGerald (Raymond le Gros)",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Raymond_FitzGerald"
+  },
+  {
+   "id": "wiki-basilia",
+   "title": "Basilia de Clare",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Basilia_de_Clare"
+  },
+  {
+   "id": "wiki-baron-kerry",
+   "title": "Baron Kerry",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Baron_Kerry"
+  },
+  {
+   "id": "wiki-16th-baron",
+   "title": "Thomas Fitzmaurice, 16th Baron Kerry",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Fitzmaurice,_16th_Baron_Kerry"
+  },
+  {
+   "id": "wiki-18th-baron",
+   "title": "Thomas Fitzmaurice, 18th Baron Kerry",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Fitzmaurice,_18th_Baron_Kerry"
+  },
+  {
+   "id": "wiki-20th-baron",
+   "title": "William Fitzmaurice, 20th Baron Kerry",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/William_Fitzmaurice,_20th_Baron_Kerry"
+  },
+  {
+   "id": "wiki-1st-earl-kerry",
+   "title": "Thomas FitzMaurice, 1st Earl of Kerry",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Thomas_FitzMaurice,_1st_Earl_of_Kerry"
+  },
+  {
+   "id": "wiki-2nd-earl-kerry",
+   "title": "William FitzMaurice, 2nd Earl of Kerry",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/William_FitzMaurice,_2nd_Earl_of_Kerry"
+  },
+  {
+   "id": "wiki-william-petty",
+   "title": "William Petty",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/William_Petty"
+  },
+  {
+   "id": "wiki-henry-petty",
+   "title": "Henry Petty, 1st Earl of Shelburne",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Henry_Petty,_1st_Earl_of_Shelburne"
+  },
+  {
+   "id": "wiki-arabella-denny",
+   "title": "Arabella Denny",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Arabella_Denny"
+  },
+  {
+   "id": "wiki-knight-16",
+   "title": "Maurice FitzGerald, 16th Knight of Kerry",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Maurice_FitzGerald,_16th_Knight_of_Kerry"
+  },
+  {
+   "id": "wiki-2nd-marquess",
+   "title": "John Petty, 2nd Marquess of Lansdowne",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/John_Petty,_2nd_Marquess_of_Lansdowne"
+  },
+  {
+   "id": "wiki-3rd-marquess",
+   "title": "Henry Petty-Fitzmaurice, 3rd Marquess of Lansdowne",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Henry_Petty-Fitzmaurice,_3rd_Marquess_of_Lansdowne"
+  },
+  {
+   "id": "wiki-4th-marquess",
+   "title": "Henry Petty-Fitzmaurice, 4th Marquess of Lansdowne",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Henry_Petty-Fitzmaurice,_4th_Marquess_of_Lansdowne"
+  },
+  {
+   "id": "wiki-emily-flahaut",
+   "title": "Emily Petty-Fitzmaurice, Marchioness of Lansdowne",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Emily_Petty-Fitzmaurice,_Marchioness_of_Lansdowne"
+  },
+  {
+   "id": "wiki-josiah-hort",
+   "title": "Josiah Hort",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Josiah_Hort"
+  },
+  {
+   "id": "wiki-muskerry",
+   "title": "Robert Deane, 1st Baron Muskerry",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Robert_Deane,_1st_Baron_Muskerry"
+  },
+  {
+   "id": "wiki-springfield",
+   "title": "Springfield Castle",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Springfield_Castle"
+  },
+  {
+   "id": "wiki-lixnaw",
+   "title": "Lixnaw",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Lixnaw"
+  },
+  {
+   "id": "wiki-kilmihil",
+   "title": "Kilmihil",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Kilmihil"
+  },
+  {
+   "id": "wiki-knight-of-kerry",
+   "title": "Knight of Kerry",
+   "type": "web",
+   "repository": "Wikipedia, read 10 December 2026",
+   "url": "https://en.wikipedia.org/wiki/Knight_of_Kerry"
   }
  ]
 }

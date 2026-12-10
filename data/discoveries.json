@@ -2494,6 +2494,80 @@
    },
    "confidence": "unverified",
    "changeNote": "An idea to test, not a finding."
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "sadlier-harman-margaret",
+   "personIds": [
+    "harman-fitzmaurice-1704",
+    "margaret-fitzgerald",
+    "gamaliel-fitzgerald"
+   ],
+   "headline": "Found the Chancery case Fitzmaurice v Sadlier (1846): it confirms that Harman FitzMaurice married Margaret, daughter of Gamaliel Fitzgerald, under a settlement of 1732, and that James was their only son.",
+   "findType": "record",
+   "sourceId": "fitzmaurice-v-sadlier-1846",
+   "source": {
+    "text": "Fitzmaurice v. Sadlier, Court of Chancery (Ireland), 1846, Irish Equity Reports vol. 9 p. 595 (free preview on vLex Ireland)",
+    "url": "https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369"
+   },
+   "confidence": "probable",
+   "changeNote": "Margaret FitzGerald and Gamaliel FitzGerald move from family tradition to probable: the chart and the court report agree."
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "sadlier-james-catherine-moore",
+   "personIds": [
+    "james-fitzmaurice-1735",
+    "catherine-moore",
+    "harman-fitzmaurice-evans"
+   ],
+   "headline": "The same case shows James FitzMaurice married Catherine Moore while still a minor, and that by 1760 they had two sons, Harman and Thomas, and a daughter, Margaret.",
+   "findType": "record",
+   "sourceId": "fitzmaurice-v-sadlier-1846",
+   "source": {
+    "text": "Fitzmaurice v. Sadlier, Court of Chancery (Ireland), 1846, Irish Equity Reports vol. 9 pp. 595 to 597, reciting the deed of 26 April 1760",
+    "url": "https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369"
+   },
+   "confidence": "probable",
+   "changeNote": "Catherine Moore and her son Harman move from family tradition to probable. John of Carlow, born in 1767, is not named in the free pages."
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "sadlier-helena-maria-evans",
+   "personIds": [
+    "miss-evans",
+    "harman-fitzmaurice-evans",
+    "harman-fitzmaurice-unmarried"
+   ],
+   "headline": "The chart's 'Miss Evans' was Helena Maria Evans: a hearing of 1848 says Harman FitzMaurice married her, and their sons were Harman the younger, born 13 November 1784, and a second son born 15 June 1789.",
+   "findType": "record",
+   "sourceId": "fitzmaurice-v-sadlier-1848",
+   "source": {
+    "text": "Fitzmaurice v. Sadlier, Rolls Court (Ireland), judgment 17 April 1848 (free preview on vLex Ireland)",
+    "url": "https://ie.vlex.com/vid/fitzmaurice-v-sadlier-802484649"
+   },
+   "confidence": "probable",
+   "changeNote": "Her name and her elder son's birth date are new to the site."
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "sadlier-old-derrig-lead",
+   "personIds": [
+    "james-fitzmaurice-old-derrig"
+   ],
+   "headline": "A lead: the plaintiff in Fitzmaurice v Sadlier, born 15 June 1789, may be James FitzMaurice of Old Derrig, and in 1902 the Fitzmaurice Estate still had a Queen's County portion.",
+   "findType": "connection",
+   "sourceId": "hansard-1902-fitzmaurice-estate",
+   "source": {
+    "text": "Fitzmaurice v. Sadlier (Rolls, 1848) and Hansard, House of Commons, 20 March 1902, vol 105 cc559-60",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1902/mar/20/fitzmaurice-estate"
+   },
+   "confidence": "unverified",
+   "changeNote": "An idea to test, not a finding."
   }
  ]
 }

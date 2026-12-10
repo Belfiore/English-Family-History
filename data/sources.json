@@ -2452,6 +2452,33 @@
    "type": "web",
    "repository": "Wikipedia, read 10 December 2026",
    "url": "https://en.wikipedia.org/wiki/Knight_of_Kerry"
+  },
+  {
+   "id": "fitzmaurice-v-sadlier-1846",
+   "title": "Fitzmaurice v. Sadlier, Court of Chancery (Ireland), 1846, reported in Irish Equity Reports, vol. 9, p. 595",
+   "type": "published law report",
+   "repository": "Irish Equity Reports, vol. 9 (Dublin: Hodges and Smith, 1847), pp. 595 to 597 read in the free preview on vLex Ireland, 10 December 2026. The full volume is in full view at HathiTrust (mdp.35112102164276).",
+   "url": "https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369",
+   "date": "1846",
+   "note": "A Chancery suit over the lands of Cloghready, Coolnadown and Farranaghcrony. The report recites the family deeds: Gamaliel Fitzgerald settled the lands on the marriage of his daughter Margaret with Harman Fitzmaurice, the plaintiff's great-grandfather (settlement of 1732); James Fitzmaurice and four daughters were their only children; James, while still a minor, married Catherine Moore; articles of 7 July 1756; a deed of 26 April 1760 recites that James and Catherine then had two sons, Harman (the eldest) and Thomas, and a daughter, Margaret, and settles the lands on Harman, then Thomas, then a third, fourth, fifth and sixth son of James. Only the first three printed pages are free. John FitzMaurice of Carlow and John FitzMaurice of the Tower are not named in them."
+  },
+  {
+   "id": "fitzmaurice-v-sadlier-1848",
+   "title": "Fitzmaurice v. Sadlier, Rolls Court (Ireland), judgment 17 April 1848 (bill of revivor and supplement)",
+   "type": "published law report",
+   "repository": "Irish law report, printed pages 136 to 138 read in the free preview on vLex Ireland, 10 December 2026. The volume title is not shown in the preview.",
+   "url": "https://ie.vlex.com/vid/fitzmaurice-v-sadlier-802484649",
+   "date": "1848",
+   "note": "Recites the plaintiff's original bill of 18 October 1843: James Fitzmaurice, the plaintiff's grandfather, executed the deed of 26 April 1760; a bill was filed in the Court of Exchequer on 18 June 1770 in the name of Bartholomew Hickie; Harman Fitzmaurice, the plaintiff's father, married Helena Maria Evans and had a son Harman Fitzmaurice the younger, born 13 November 1784, and the plaintiff, his second son, born 15 June 1789. The plaintiff's first name is not given in the free pages. The Chancery hearing of 20 November 1848 is at https://ie.vlex.com/vid/fitzmaurice-v-sadlier-802909413."
+  },
+  {
+   "id": "hansard-1902-fitzmaurice-estate",
+   "title": "Fitzmaurice Estate, House of Commons question, 20 March 1902 (HC Deb vol 105 cc559-60)",
+   "type": "official record",
+   "repository": "Hansard 1803 to 2005, UK Parliament, read 10 December 2026",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1902/mar/20/fitzmaurice-estate",
+   "date": "1902-03-20",
+   "note": "Mr Lundon asks about land purchase sales on the Coolnadown (County Limerick) and Clougheready (County Tipperary) divisions of the Fitzmaurice Estate; Mr Wyndham replies that advances had been sanctioned for the Queen's County portion of the same estate."
   }
  ]
 }

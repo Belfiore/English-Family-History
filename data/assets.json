@@ -2587,9 +2587,9 @@
      "region": {
       "type": "rect",
       "x": 0.5749,
-      "y": 0.5599,
+      "y": 0.556,
       "w": 0.1269,
-      "h": 0.0312
+      "h": 0.0352
      },
      "supports": {
       "personId": "james-fitzmaurice-1735",
@@ -2629,7 +2629,7 @@
       "x": 0.5498,
       "y": 0.7188,
       "w": 0.0771,
-      "h": 0.0273
+      "h": 0.0306
      },
      "supports": {
       "personId": "john-fitzmaurice",
@@ -2647,9 +2647,9 @@
      "region": {
       "type": "rect",
       "x": 0.5957,
-      "y": 0.735,
+      "y": 0.7324,
       "w": 0.0898,
-      "h": 0.0182
+      "h": 0.0208
      },
      "supports": {
       "personId": "robert-william-fitzmaurice",
@@ -2666,9 +2666,9 @@
      "label": "Edward married Edith Spencer: Marjorie, Robert, Baron, Eileen Sybil",
      "region": {
       "type": "rect",
-      "x": 0.6875,
+      "x": 0.6909,
       "y": 0.7539,
-      "w": 0.1328,
+      "w": 0.1294,
       "h": 0.0391
      },
      "supports": {

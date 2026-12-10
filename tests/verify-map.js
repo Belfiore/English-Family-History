@@ -564,9 +564,10 @@ function expectScope(id, scope) {
                 const ids = (m.dataset.places || '').split('|').filter(Boolean);
                 const r = m.getBoundingClientRect();
                 const onScreen = r.width > 0 && r.height > 0 && r.right > box.left && r.left < box.right && r.bottom > box.top && r.top < box.bottom;
-                return ids.length && !m.classList.contains('is-future') && !ids.every(id => cur.places.indexOf(id) >= 0) && onScreen;
+                // a cluster zooms instead of moving the playhead; only a single place is the click under test
+                return ids.length === 1 && !m.classList.contains('mk--cluster') && !m.classList.contains('is-future') && cur.places.indexOf(ids[0]) < 0 && onScreen;
             })[0];
-            if (el) { el.id = 'test-mk'; return el.dataset.places.split('|').filter(Boolean)[0]; }
+            if (el) { el.id = 'test-mk'; return el.dataset.places; }
         }
         return null;
     });
@@ -592,10 +593,14 @@ function expectScope(id, scope) {
     });
     check(arc.i >= 0 && arc.feats > 0 && arc.pts > 10 && arc.ship, 'a voyage draws its arc and names the ship', JSON.stringify(arc));
     // scrubbing to a year shows exactly the events up to that year
-    const scrub = await page.evaluate(() => { const r = document.getElementById('rail').getBoundingClientRect(), sc = FM.timeline.scale; return { x: r.left + (1900.5 - sc.lo) / (sc.hi - sc.lo) * r.width, y: r.top + 18, x2: r.left + (1871.5 - sc.lo) / (sc.hi - sc.lo) * r.width }; });
-    await page.mouse.move(scrub.x, scrub.y);
+    // Drag the playhead. A pointerdown on a tick is a jump, not a scrub, and the longer rail is covered in ticks.
+    const scrub = await page.evaluate(() => {
+        const rail = document.getElementById('rail').getBoundingClientRect(), ph = document.getElementById('playhead').getBoundingClientRect(), sc = FM.timeline.scale;
+        return { x0: ph.left + ph.width / 2, y: ph.top + ph.height / 2, x2: rail.left + (1871.5 - sc.lo) / (sc.hi - sc.lo) * rail.width };
+    });
+    await page.mouse.move(scrub.x0, scrub.y);
     await page.mouse.down();
-    await page.mouse.move(scrub.x2, scrub.y, { steps: 6 });
+    await page.mouse.move(scrub.x2, scrub.y, { steps: 12 });
     await page.waitForTimeout(400);
     const during = await page.evaluate(() => {
         const t = FM.timeline.time;
@@ -619,7 +624,8 @@ function expectScope(id, scope) {
         p.setSpeed(400);
         p.play();
         const t0 = Date.now();
-        while (p.index < p.steps.length - 1 && Date.now() - t0 < 90000) await new Promise(r => setTimeout(r, 100));
+        // each beat redraws the map; 480 beats did not finish in 90s on CI (384 seen, still in order)
+        while (p.index < p.steps.length - 1 && Date.now() - t0 < 180000) await new Promise(r => setTimeout(r, 100));
         await new Promise(r => setTimeout(r, 300));
         p.pause(); p.setSpeed(1);
         let inOrder = true; for (let i = 1; i < seen.length; i++) if (seen[i] !== seen[i - 1] + 1) inOrder = false;

@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grandma Pat's FitzMaurice chart | Family history</title>
+    <meta name="description" content="A hand-drawn FitzMaurice family chart found among Grandma Pat's papers, from Walter FitzOtho of Windsor through the Lords of Kerry to Edward FitzMaurice's children. Click any name to read it.">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="branch.css">
+    <link rel="stylesheet" href="stuart.css">
+<link rel="stylesheet" href="nav.css">
+<style>
+.chart-wrap{position:relative;margin:1.2rem auto;max-width:1100px;border:1px solid var(--border);background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.12)}
+.chart-wrap img{display:block;width:100%;height:auto}
+.spot{position:absolute;display:block;border:2px solid rgba(184,134,11,.55);background:rgba(255,215,0,.08);border-radius:3px;cursor:pointer;transition:background .15s,border-color .15s}
+.spot:hover,.spot:focus{background:rgba(255,215,0,.28);border-color:#8B0000;outline:none}
+.spot.is-on{background:rgba(139,0,0,.16);border-color:#8B0000}
+.hide-spots .spot{border-color:transparent;background:transparent}
+.hide-spots .spot:hover,.hide-spots .spot:focus{border-color:#8B0000;background:rgba(255,215,0,.2)}
+.spot-label{position:absolute;left:0;top:-1.6em;white-space:nowrap;font:600 .72rem/1.4 'Cinzel',serif;background:#1a1a2e;color:#FFD700;padding:0 .4em;border-radius:3px;display:none}
+.chart-overview .spot:hover .spot-label,.chart-overview .spot:focus .spot-label{display:block}
+.chart-tools{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:center;justify-content:center;font-family:'EB Garamond',serif;margin:.4rem 0 1rem}
+.chart-tools label{cursor:pointer}
+.panel-sec{margin:2.4rem 0}
+.entries{margin:1rem auto;max-width:900px}
+.entries details{border:1px solid var(--border);background:var(--parchment);border-radius:6px;margin:.45rem 0;padding:.2rem .9rem;scroll-margin-top:90px}
+.entries details[open]{background:#fff}
+.entries details.flash{box-shadow:0 0 0 3px #FFD700}
+.entries summary{cursor:pointer;font-family:'Cinzel',serif;font-size:.98rem;padding:.45rem 0}
+.entries .chart-words{font-family:'EB Garamond',serif;font-style:italic;background:#FDF8F0;border-left:3px solid var(--gold-dark);padding:.4rem .8rem;margin:.3rem 0 .6rem}
+.entries p{font-size:1.04rem;margin:.3rem 0 .6rem}
+.entries ul{margin:.2rem 0 .8rem 1.2rem}
+.entries li{margin:.25rem 0}
+.pill{font-family:'EB Garamond',serif;font-size:.78rem;padding:.05rem .55rem;border-radius:999px;border:1px solid;white-space:nowrap;vertical-align:middle}
+.pill-confirmed{color:#155724;border-color:#155724;background:#e8f5ec}
+.pill-probable{color:#0b4f8a;border-color:#0b4f8a;background:#e8f0fa}
+.pill-possible{color:#6b4e00;border-color:#6b4e00;background:#fff6dc}
+.pill-family-tradition{color:#6b2d6b;border-color:#6b2d6b;background:#f6ecf6}
+.pill-unverified{color:#555;border-color:#777;background:#f1f1f1}
+.pill-disproved{color:#8B0000;border-color:#8B0000;background:#fbeaea}
+.line-list{list-style:none;margin:1rem auto;max-width:760px;padding:0;counter-reset:l}
+.line-list li{padding:.35rem 0 .35rem 2.2rem;position:relative;border-bottom:1px dotted var(--border)}
+.line-list li::before{counter-increment:l;content:counter(l);position:absolute;left:0;top:.35rem;width:1.6rem;height:1.6rem;border-radius:50%;background:#1a1a2e;color:#FFD700;font:600 .8rem/1.6rem 'Cinzel',serif;text-align:center}
+.panel-jump{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin:.6rem 0 1.2rem}
+.panel-jump a{font-family:'Cinzel',serif;font-size:.75rem;padding:.25rem .7rem;border:1px solid var(--gold-dark);border-radius:999px;color:var(--burgundy);text-decoration:none;background:#fff}
+@media (max-width:700px){.spot-label{display:none!important}.entries summary{font-size:.9rem}}
+
+</style>
+</head>
+<body>
+<nav class="main-nav">
+    <div class="nav-inner">
+        <a href="index.html" class="nav-logo">FitzMaurice &amp; Andrews</a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="page-container">
+    <div class="hero-intro">
+        <div class="hero-title">Found among Grandma Pat's papers</div>
+        <h1 id="the-fitzmaurice-family-chart">The FitzMaurice family chart</h1>
+        <p class="lede">A copy of a large hand-lettered family tree, found in Grandma Pat's documents in December 2026. It starts with Walter FitzOtho, keeper of Windsor Castle for William the Conqueror, runs through twenty Lords of Kerry, and ends with Pat's father Baron and his brother and sisters. Click any panel, then any name, to read what the chart says and what the records say.</p>
+    </div>
+    <div class="note"><strong>How sure is it?</strong> The chart is a family pedigree, not a record. Its London end is right in every detail that can be checked: Eliza Taylor's father, Anne Randell of Guernsey, the Falcke marriage, Ada's husband, Walter's wife and Edward's children all match English records. Its Irish middle agrees with a published history of the Carlow FitzMaurices. Its medieval top is copied from old printed pedigrees, and the step from Raymond le Gros to the Lords of Kerry is doubtful. The link from John FitzMaurice of the Tower of London to John FitzMaurice of Carlow is <em>probable</em>, not proved, and is drawn dashed on the family tree. Each entry below carries its own label: <span class="pill pill-confirmed">Confirmed</span> <span class="pill pill-probable">Probable</span> <span class="pill pill-family-tradition">Family tradition</span> <span class="pill pill-unverified">Unverified</span></div>
+
+    <h2 class="section-header" id="pats-line">Pat's line on the chart</h2>
+    <div class="prose"><p>Read from the top, the chart gives Grandma Pat this line of descent. Each name opens that person on the family tree.</p></div>
+    <ol class="line-list">
+        <li><a href="family-tree.html#/person/walter-fitzother">Walter FitzOther</a> <span class="pill pill-unverified">Unverified</span></li>
+        <li><a href="family-tree.html#/person/gerald-de-windsor">Gerald de Windsor</a> <span class="pill pill-confirmed">Confirmed</span></li>
+        <li><a href="family-tree.html#/person/william-fitzgerald-carew">William FitzGerald, Lord of Carew</a> <span class="pill pill-confirmed">Confirmed</span></li>
+        <li><a href="family-tree.html#/person/raymond-le-gros">Raymond le Gros</a> <span class="pill pill-confirmed">Confirmed</span> The doubtful step: Raymond is said to have had no children.</li>
+        <li><a href="family-tree.html#/person/maurice-fitzraymond">Maurice FitzRaymond</a> <span class="pill pill-unverified">Unverified</span></li>
+        <li><a href="family-tree.html#/person/kerry-lord-1">Thomas FitzMaurice, 1st Lord of Kerry</a> <span class="pill pill-unverified">Unverified</span> Then eighteen more Lords of Kerry, father to son or brother to brother.</li>
+        <li><a href="family-tree.html#/person/kerry-lord-20">William FitzMaurice, 20th Lord of Kerry</a> <span class="pill pill-confirmed">Confirmed</span></li>
+        <li><a href="family-tree.html#/person/james-fitzmaurice-kilmihill">Hon. James FitzMaurice of Kilmihill</a> <span class="pill pill-probable">Probable</span></li>
+        <li><a href="family-tree.html#/person/harman-fitzmaurice-1704">Harman FitzMaurice</a> <span class="pill pill-probable">Probable</span></li>
+        <li><a href="family-tree.html#/person/james-fitzmaurice-1735">James FitzMaurice</a> <span class="pill pill-probable">Probable</span></li>
+        <li><a href="family-tree.html#/person/john-fitzmaurice-carlow">John FitzMaurice of Carlow</a> <span class="pill pill-probable">Probable</span></li>
+        <li><a href="family-tree.html#/person/john-fitzmaurice">John FitzMaurice</a> <span class="pill pill-probable">Probable</span> The probable step: no record yet names his father.</li>
+        <li><a href="family-tree.html#/person/robert-william-fitzmaurice">Robert W. FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span></li>
+        <li><a href="family-tree.html#/person/edward-dixon-fitzmaurice">Edward Dixon FitzMaurice</a> <span class="pill pill-probable">Probable</span></li>
+        <li><a href="family-tree.html#/person/reg-fitzmaurice">Baron Reginald FitzMaurice</a> <span class="pill pill-probable">Probable</span></li>
+        <li><a href="family-tree.html#/person/patricia-andrews">Grandma Pat</a>, Baron's daughter, who kept the chart.</li>
+    </ol>
+    <h2 class="section-header" id="the-whole-sheet">The whole sheet</h2>
+    <div class="prose"><p>Its three large panels are the three sons of William, 20th Lord of Kerry: Thomas, the eldest, on the left, whose family became the Marquesses of Lansdowne; William of Gallane in the middle; and James of Kilmihill on the right, the line that leads to Pat. Click a panel to jump to it.</p></div>
+    <div class="panel-jump"><a href="#p1-origins">The arms and the opening words</a><a href="#p2a-lords-1">Raymond le Gros to the fifth Lord of Kerry</a><a href="#p2b-lords-2">The sixth to the twelfth Lords</a><a href="#p3-lords-3">The thirteenth to the twentieth Lords</a><a href="#p4-thomas">Thomas, 1st Earl of Kerry: the Lansdowne panel</a><a href="#p5-william">William FitzMaurice of Gallane: the middle panel</a><a href="#p6-james">James FitzMaurice of Kilmihill: Pat&#x27;s own line</a><a href="#p7-london">John and Eliza: the London and Birmingham family</a></div>
+    <div class="chart-tools"><label><input type="checkbox" id="spotToggle" checked> Show the clickable areas</label> <a href="images/chart/fitzmaurice-chart-full.jpg" target="_blank" rel="noopener">Open the full-size photograph</a></div>
+    <div class="chart-wrap chart-overview" id="overview">
+        <img src="images/chart/fitzmaurice-chart-view.jpg" alt="The whole FitzMaurice family chart: a coat of arms and crest at the top, two rows of draped panels for the Lords of Kerry, and three large panels below" width="2000" height="1500">
+        <a class="spot" href="#p1-origins" style="left:29.30%;top:9.11%;width:35.16%;height:11.98%" aria-label="The arms and the opening words"><span class="spot-label">The arms and the opening words</span></a>
+        <a class="spot" href="#p2a-lords-1" style="left:8.79%;top:18.88%;width:36.62%;height:8.07%" aria-label="Raymond le Gros to the fifth Lord of Kerry"><span class="spot-label">Raymond le Gros to the fifth Lord of Kerry</span></a>
+        <a class="spot" href="#p2b-lords-2" style="left:44.43%;top:18.88%;width:37.11%;height:8.07%" aria-label="The sixth to the twelfth Lords"><span class="spot-label">The sixth to the twelfth Lords</span></a>
+        <a class="spot" href="#p3-lords-3" style="left:8.79%;top:27.34%;width:45.41%;height:7.16%" aria-label="The thirteenth to the twentieth Lords"><span class="spot-label">The thirteenth to the twentieth Lords</span></a>
+        <a class="spot" href="#p4-thomas" style="left:9.28%;top:41.67%;width:29.30%;height:36.46%" aria-label="Thomas, 1st Earl of Kerry: the Lansdowne panel"><span class="spot-label">Thomas, 1st Earl of Kerry: the Lansdowne panel</span></a>
+        <a class="spot" href="#p5-william" style="left:38.57%;top:41.67%;width:16.11%;height:29.30%" aria-label="William FitzMaurice of Gallane: the middle panel"><span class="spot-label">William FitzMaurice of Gallane: the middle panel</span></a>
+        <a class="spot" href="#p6-james" style="left:54.69%;top:41.67%;width:27.34%;height:31.25%" aria-label="James FitzMaurice of Kilmihill: Pat&#x27;s own line"><span class="spot-label">James FitzMaurice of Kilmihill: Pat&#x27;s own line</span></a>
+        <a class="spot" href="#p7-london" style="left:54.20%;top:70.31%;width:28.81%;height:10.42%" aria-label="John and Eliza: the London and Birmingham family"><span class="spot-label">John and Eliza: the London and Birmingham family</span></a>
+    </div>
+    <p class="note">In the bottom right corner the sheet is stamped <em>COPY 10-7-05</em>. The drawing itself must be later than 1907, because it names Eileen Sybil, born that year. It calls Henry Petty-FitzMaurice 'Earl of Shelburne', a title he held from 1836 to 1863, so the Lansdowne part was copied from a book of those years. Who drew it is not known. The photographs were supplied by Seb in December 2026.</p>
+
+    <section class="panel-sec" id="p1-origins">
+    <h2 class="section-header">The arms and the opening words</h2>
+    <div class="prose"><p>The top of the sheet: a shield of arms, a draped panel of text about where the family came from, and the crest, a centaur drawing a bow. The motto on both scrolls is Virtute non verbis, &#x27;by deeds, not words&#x27;.</p></div>
+    <div class="chart-wrap" data-panel="p1-origins" style="max-width:1000px">
+        <img src="images/chart/p1-origins.jpg" alt="Part of the FitzMaurice chart: The arms and the opening words" loading="lazy">
+        <a class="spot" href="#p1-origins-0" data-target="p1-origins-0" style="left:6.84%;top:43.89%;width:16.11%;height:49.62%" aria-label="The shield of arms"></a>
+        <a class="spot" href="#p1-origins-1" data-target="p1-origins-1" style="left:28.81%;top:15.27%;width:31.74%;height:80.15%" aria-label="Walter FitzOtho, keeper of Windsor Castle"></a>
+        <a class="spot" href="#p1-origins-2" data-target="p1-origins-2" style="left:69.82%;top:17.18%;width:22.46%;height:64.89%" aria-label="The crest"></a>
+    </div>
+    <div class="entries">
+        <details id="p1-origins-0"><summary>The shield of arms <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Coat of Arms and Motto ... VIRTUTE NON VERBIS</div>
+            <p>A shield with a saltire, an X-shaped cross, under a band across the top, as in the arms of the FitzMaurice Earls of Kerry. Virtute non verbis is the motto of the Earls of Kerry and the Marquesses of Lansdowne. Drawing the arms does not prove a right to them.</p>
+        </details>
+        <details id="p1-origins-1"><summary>Walter FitzOtho, keeper of Windsor Castle <span class="pill pill-unverified">Unverified</span></summary>
+            <div class="chart-words">Walter FitzOtho, Castellan of Windsor Castle in the reign of William the Conqueror. Descended from Otho a Noble of Italy (some Genealogists say from Otherus a Baron ... in King Alfred&#x27;s Reign) was father of Gerald FitzWalter whose Eldest Son Maurice was Ancestor of the Duke of Leinster&#x27;s family and his second son William of the Earl of Kerry.</div>
+            <p>Walter FitzOther was the first Constable of Windsor Castle, the keeper of its keys for the king. That is the most likely meaning of the family&#x27;s &#x27;keeper of the keys&#x27; story. Wikipedia makes William the elder son of Gerald, not Maurice.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/walter-fitzother">Walter FitzOther</a> <span class="pill pill-confirmed">Confirmed</span> First Constable (castellan) of Windsor Castle under William the Conqueror. The chart&#x27;s opening line: &#x27;Walter FitzOtho, Castellan of Windsor Castle&#x27;. This is the &#x27;keeper of the keys&#x27; on the chart. Link to parents: unverified.</li>
+                <li><a href="family-tree.html#/person/otho">Otho</a> <span class="pill pill-unverified">Unverified</span> The earliest name on Grandma Pat&#x27;s FitzMaurice chart: Otho, &#x27;a Noble of Italy&#x27;, father of Walter FitzOtho. Who he was is not known for certain.</li>
+                <li><a href="family-tree.html#/person/gerald-de-windsor">Gerald de Windsor</a> <span class="pill pill-confirmed">Confirmed</span> Gerald FitzWalter, called Gerald de Windsor, first castellan of Pembroke Castle. Ancestor of the FitzGeralds and the FitzMaurices of Ireland.</li>
+                <li><a href="family-tree.html#/person/maurice-fitzgerald-leinster">Maurice FitzGerald</a> <span class="pill pill-confirmed">Confirmed</span> Son of Gerald de Windsor. The chart names him as the ancestor of the Dukes of Leinster.</li>
+                <li><a href="family-tree.html#/person/william-fitzgerald-carew">William FitzGerald, Lord of Carew</a> <span class="pill pill-confirmed">Confirmed</span> Son of Gerald de Windsor and father of Raymond le Gros. The chart&#x27;s ancestor of the Earls of Kerry.</li>
+            </ul>
+        </details>
+        <details id="p1-origins-2"><summary>The crest <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">[A centaur drawing a bow, on a scroll] VIRTUTE NON VERBIS</div>
+            <p>The centaur with a bow is the crest of the Earls of Kerry and the Marquesses of Lansdowne. Family tradition.</p>
+        </details>
+    </div>
+    </section>
+
+    <section class="panel-sec" id="p2a-lords-1">
+    <h2 class="section-header">Raymond le Gros to the fifth Lord of Kerry</h2>
+    <div class="prose"><p>The first row of draped panels. Each panel is one generation, with the Lords of Kerry numbered from one.</p></div>
+    <div class="chart-wrap" data-panel="p2a-lords-1" style="max-width:1000px">
+        <img src="images/chart/p2a-lords-1.jpg" alt="Part of the FitzMaurice chart: Raymond le Gros to the fifth Lord of Kerry" loading="lazy">
+        <a class="spot" href="#p2a-lords-1-0" data-target="p2a-lords-1-0" style="left:2.93%;top:23.67%;width:14.65%;height:68.05%" aria-label="Raymond le Gros"></a>
+        <a class="spot" href="#p2a-lords-1-1" data-target="p2a-lords-1-1" style="left:18.07%;top:23.67%;width:12.70%;height:68.05%" aria-label="Maurice, son of Raymond"></a>
+        <a class="spot" href="#p2a-lords-1-2" data-target="p2a-lords-1-2" style="left:32.23%;top:23.67%;width:11.72%;height:68.05%" aria-label="Thomas, 1st Lord"></a>
+        <a class="spot" href="#p2a-lords-1-3" data-target="p2a-lords-1-3" style="left:44.43%;top:23.67%;width:14.16%;height:68.05%" aria-label="Maurice, 2nd Lord"></a>
+        <a class="spot" href="#p2a-lords-1-4" data-target="p2a-lords-1-4" style="left:59.08%;top:23.67%;width:12.70%;height:68.05%" aria-label="Nicholas, 3rd Lord"></a>
+        <a class="spot" href="#p2a-lords-1-5" data-target="p2a-lords-1-5" style="left:72.46%;top:23.67%;width:12.50%;height:68.05%" aria-label="Maurice, 4th Lord"></a>
+        <a class="spot" href="#p2a-lords-1-6" data-target="p2a-lords-1-6" style="left:86.43%;top:23.67%;width:12.70%;height:68.05%" aria-label="John, 5th Lord"></a>
+    </div>
+    <div class="entries">
+        <details id="p2a-lords-1-0"><summary>Raymond le Gros <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Raymond le Grosse son of William next above married Basilia Sister of Strongbow</div>
+            <p>A Norman commander in the invasion of Ireland in 1170. Wikipedia says Raymond and Basilia had no children, so the next step is the weakest link at the top of the chart.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/raymond-le-gros">Raymond le Gros</a> <span class="pill pill-confirmed">Confirmed</span> Raymond FitzWilliam FitzGerald, &#x27;le Gros&#x27;, Strongbow&#x27;s second in command in the Norman invasion of Ireland. He married Strongbow&#x27;s sister Basilia. The chart makes him the forefather of the Lords of Kerry.</li>
+                <li><a href="family-tree.html#/person/basilia-de-clare">Basilia de Clare</a> <span class="pill pill-confirmed">Confirmed</span> Sister of Strongbow and wife of Raymond le Gros. Wikipedia says they had no children.</li>
+                <li><a href="family-tree.html#/person/strongbow">Richard de Clare, Strongbow</a> <span class="pill pill-confirmed">Confirmed</span> Richard de Clare, 2nd Earl of Pembroke, called Strongbow, leader of the Norman invasion of Ireland. Named on the chart as Basilia&#x27;s brother.</li>
+            </ul>
+        </details>
+        <details id="p2a-lords-1-1"><summary>Maurice, son of Raymond <span class="pill pill-unverified">Unverified</span></summary>
+            <div class="chart-words">Maurice son of Raymond Le Grosse</div>
+            <p>Family tradition. Published pedigrees differ on how the first Lord of Kerry descends from Raymond.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/maurice-fitzraymond">Maurice FitzRaymond</a> <span class="pill pill-unverified">Unverified</span> &#x27;Maurice son of Raymond Le Grosse&#x27; on the chart. Irish pedigrees make him the father of Thomas, first Lord of Kerry. Not proved. Link to parents: unverified.</li>
+            </ul>
+        </details>
+        <details id="p2a-lords-1-2"><summary>Thomas, 1st Lord <span class="pill pill-unverified">Unverified</span></summary>
+            <div class="chart-words">First Lord. Thomas who first took the name of Fitzmaurice next before died 1280</div>
+            <p>The first to use the surname FitzMaurice, &#x27;son of Maurice&#x27;.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-1">Thomas FitzMaurice, 1st Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Thomas FitzMaurice, 1st Lord (Baron) of Kerry, died 1280 according to the chart. Link to parents: unverified.</li>
+            </ul>
+        </details>
+        <details id="p2a-lords-1-3"><summary>Maurice, 2nd Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Second Lord. Maurice Son of Thomas 1st Lord Died 1303</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-2">Maurice FitzMaurice, 2nd Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Maurice FitzMaurice, 2nd Lord (Baron) of Kerry, died 1303 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p2a-lords-1-4"><summary>Nicholas, 3rd Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Third Lord. Nicholas son of Maurice 2nd Lord Died 1324</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-3">Nicholas FitzMaurice, 3rd Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Nicholas FitzMaurice, 3rd Lord (Baron) of Kerry, died 1324 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p2a-lords-1-5"><summary>Maurice, 4th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Fourth Lord. Maurice son of Nicholas 3rd Lord Died by Starvation in 1339</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-4">Maurice FitzMaurice, 4th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Maurice FitzMaurice, 4th Lord (Baron) of Kerry, died 1339 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p2a-lords-1-6"><summary>John, 5th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Fifth Lord. John 2nd son to Nicholas the third Lord died 1348</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-5">John FitzMaurice, 5th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> John FitzMaurice, 5th Lord (Baron) of Kerry, died 1348 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+    </div>
+    </section>
+
+    <section class="panel-sec" id="p2b-lords-2">
+    <h2 class="section-header">The sixth to the twelfth Lords</h2>
+    <div class="prose"><p>The first row continues to the right.</p></div>
+    <div class="chart-wrap" data-panel="p2b-lords-2" style="max-width:1000px">
+        <img src="images/chart/p2b-lords-2.jpg" alt="Part of the FitzMaurice chart: The sixth to the twelfth Lords" loading="lazy">
+        <a class="spot" href="#p2b-lords-2-0" data-target="p2b-lords-2-0" style="left:2.93%;top:20.96%;width:12.70%;height:74.85%" aria-label="Maurice, 6th Lord"></a>
+        <a class="spot" href="#p2b-lords-2-1" data-target="p2b-lords-2-1" style="left:16.60%;top:20.96%;width:12.70%;height:74.85%" aria-label="Sir Patrick, 7th Lord"></a>
+        <a class="spot" href="#p2b-lords-2-2" data-target="p2b-lords-2-2" style="left:30.27%;top:20.96%;width:12.70%;height:74.85%" aria-label="Thomas, 8th Lord"></a>
+        <a class="spot" href="#p2b-lords-2-3" data-target="p2b-lords-2-3" style="left:43.95%;top:20.96%;width:12.70%;height:74.85%" aria-label="Edmond, 9th Lord"></a>
+        <a class="spot" href="#p2b-lords-2-4" data-target="p2b-lords-2-4" style="left:57.13%;top:20.96%;width:12.70%;height:74.85%" aria-label="Edmond, 10th Lord"></a>
+        <a class="spot" href="#p2b-lords-2-5" data-target="p2b-lords-2-5" style="left:70.80%;top:20.96%;width:12.70%;height:74.85%" aria-label="Edmond, 11th Lord"></a>
+        <a class="spot" href="#p2b-lords-2-6" data-target="p2b-lords-2-6" style="left:83.98%;top:20.96%;width:14.65%;height:74.85%" aria-label="Patrick, 12th Lord"></a>
+    </div>
+    <div class="entries">
+        <details id="p2b-lords-2-0"><summary>Maurice, 6th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Sixth Lord. Maurice son of John 5th Lord Died 1398</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-6">Maurice FitzMaurice, 6th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Maurice FitzMaurice, 6th Lord (Baron) of Kerry, died 1398 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p2b-lords-2-1"><summary>Sir Patrick, 7th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Seventh Lord. Sir Patrick son of Maurice 6th Lord Died 1410</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-7">Sir Patrick FitzMaurice, 7th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Sir Patrick FitzMaurice, 7th Lord (Baron) of Kerry, died 1410 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p2b-lords-2-2"><summary>Thomas, 8th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Eighth Lord. Thomas son of Patrick 7th Lord Died 1469</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-8">Thomas FitzMaurice, 8th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Thomas FitzMaurice, 8th Lord (Baron) of Kerry, died 1469 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p2b-lords-2-3"><summary>Edmond, 9th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Ninth Lord. Edmond son of Thomas 8th Lord Died 1498</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-9">Edmond FitzMaurice, 9th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Edmond FitzMaurice, 9th Lord (Baron) of Kerry, died 1498 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p2b-lords-2-4"><summary>Edmond, 10th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Tenth Lord. Edmond son of Edmond 9th Lord Died 1543</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-10">Edmond FitzMaurice, 10th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Edmond FitzMaurice, 10th Lord (Baron) of Kerry, died 1543 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p2b-lords-2-5"><summary>Edmond, 11th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Eleventh Lord. Edmond son of Edmond 10th Lord Died 1545</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-11">Edmond FitzMaurice, 11th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Edmond FitzMaurice, 11th Lord (Baron) of Kerry, died 1545 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p2b-lords-2-6"><summary>Patrick, 12th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Twelfth Lord. Patrick Brother to Edmond 11th Lord Died 1547</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-12">Patrick FitzMaurice, 12th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Patrick FitzMaurice, 12th Lord (Baron) of Kerry, died 1547 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+    </div>
+    </section>
+
+    <section class="panel-sec" id="p3-lords-3">
+    <h2 class="section-header">The thirteenth to the twentieth Lords</h2>
+    <div class="prose"><p>The second row ends with William, 20th Lord, whose three sons head the three large panels below.</p></div>
+    <div class="chart-wrap" data-panel="p3-lords-3" style="max-width:1000px">
+        <img src="images/chart/p3-lords-3.jpg" alt="Part of the FitzMaurice chart: The thirteenth to the twentieth Lords" loading="lazy">
+        <a class="spot" href="#p3-lords-3-0" data-target="p3-lords-3-0" style="left:2.93%;top:16.53%;width:10.74%;height:78.51%" aria-label="Thomas, 13th Lord"></a>
+        <a class="spot" href="#p3-lords-3-1" data-target="p3-lords-3-1" style="left:14.16%;top:16.53%;width:10.25%;height:78.51%" aria-label="Edmond, 14th Lord"></a>
+        <a class="spot" href="#p3-lords-3-2" data-target="p3-lords-3-2" style="left:24.90%;top:16.53%;width:10.25%;height:78.51%" aria-label="Gerald, 15th Lord"></a>
+        <a class="spot" href="#p3-lords-3-3" data-target="p3-lords-3-3" style="left:35.35%;top:16.53%;width:11.04%;height:78.51%" aria-label="Thomas, 16th Lord"></a>
+        <a class="spot" href="#p3-lords-3-4" data-target="p3-lords-3-4" style="left:46.88%;top:16.53%;width:10.74%;height:78.51%" aria-label="Patrick, 17th Lord"></a>
+        <a class="spot" href="#p3-lords-3-5" data-target="p3-lords-3-5" style="left:58.30%;top:16.53%;width:10.55%;height:78.51%" aria-label="Thomas, 18th Lord"></a>
+        <a class="spot" href="#p3-lords-3-6" data-target="p3-lords-3-6" style="left:69.34%;top:16.53%;width:10.74%;height:78.51%" aria-label="Patrick, 19th Lord"></a>
+        <a class="spot" href="#p3-lords-3-7" data-target="p3-lords-3-7" style="left:81.05%;top:16.53%;width:15.62%;height:78.51%" aria-label="William, 20th Lord"></a>
+    </div>
+    <div class="entries">
+        <details id="p3-lords-3-0"><summary>Thomas, 13th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Thirteenth Lord. Thomas son of Patrick 12th Lord Died 1549</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-13">Thomas FitzMaurice, 13th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Thomas FitzMaurice, 13th Lord (Baron) of Kerry, died 1549 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p3-lords-3-1"><summary>Edmond, 14th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Fourteenth Lord. Edmond Brother to Thomas 13th Lord Died 1549</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-14">Edmond FitzMaurice, 14th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Edmond FitzMaurice, 14th Lord (Baron) of Kerry, died 1549 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p3-lords-3-2"><summary>Gerald, 15th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Fifteenth Lord. Gerald Uncle to Edmond 14th Lord Died 1550</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-15">Gerald FitzMaurice, 15th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Gerald FitzMaurice, 15th Lord (Baron) of Kerry, died 1550 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p3-lords-3-3"><summary>Thomas, 16th Lord <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Sixteenth Lord. Thomas Brother to Gerald 15th Lord Died 1590</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-16">Thomas FitzMaurice, 16th Lord of Kerry</a> <span class="pill pill-confirmed">Confirmed</span> Thomas FitzMaurice, 16th Lord (Baron) of Kerry, died 1590 according to the chart.</li>
+            </ul>
+        </details>
+        <details id="p3-lords-3-4"><summary>Patrick, 17th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Seventeenth Lord. Patrick son of Thomas 16th Lord Died 1610</div>
+            <p>Wikipedia gives his death as 1600.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-17">Patrick FitzMaurice, 17th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Patrick FitzMaurice, 17th Lord (Baron) of Kerry, died 1610 according to the chart.</li>
+            </ul>
+        </details>
+        <details id="p3-lords-3-5"><summary>Thomas, 18th Lord <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Eighteenth Lord. Thomas son of Patrick 17th Lord Died 1630</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-18">Thomas FitzMaurice, 18th Lord of Kerry</a> <span class="pill pill-confirmed">Confirmed</span> Thomas FitzMaurice, 18th Lord (Baron) of Kerry, died 1630 according to the chart.</li>
+            </ul>
+        </details>
+        <details id="p3-lords-3-6"><summary>Patrick, 19th Lord <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Nineteenth Lord. Patrick son of Thomas 18th Lord Died 1660</div>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-19">Patrick FitzMaurice, 19th Lord of Kerry</a> <span class="pill pill-probable">Probable</span> Patrick FitzMaurice, 19th Lord (Baron) of Kerry, died 1660 according to the chart. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p3-lords-3-7"><summary>William, 20th Lord <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Twentieth Lord. William Eldest son of Patrick 19th Lord Died 1697 Leaving 3 sons, Thomas, William and James and 2 daughters</div>
+            <p>The point where the chart divides. If the chart is right, he is the nearest ancestor Pat shares with Lord Shelburne the Prime Minister and with the FitzMaurice Earls of Orkney.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-lord-20">William FitzMaurice, 20th Lord of Kerry</a> <span class="pill pill-confirmed">Confirmed</span> William FitzMaurice, 20th Lord (Baron) of Kerry, 1633 to 1697. Father of Thomas, 1st Earl of Kerry, and, by the chart, of William of Gallane and James of Kilmihill. The common ancestor of Pat&#x27;s line and the Earls of Orkney, if the chart is right.</li>
+                <li><a href="family-tree.html#/person/constance-long">Constance Long</a> <span class="pill pill-confirmed">Confirmed</span> Wife of William, 20th Lord of Kerry, and mother of the 1st Earl of Kerry. Not named on the chart.</li>
+            </ul>
+        </details>
+    </div>
+    </section>
+
+    <section class="panel-sec" id="p4-thomas">
+    <h2 class="section-header">Thomas, 1st Earl of Kerry: the Lansdowne panel</h2>
+    <div class="prose"><p>The eldest son&#x27;s panel. These are Pat&#x27;s cousins, not her ancestors: the Earls of Kerry, the Earls of Shelburne and the Marquesses of Lansdowne, and Thomas FitzMaurice who married the Countess of Orkney.</p></div>
+    <div class="chart-wrap" data-panel="p4-thomas" style="max-width:1000px">
+        <img src="images/chart/p4-thomas.jpg" alt="Part of the FitzMaurice chart: Thomas, 1st Earl of Kerry: the Lansdowne panel" loading="lazy">
+        <a class="spot" href="#p4-thomas-0" data-target="p4-thomas-0" style="left:7.81%;top:5.75%;width:78.12%;height:20.40%" aria-label="Thomas, 1st Earl of Kerry"></a>
+        <a class="spot" href="#p4-thomas-1" data-target="p4-thomas-1" style="left:10.25%;top:32.95%;width:40.53%;height:2.62%" aria-label="William, 2nd Earl of Kerry"></a>
+        <a class="spot" href="#p4-thomas-2" data-target="p4-thomas-2" style="left:51.27%;top:32.43%;width:10.74%;height:5.23%" aria-label="Three sons who died young"></a>
+        <a class="spot" href="#p4-thomas-3" data-target="p4-thomas-3" style="left:65.92%;top:30.33%;width:6.84%;height:3.14%" aria-label="Lady Eliza Anne"></a>
+        <a class="spot" href="#p4-thomas-4" data-target="p4-thomas-4" style="left:74.71%;top:30.33%;width:5.86%;height:3.14%" aria-label="Lady Arabella"></a>
+        <a class="spot" href="#p4-thomas-5" data-target="p4-thomas-5" style="left:81.54%;top:30.33%;width:6.84%;height:3.14%" aria-label="Lady Charlotte"></a>
+        <a class="spot" href="#p4-thomas-6" data-target="p4-thomas-6" style="left:58.11%;top:36.61%;width:30.27%;height:9.94%" aria-label="John, Earl of Shelburne"></a>
+        <a class="spot" href="#p4-thomas-7" data-target="p4-thomas-7" style="left:5.86%;top:52.82%;width:30.27%;height:11.51%" aria-label="Francis Thomas, 3rd Earl of Kerry"></a>
+        <a class="spot" href="#p4-thomas-8" data-target="p4-thomas-8" style="left:39.06%;top:52.82%;width:12.21%;height:8.89%" aria-label="Lady Anne"></a>
+        <a class="spot" href="#p4-thomas-9" data-target="p4-thomas-9" style="left:46.88%;top:61.72%;width:40.04%;height:10.98%" aria-label="William, Lord Shelburne, the Prime Minister"></a>
+        <a class="spot" href="#p4-thomas-10" data-target="p4-thomas-10" style="left:77.64%;top:61.19%;width:18.55%;height:7.32%" aria-label="The Hon. Thomas FitzMaurice"></a>
+        <a class="spot" href="#p4-thomas-11" data-target="p4-thomas-11" style="left:2.44%;top:76.88%;width:30.27%;height:5.23%" aria-label="John Henry, 2nd Marquess"></a>
+        <a class="spot" href="#p4-thomas-12" data-target="p4-thomas-12" style="left:52.73%;top:75.31%;width:6.35%;height:5.23%" aria-label="William, died young"></a>
+        <a class="spot" href="#p4-thomas-13" data-target="p4-thomas-13" style="left:62.01%;top:74.48%;width:37.60%;height:2.41%" aria-label="Henry, 3rd Marquess"></a>
+        <a class="spot" href="#p4-thomas-14" data-target="p4-thomas-14" style="left:49.32%;top:85.98%;width:19.04%;height:3.97%" aria-label="Lady Louisa"></a>
+        <a class="spot" href="#p4-thomas-15" data-target="p4-thomas-15" style="left:3.91%;top:89.44%;width:41.02%;height:4.71%" aria-label="William Thomas, Earl of Kerry"></a>
+        <a class="spot" href="#p4-thomas-16" data-target="p4-thomas-16" style="left:74.71%;top:89.44%;width:24.90%;height:6.80%" aria-label="Henry, Earl of Shelburne, later 4th Marquess"></a>
+    </div>
+    <div class="entries">
+        <details id="p4-thomas-0"><summary>Thomas, 1st Earl of Kerry <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Thomas 21st Lord and 1st Earl of Kerry, Eldest son of William 20th Baron (Married Anne only daughter of Sir William Petty, she was sister to Henry, Earl of Shelbourne 1st Earl of Kerry) Died 1737 Leaving</div>
+            <p>Wikipedia gives his death as 16 March 1741; 1737 is the year his wife died. The brackets muddle two titles: Henry Petty was Earl of Shelburne, and Thomas himself was the 1st Earl of Kerry.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/thomas-1st-earl-kerry">Thomas FitzMaurice, 1st Earl of Kerry</a> <span class="pill pill-confirmed">Confirmed</span> 21st Lord and 1st Earl of Kerry (1668 to 1741), eldest son of the 20th Lord. Grandfather of Lord Shelburne the Prime Minister and great-grandfather of the first FitzMaurice Earl of Orkney&#x27;s father. The head of the senior branch on the chart.</li>
+                <li><a href="family-tree.html#/person/anne-petty">Anne Petty, Countess of Kerry</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of Sir William Petty and wife of Thomas, 1st Earl of Kerry. She died in 1737.</li>
+                <li><a href="family-tree.html#/person/sir-william-petty">Sir William Petty</a> <span class="pill pill-confirmed">Confirmed</span> Economist, scientist and Surveyor General of Ireland (1623 to 1687). Father of Anne, wife of the 1st Earl of Kerry. Through her he is an ancestor of the Marquesses of Lansdowne.</li>
+                <li><a href="family-tree.html#/person/henry-petty-shelburne">Henry Petty, 1st Earl of Shelburne</a> <span class="pill pill-confirmed">Confirmed</span> Son of Sir William Petty and brother of Anne, Countess of Kerry. He died childless in 1751 and left his estates to his nephew John FitzMaurice, who took the name Petty.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-1"><summary>William, 2nd Earl of Kerry <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">William married to Lady Gertrude Lambert</div>
+            <ul>
+                <li><a href="family-tree.html#/person/william-2nd-earl-kerry">William FitzMaurice, 2nd Earl of Kerry</a> <span class="pill pill-confirmed">Confirmed</span> Eldest son of the 1st Earl (1694 to 1747). Army officer and Governor of Ross Castle. Married Lady Gertrude Lambart in 1738.</li>
+                <li><a href="family-tree.html#/person/gertrude-lambart">Lady Gertrude Lambart</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of the 4th Earl of Cavan and wife of William, 2nd Earl of Kerry. She died in 1775.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-2"><summary>Three sons who died young <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Thomas, James, Thomas died young</div>
+            <p>Family tradition only; not checked.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/kerry-died-young-1">Thomas FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> One of three sons of the 1st Earl of Kerry whom the chart lists as &#x27;Thomas, James, Thomas, died young&#x27;.</li>
+                <li><a href="family-tree.html#/person/kerry-died-young-2">James FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> One of three sons of the 1st Earl of Kerry whom the chart lists as &#x27;Thomas, James, Thomas, died young&#x27;.</li>
+                <li><a href="family-tree.html#/person/kerry-died-young-3">Thomas FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> One of three sons of the 1st Earl of Kerry whom the chart lists as &#x27;Thomas, James, Thomas, died young&#x27;.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-3"><summary>Lady Eliza Anne <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Lady Eliza Anne</div>
+            <p>Probably Lady Elizabeth, who married Maurice Crosbie, 1st Baron Brandon.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/elizabeth-fitzmaurice-crosbie">Lady Elizabeth FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of the 1st Earl of Kerry. The chart calls her &#x27;Lady Eliza Anne&#x27;. She married Maurice Crosbie, 1st Baron Brandon.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-4"><summary>Lady Arabella <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Lady Arabella</div>
+            <p>Lady Arabella Denny, who founded the Magdalen Asylum in Dublin.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/arabella-denny">Lady Arabella Denny</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of the 1st Earl of Kerry (1707 to 1792), philanthropist, founder of the Magdalen Asylum in Leeson Street, Dublin, in 1765.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-5"><summary>Lady Charlotte <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Lady Charlotte</div>
+            <ul>
+                <li><a href="family-tree.html#/person/charlotte-fitzmaurice-colthurst">Lady Charlotte FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of the 1st Earl of Kerry. She married Sir John Colthurst, 1st Baronet.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-6"><summary>John, Earl of Shelburne <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">John Married Mary Fitzmaurice, Created Earl of Shelbourne 1753, Second Daughter of William Fitzmaurice Galnane Co Kerry</div>
+            <p>He married his first cousin Mary, a daughter of the middle brother William of Gallane. Their sons were the Prime Minister and Thomas FitzMaurice.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/john-petty-shelburne">John Petty, 1st Earl of Shelburne</a> <span class="pill pill-confirmed">Confirmed</span> Born John FitzMaurice, he took the name Petty and became Earl of Shelburne. His sons were the future Prime Minister, Lord Shelburne, and Thomas FitzMaurice.</li>
+                <li><a href="family-tree.html#/person/mary-fitzmaurice-shelburne">Mary FitzMaurice, Countess of Shelburne</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of the Hon. William FitzMaurice of Gallane. She married her first cousin John FitzMaurice, later Earl of Shelburne, in 1734, and was the mother of the Prime Minister and of Thomas FitzMaurice. She died in 1780.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-7"><summary>Francis Thomas, 3rd Earl of Kerry <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Francis Thomas married Anastatia sister to the Countess of Louth, 3rd Earl of Kerry Born 9 Sept 1740 Died without children</div>
+            <ul>
+                <li><a href="family-tree.html#/person/francis-thomas-3rd-earl">Francis Thomas FitzMaurice, 3rd Earl of Kerry</a> <span class="pill pill-confirmed">Confirmed</span> 3rd Earl of Kerry, born 9 September 1740 by the chart, died 1818 without children. The earldom then passed to his cousin the 3rd Marquess of Lansdowne.</li>
+                <li><a href="family-tree.html#/person/anastasia-countess-kerry">Anastasia, Countess of Kerry</a> <span class="pill pill-family-tradition">Family tradition</span> Wife of Francis Thomas, 3rd Earl of Kerry. The chart calls her &#x27;Anastatia sister to the Countess of Louth&#x27;. Her maiden name is not on the chart.</li>
+                <li><a href="family-tree.html#/person/countess-of-louth">The Countess of Louth</a> <span class="pill pill-family-tradition">Family tradition</span> Named on the chart only as the sister of Anastasia, wife of the 3rd Earl of Kerry. Not identified.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-8"><summary>Lady Anne <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Lady Anne Married to Knight of Kerry 1761</div>
+            <p>The marriage year differs between sources (1761 here, 1764 elsewhere).</p>
+            <ul>
+                <li><a href="family-tree.html#/person/lady-anne-fitzmaurice-knight">Lady Anne FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Only daughter of the 2nd Earl of Kerry. She married her cousin Maurice FitzGerald, 16th Knight of Kerry, in 1764 (the chart says 1761).</li>
+                <li><a href="family-tree.html#/person/maurice-fitzgerald-knight-16">Maurice FitzGerald, 16th Knight of Kerry</a> <span class="pill pill-confirmed">Confirmed</span> &#x27;The Dingle Knight&#x27; (about 1734 to 1779), MP for Dingle, who married Lady Anne FitzMaurice in 1764.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-9"><summary>William, Lord Shelburne, the Prime Minister <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">William 1st Earl of Shelbourne and created 1st Marquis of Loadsdowne Married 1st to Lady Sophia Carturet and 2nd to Lady Mary Fitzpatrick</div>
+            <p>Prime Minister 1782 to 1783. He was the 2nd Earl of Shelburne, not the 1st. His second wife was Lady Louisa FitzPatrick, not Mary.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/lansdowne">William Petty, Lord Shelburne</a> <span class="pill pill-confirmed">Confirmed</span> Elder son of the 1st Earl of Shelburne and brother of Thomas FitzMaurice. As Lord Shelburne he was Prime Minister in 1782 and 1783, when peace with America was negotiated.</li>
+                <li><a href="family-tree.html#/person/sophia-carteret">Lady Sophia Carteret</a> <span class="pill pill-confirmed">Confirmed</span> First wife of Lord Shelburne, the Prime Minister (1745 to 1771), daughter of the 2nd Earl Granville. Mother of the 2nd Marquess of Lansdowne.</li>
+                <li><a href="family-tree.html#/person/louisa-fitzpatrick">Lady Louisa FitzPatrick</a> <span class="pill pill-confirmed">Confirmed</span> Second wife of Lord Shelburne, the Prime Minister (1755 to 1789), daughter of the 1st Earl of Upper Ossory. Mother of the 3rd Marquess of Lansdowne. The chart calls her &#x27;Lady Mary Fitzpatrick&#x27;.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-10"><summary>The Hon. Thomas FitzMaurice <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">The Honorable Thomas Fitzmaurice Married to The Countess of Orkney</div>
+            <p>This is the Orkney link Seb spotted. Thomas married Mary O&#x27;Brien, later 4th Countess of Orkney. Their descendants were the FitzMaurice Earls of Orkney: Pat&#x27;s distant cousins through the 20th Lord, not her ancestors.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/thomas-fitzmaurice-mp">Thomas FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Younger son of the 1st Earl of Shelburne and brother of the Prime Minister. He married Mary O&#x27;Brien, later 4th Countess of Orkney, in 1777.</li>
+                <li><a href="family-tree.html#/person/mary-4th">Mary FitzMaurice, 4th Countess of Orkney</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of the 3rd Countess. She married Thomas FitzMaurice in 1777, and the earldom passed through their son to the FitzMaurices.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-11"><summary>John Henry, 2nd Marquess <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">John Henry married Lady Gifford, 2nd Marquis of Lansdowne, died 1809 without children</div>
+            <ul>
+                <li><a href="family-tree.html#/person/john-henry-2nd-marquess">John Henry Petty, 2nd Marquess of Lansdowne</a> <span class="pill pill-confirmed">Confirmed</span> Son of the Prime Minister and Sophia Carteret (1765 to 1809). Married Maria Arabella Gifford in 1805 and died without children.</li>
+                <li><a href="family-tree.html#/person/maria-arabella-gifford">Maria Arabella Gifford</a> <span class="pill pill-confirmed">Confirmed</span> Wife of the 2nd Marquess of Lansdowne, married 1805. Born Maddox; widow of Duke Gifford. The chart calls her &#x27;Lady Gifford&#x27;.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-12"><summary>William, died young <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">William Died at 6 years of age</div>
+            <ul>
+                <li><a href="family-tree.html#/person/william-petty-died-young">William Petty</a> <span class="pill pill-family-tradition">Family tradition</span> A son of Lord Shelburne, the Prime Minister. The chart says he &#x27;Died at 6 years of age&#x27;.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-13"><summary>Henry, 3rd Marquess <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Henry Petty Fitzmaurice married Lady E. Fox Strangway 1808</div>
+            <p>Lady Louisa Fox-Strangways.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/henry-3rd-marquess">Henry Petty-FitzMaurice, 3rd Marquess of Lansdowne</a> <span class="pill pill-confirmed">Confirmed</span> Statesman (1780 to 1863): Chancellor of the Exchequer at 25, Home Secretary, and three times Lord President of the Council. Son of the Prime Minister and Louisa FitzPatrick. Succeeded his cousin as 4th Earl of Kerry in 1818.</li>
+                <li><a href="family-tree.html#/person/louisa-fox-strangways">Lady Louisa Fox-Strangways</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of the 2nd Earl of Ilchester and wife of the 3rd Marquess of Lansdowne, married 1808. She died in 1851.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-14"><summary>Lady Louisa <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Lady Louisa Fitzmaurice Married</div>
+            <p>The chart leaves her husband blank. She married the Hon. James Kenneth Howard.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/lady-louisa-petty-fitzmaurice">Lady Louisa Petty-FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of the 3rd Marquess of Lansdowne (1813 to 1906). She married the Hon. James Kenneth Howard.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-15"><summary>William Thomas, Earl of Kerry <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">William Thomas Married Lady Augusta Ponsonby daughter to Lord Duncannon ... [stained] 1836</div>
+            <p>He died in his father&#x27;s lifetime, in 1836, and never succeeded.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/william-thomas-earl-of-kerry">William Thomas Petty-FitzMaurice, Earl of Kerry</a> <span class="pill pill-confirmed">Confirmed</span> Eldest son of the 3rd Marquess of Lansdowne (1811 to 1836), styled Earl of Kerry. Married Lady Augusta Ponsonby. Died before his father.</li>
+                <li><a href="family-tree.html#/person/augusta-ponsonby">Lady Augusta Ponsonby</a> <span class="pill pill-family-tradition">Family tradition</span> Wife of William Thomas, Earl of Kerry. The chart calls her a daughter of Lord Duncannon.</li>
+                <li><a href="family-tree.html#/person/lord-duncannon">Lord Duncannon</a> <span class="pill pill-family-tradition">Family tradition</span> Father of Lady Augusta Ponsonby, as the chart says. Not otherwise identified here.</li>
+            </ul>
+        </details>
+        <details id="p4-thomas-16"><summary>Henry, Earl of Shelburne, later 4th Marquess <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Henry married Count Flashault&#x27;s Daughter, Earl of Shelbourne Born 1816</div>
+            <p>He is called Earl of Shelburne, a title he held from 1836 to 1863, so this part of the chart was copied from a book of those years.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/henry-4th-marquess">Henry Petty-FitzMaurice, 4th Marquess of Lansdowne</a> <span class="pill pill-confirmed">Confirmed</span> Second son of the 3rd Marquess (1816 to 1866). Earl of Shelburne from 1836 to 1863, then 4th Marquess. Married Emily de Flahaut in 1843. Father of the 5th Marquess, the Viceroy of India.</li>
+                <li><a href="family-tree.html#/person/emily-de-flahaut">Emily de Flahaut, Marchioness of Lansdowne</a> <span class="pill pill-confirmed">Confirmed</span> Wife of the 4th Marquess of Lansdowne (1819 to 1895). Granddaughter of Talleyrand; Chopin dedicated his Bolero to her when she was 15. Later 8th Lady Nairne.</li>
+                <li><a href="family-tree.html#/person/comte-de-flahaut">Charles, Comte de Flahaut</a> <span class="pill pill-confirmed">Confirmed</span> French general and statesman, father of Emily, Marchioness of Lansdowne. The chart&#x27;s &#x27;Count Flashault&#x27;.</li>
+            </ul>
+        </details>
+    </div>
+    </section>
+
+    <section class="panel-sec" id="p5-william">
+    <h2 class="section-header">William FitzMaurice of Gallane: the middle panel</h2>
+    <div class="prose"><p>The second son&#x27;s panel. His daughter Mary married her cousin John, Earl of Shelburne, and his son John married James&#x27;s daughter Anne, so the three panels are knotted together.</p></div>
+    <div class="chart-wrap" data-panel="p5-william" style="max-width:620px">
+        <img src="images/chart/p5-william.jpg" alt="Part of the FitzMaurice chart: William FitzMaurice of Gallane: the middle panel" loading="lazy">
+        <a class="spot" href="#p5-william-0" data-target="p5-william-0" style="left:13.98%;top:5.37%;width:71.24%;height:32.71%" aria-label="The Hon. William FitzMaurice of Gallane"></a>
+        <a class="spot" href="#p5-william-1" data-target="p5-william-1" style="left:2.00%;top:43.95%;width:96.54%;height:21.97%" aria-label="John FitzMaurice of Springfield Castle"></a>
+        <a class="spot" href="#p5-william-2" data-target="p5-william-2" style="left:33.29%;top:44.43%;width:25.97%;height:8.79%" aria-label="Elizabeth and Archbishop Hort"></a>
+        <a class="spot" href="#p5-william-3" data-target="p5-william-3" style="left:61.25%;top:44.43%;width:35.95%;height:7.81%" aria-label="Mary, Countess of Shelburne"></a>
+        <a class="spot" href="#p5-william-4" data-target="p5-william-4" style="left:5.99%;top:72.75%;width:53.26%;height:2.93%" aria-label="Captain John FitzMaurice"></a>
+        <a class="spot" href="#p5-william-5" data-target="p5-william-5" style="left:68.58%;top:72.75%;width:8.66%;height:2.93%" aria-label="Mary"></a>
+        <a class="spot" href="#p5-william-6" data-target="p5-william-6" style="left:7.99%;top:91.80%;width:69.91%;height:3.42%" aria-label="Anne, Lady Muskerry"></a>
+    </div>
+    <div class="entries">
+        <details id="p5-william-0"><summary>The Hon. William FitzMaurice of Gallane <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">The Honble William Fitzmaurice of Galnane Co Kerry, Second son to William 20th Baron of Kerry, Married Deborah Daughter of Sir John Burks Bart. of Yorkshire 1701</div>
+            <p>Gallane, here spelled Galnane. Deborah&#x27;s father, &#x27;Sir John Burks Bart.&#x27;, has not been identified yet.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/william-fitzmaurice-gallane">Hon. William FitzMaurice of Gallane</a> <span class="pill pill-probable">Probable</span> Second son of William, 20th Lord of Kerry, by the chart. Of Gallane, County Kerry. He bought Springfield Castle, County Limerick. Married Deborah, daughter of Sir John &#x27;Burks&#x27;, in 1701. Grandfather of the Prime Minister through his daughter Mary. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/deborah-burke">Deborah Burks</a> <span class="pill pill-family-tradition">Family tradition</span> Wife of the Hon. William FitzMaurice of Gallane, married 1701 by the chart.</li>
+                <li><a href="family-tree.html#/person/sir-john-burke">Sir John Burks, Bart.</a> <span class="pill pill-family-tradition">Family tradition</span> Father of Deborah, wife of William FitzMaurice of Gallane. The chart calls him &#x27;Sir John Burks Bart. of Yorkshire&#x27;. Not identified.</li>
+            </ul>
+        </details>
+        <details id="p5-william-1"><summary>John FitzMaurice of Springfield Castle <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">John Fitzmaurice of Springfield Castle Co Limerick who married Anne daughter of H. Jas. Fitzmaurice of Kilminill Co Limerick had</div>
+            <p>He married his first cousin Anne, James of Kilmihill&#x27;s daughter, who had been widowed. Some published pedigrees call his wife Catherine Odell instead.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/john-fitzmaurice-springfield">John FitzMaurice of Springfield Castle</a> <span class="pill pill-confirmed">Confirmed</span> Son of William FitzMaurice of Gallane. Built the Georgian mansion at Springfield Castle, County Limerick. Married Anne, daughter of the Hon. James FitzMaurice of Kilmihill, by the chart.</li>
+                <li><a href="family-tree.html#/person/anne-fitzmaurice-odell">Anne FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Daughter of the Hon. James FitzMaurice of Kilmihill, by the chart. Married first John Odell in 1725, and second her cousin John FitzMaurice of Springfield Castle.</li>
+            </ul>
+        </details>
+        <details id="p5-william-2"><summary>Elizabeth and Archbishop Hort <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Elizabeth Married 1725 Dr Josiah Hort Archbishop of Tuam</div>
+            <p>Josiah Hort became Archbishop of Tuam in 1742.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/elizabeth-fitzmaurice-hort">Elizabeth FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of William FitzMaurice of Gallane. She married Josiah Hort, later Archbishop of Tuam, in 1725.</li>
+                <li><a href="family-tree.html#/person/josiah-hort">Josiah Hort, Archbishop of Tuam</a> <span class="pill pill-confirmed">Confirmed</span> Church of Ireland clergyman (about 1674 to 1751), school friend of the hymn writer Isaac Watts, Bishop of Ferns and of Kilmore, and Archbishop of Tuam from 1742.</li>
+            </ul>
+        </details>
+        <details id="p5-william-3"><summary>Mary, Countess of Shelburne <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Mary Married to John Earl of Shelbourne</div>
+            <p>The mother of the Prime Minister and of Thomas FitzMaurice who married the Countess of Orkney.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/mary-fitzmaurice-shelburne">Mary FitzMaurice, Countess of Shelburne</a> <span class="pill pill-confirmed">Confirmed</span> Daughter of the Hon. William FitzMaurice of Gallane. She married her first cousin John FitzMaurice, later Earl of Shelburne, in 1734, and was the mother of the Prime Minister and of Thomas FitzMaurice. She died in 1780.</li>
+            </ul>
+        </details>
+        <details id="p5-william-4"><summary>Captain John FitzMaurice <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Captain John Fitzmaurice married ?</div>
+            <p>The chart&#x27;s own question mark: the compiler did not know his wife.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/captain-john-fitzmaurice">Captain John FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Son of John FitzMaurice of Springfield Castle by the chart. Father of Anne, Lady Muskerry. His wife is shown on the chart only as a question mark.</li>
+            </ul>
+        </details>
+        <details id="p5-william-5"><summary>Mary <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Mary</div>
+            <ul>
+                <li><a href="family-tree.html#/person/mary-fitzmaurice-springfield">Mary FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Daughter of John FitzMaurice of Springfield Castle, by the chart.</li>
+            </ul>
+        </details>
+        <details id="p5-william-6"><summary>Anne, Lady Muskerry <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Anne Married Sir R.T. Deane 1st Lord Muskerry</div>
+            <p>She brought Springfield Castle to the Deanes, Barons Muskerry. Wikipedia makes her a daughter of John FitzMaurice of Springfield rather than of Captain John.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/anne-fitzmaurice-muskerry">Anne FitzMaurice, Lady Muskerry</a> <span class="pill pill-confirmed">Confirmed</span> Heiress of Springfield Castle. She married Sir Robert Tilson Deane, 1st Baron Muskerry, in 1775. Died 1830.</li>
+                <li><a href="family-tree.html#/person/robert-deane-muskerry">Robert Tilson Deane, 1st Baron Muskerry</a> <span class="pill pill-confirmed">Confirmed</span> Irish politician (1745 to 1818), MP for County Cork, made Baron Muskerry in 1781. Inherited Springfield Castle through his wife Anne FitzMaurice.</li>
+            </ul>
+        </details>
+    </div>
+    </section>
+
+    <section class="panel-sec" id="p6-james">
+    <h2 class="section-header">James FitzMaurice of Kilmihill: Pat&#x27;s own line</h2>
+    <div class="prose"><p>The third son&#x27;s panel is the one that leads to Pat. It runs from James of Kilmihill through Harman and James to John FitzMaurice of Carlow and his twenty children, the fourth of whom, John, moved to England.</p></div>
+    <div class="chart-wrap" data-panel="p6-james" style="max-width:1000px">
+        <img src="images/chart/p6-james.jpg" alt="Part of the FitzMaurice chart: James FitzMaurice of Kilmihill: Pat&#x27;s own line" loading="lazy">
+        <a class="spot" href="#p6-james-0" data-target="p6-james-0" style="left:19.53%;top:7.97%;width:56.64%;height:18.22%" aria-label="The Hon. James FitzMaurice of Kilmihill"></a>
+        <a class="spot" href="#p6-james-1" data-target="p6-james-1" style="left:14.65%;top:29.04%;width:69.34%;height:3.42%" aria-label="Catherine Harman"></a>
+        <a class="spot" href="#p6-james-2" data-target="p6-james-2" style="left:8.79%;top:41.00%;width:46.39%;height:2.85%" aria-label="Harman FitzMaurice"></a>
+        <a class="spot" href="#p6-james-3" data-target="p6-james-3" style="left:57.62%;top:41.00%;width:36.62%;height:9.68%" aria-label="Anne FitzMaurice"></a>
+        <a class="spot" href="#p6-james-4" data-target="p6-james-4" style="left:10.25%;top:46.13%;width:46.39%;height:9.68%" aria-label="James FitzMaurice, 1735 to 1813"></a>
+        <a class="spot" href="#p6-james-5" data-target="p6-james-5" style="left:62.50%;top:53.53%;width:25.39%;height:2.28%" aria-label="Catherine, Margaret and Eleanor"></a>
+        <a class="spot" href="#p6-james-6" data-target="p6-james-6" style="left:5.37%;top:64.92%;width:28.81%;height:2.85%" aria-label="Harman, who married Miss Evans"></a>
+        <a class="spot" href="#p6-james-7" data-target="p6-james-7" style="left:37.11%;top:64.92%;width:37.11%;height:7.40%" aria-label="John F. of Carlow, 1767 to 1840"></a>
+        <a class="spot" href="#p6-james-8" data-target="p6-james-8" style="left:74.71%;top:64.92%;width:19.53%;height:2.85%" aria-label="James and other children"></a>
+        <a class="spot" href="#p6-james-9" data-target="p6-james-9" style="left:4.39%;top:76.88%;width:9.77%;height:5.69%" aria-label="Harman, died unmarried"></a>
+        <a class="spot" href="#p6-james-10" data-target="p6-james-10" style="left:19.53%;top:76.88%;width:26.37%;height:7.40%" aria-label="James of Old Derrig"></a>
+        <a class="spot" href="#p6-james-11" data-target="p6-james-11" style="left:4.39%;top:87.70%;width:23.44%;height:4.56%" aria-label="Harman and a large family"></a>
+        <a class="spot" href="#p6-james-12" data-target="p6-james-12" style="left:36.13%;top:81.44%;width:3.91%;height:2.28%" aria-label="Robert"></a>
+        <a class="spot" href="#p6-james-13" data-target="p6-james-13" style="left:41.50%;top:81.44%;width:4.88%;height:2.28%" aria-label="Caroline"></a>
+        <a class="spot" href="#p6-james-14" data-target="p6-james-14" style="left:46.68%;top:81.44%;width:4.59%;height:2.28%" aria-label="Henrietta"></a>
+        <a class="spot" href="#p6-james-15" data-target="p6-james-15" style="left:51.95%;top:81.44%;width:3.03%;height:2.28%" aria-label="John, who went to England"></a>
+        <a class="spot" href="#p6-james-16" data-target="p6-james-16" style="left:55.86%;top:81.44%;width:3.71%;height:2.28%" aria-label="James Harman"></a>
+        <a class="spot" href="#p6-james-17" data-target="p6-james-17" style="left:60.55%;top:81.44%;width:4.88%;height:2.28%" aria-label="Mary Anne"></a>
+        <a class="spot" href="#p6-james-18" data-target="p6-james-18" style="left:66.41%;top:81.44%;width:3.71%;height:2.28%" aria-label="Horace"></a>
+        <a class="spot" href="#p6-james-19" data-target="p6-james-19" style="left:70.51%;top:81.44%;width:4.69%;height:2.28%" aria-label="William Raymond"></a>
+        <a class="spot" href="#p6-james-20" data-target="p6-james-20" style="left:75.98%;top:81.44%;width:2.93%;height:2.28%" aria-label="Robert Thomas"></a>
+        <a class="spot" href="#p6-james-21" data-target="p6-james-21" style="left:79.10%;top:81.44%;width:4.39%;height:2.28%" aria-label="Charlotte"></a>
+        <a class="spot" href="#p6-james-22" data-target="p6-james-22" style="left:83.98%;top:81.44%;width:2.93%;height:2.28%" aria-label="Alicia Maria"></a>
+        <a class="spot" href="#p6-james-23" data-target="p6-james-23" style="left:87.89%;top:81.44%;width:4.39%;height:2.28%" aria-label="Henry Rochford"></a>
+        <a class="spot" href="#p6-james-24" data-target="p6-james-24" style="left:39.06%;top:89.98%;width:2.93%;height:2.28%" aria-label="Anne"></a>
+        <a class="spot" href="#p6-james-25" data-target="p6-james-25" style="left:42.97%;top:89.98%;width:4.88%;height:2.28%" aria-label="Gamaliel"></a>
+        <a class="spot" href="#p6-james-26" data-target="p6-james-26" style="left:49.32%;top:89.98%;width:3.91%;height:2.28%" aria-label="Amelia"></a>
+        <a class="spot" href="#p6-james-27" data-target="p6-james-27" style="left:55.18%;top:89.98%;width:3.91%;height:2.28%" aria-label="George Burrel"></a>
+        <a class="spot" href="#p6-james-28" data-target="p6-james-28" style="left:60.55%;top:89.98%;width:4.88%;height:2.28%" aria-label="Caroline Mary"></a>
+        <a class="spot" href="#p6-james-29" data-target="p6-james-29" style="left:66.89%;top:89.98%;width:4.88%;height:2.28%" aria-label="Augustus Burrel"></a>
+        <a class="spot" href="#p6-james-30" data-target="p6-james-30" style="left:73.24%;top:89.98%;width:4.88%;height:2.28%" aria-label="A child not named"></a>
+        <a class="spot" href="#p6-james-31" data-target="p6-james-31" style="left:81.05%;top:89.98%;width:4.39%;height:2.28%" aria-label="Arthur"></a>
+        <a class="spot" href="#p6-james-32" data-target="p6-james-32" style="left:45.41%;top:95.10%;width:45.90%;height:2.85%" aria-label="Gamaliel and Charlotte"></a>
+    </div>
+    <div class="entries">
+        <details id="p6-james-0"><summary>The Hon. James FitzMaurice of Kilmihill <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">The Honble James Fitzmaurice of Kilmihill Co Limerick and Banugh in the Co Kerry, Third son of William the 20th Baron of Kerry, Married</div>
+            <p>Kilmihil is in County Clare, not Limerick. His place as the 20th Lord&#x27;s third son rests on the chart and on a published family history.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/james-fitzmaurice-kilmihill">Hon. James FitzMaurice of Kilmihill</a> <span class="pill pill-probable">Probable</span> Third son of William, 20th Lord of Kerry, by the chart. Of Kilmihill and of &#x27;Banugh&#x27; in County Kerry. Married Catherine, only daughter of William Harman of County Dublin. The ancestor of Pat&#x27;s line, if the chart is right. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-1"><summary>Catherine Harman <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Catherine only Daughter of William Harman Esq of the Co of Dublin</div>
+            <p>Her surname became a FitzMaurice first name for the next two hundred years.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/catherine-harman">Catherine Harman</a> <span class="pill pill-family-tradition">Family tradition</span> Only daughter of William Harman of County Dublin and wife of the Hon. James FitzMaurice of Kilmihill, by the chart.</li>
+                <li><a href="family-tree.html#/person/william-harman">William Harman</a> <span class="pill pill-family-tradition">Family tradition</span> Of County Dublin. Father of Catherine, wife of the Hon. James FitzMaurice of Kilmihill, by the chart. The source of the name Harman in the family.</li>
+            </ul>
+        </details>
+        <details id="p6-james-2"><summary>Harman FitzMaurice <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Harman married Margaret daughter of Gamaliel Fitzgerald</div>
+            <p>A published family history gives 1704 to 1749. The Chancery case <a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369">Fitzmaurice v Sadlier (1846)</a> confirms the marriage: Gamaliel Fitzgerald settled his lands on it in 1732, and James and four daughters were the only children.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/harman-fitzmaurice-1704">Harman FitzMaurice</a> <span class="pill pill-probable">Probable</span> Son of the Hon. James FitzMaurice of Kilmihill. Born 26 May 1704 at Kilmihill by a published family history. Married Margaret, daughter of Gamaliel FitzGerald, in 1732. Died 1749. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/margaret-fitzgerald">Margaret FitzGerald</a> <span class="pill pill-probable">Probable</span> Wife of Harman FitzMaurice, married 17 December 1732 by a published family history. Daughter of Gamaliel FitzGerald, by the chart and the 1846 Chancery case.</li>
+                <li><a href="family-tree.html#/person/gamaliel-fitzgerald">Gamaliel FitzGerald</a> <span class="pill pill-probable">Probable</span> Father of Margaret, wife of Harman FitzMaurice, by the chart and the 1846 Chancery case, which says he held Cloghready, Coolnadown and Farranaghcrony. The first Gamaliel in the family; the name came down to Gamaliel FitzMaurice of Carlow.</li>
+            </ul>
+        </details>
+        <details id="p6-james-3"><summary>Anne FitzMaurice <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Anne, 1st to John C. Dell Esq 1725, Married 2nd to John Fitzmaurice of Springfield Castle Co Limerick</div>
+            <p>&#x27;John C. Dell&#x27; is almost certainly John O&#x27;Dell.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/anne-fitzmaurice-odell">Anne FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Daughter of the Hon. James FitzMaurice of Kilmihill, by the chart. Married first John Odell in 1725, and second her cousin John FitzMaurice of Springfield Castle.</li>
+                <li><a href="family-tree.html#/person/john-odell">John Odell</a> <span class="pill pill-family-tradition">Family tradition</span> First husband of Anne FitzMaurice, married 1725. The chart writes &#x27;John C. Dell Esq&#x27;.</li>
+                <li><a href="family-tree.html#/person/john-fitzmaurice-springfield">John FitzMaurice of Springfield Castle</a> <span class="pill pill-confirmed">Confirmed</span> Son of William FitzMaurice of Gallane. Built the Georgian mansion at Springfield Castle, County Limerick. Married Anne, daughter of the Hon. James FitzMaurice of Kilmihill, by the chart.</li>
+            </ul>
+        </details>
+        <details id="p6-james-4"><summary>James FitzMaurice, 1735 to 1813 <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">James Married 1st to Miss Moore and 2nd to Mrs Cooper by whom he had several children</div>
+            <p>A published family history names his wives as Catherine Moore (1755) and Juliana Cooper (1776). The Chancery case <a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369">Fitzmaurice v Sadlier (1846)</a> says he married Catherine Moore while still a minor, and recites a deed of 26 April 1760 naming their children Harman (the eldest), Thomas and Margaret. John of Carlow, born 1767, came after the deed.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/james-fitzmaurice-1735">James FitzMaurice</a> <span class="pill pill-probable">Probable</span> Son of Harman FitzMaurice. Born 24 June 1735, died at Carlow 14 October 1813, by a published family history. Married first Miss Moore (Catherine, 1755) and second Mrs Cooper (Juliana, 1776). Father of John FitzMaurice of Carlow. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/catherine-moore">Catherine Moore</a> <span class="pill pill-probable">Probable</span> First wife of James FitzMaurice, married 1755 by a published family history, and named in the 1846 Chancery case. The chart&#x27;s &#x27;Miss Moore&#x27;. Mother of John FitzMaurice of Carlow, by the chart.</li>
+                <li><a href="family-tree.html#/person/juliana-cooper">Juliana Cooper</a> <span class="pill pill-family-tradition">Family tradition</span> Second wife of James FitzMaurice, married 25 March 1776 by a published family history. The chart&#x27;s &#x27;Mrs Cooper, by whom he had several children&#x27;.</li>
+            </ul>
+        </details>
+        <details id="p6-james-5"><summary>Catherine, Margaret and Eleanor <span class="pill pill-unverified">Unverified</span></summary>
+            <div class="chart-words">Catherine Margaret Ellnor</div>
+            <p>Written under the Cooper marriage; the link is not certain. The 1760 deed recited in the 1846 Chancery case names a Margaret who was a daughter of the first wife, Catherine Moore.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/catherine-fitzmaurice-cooper">Catherine FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Named on the chart under James FitzMaurice&#x27;s second marriage, to Mrs Cooper. Probably one of their children. Link to parents: unverified.</li>
+                <li><a href="family-tree.html#/person/margaret-fitzmaurice-cooper">Margaret FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Named on the chart under James FitzMaurice&#x27;s second marriage, to Mrs Cooper. Probably one of their children. Link to parents: unverified.</li>
+                <li><a href="family-tree.html#/person/eleanor-fitzmaurice-cooper">Eleanor FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Named on the chart under James FitzMaurice&#x27;s second marriage, to Mrs Cooper. Probably one of their children. Link to parents: unverified.</li>
+            </ul>
+        </details>
+        <details id="p6-james-6"><summary>Harman, who married Miss Evans <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Harman married 1st to Miss Evans</div>
+            <p>Confirmed in outline by the Chancery case: the 1760 deed calls Harman the eldest son of James and Catherine Moore, and <a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-802484649">a hearing of 1848 in the same case</a> says he married Helena Maria Evans, with sons Harman the younger, born 13 November 1784, and a second son born 15 June 1789.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/harman-fitzmaurice-evans">Harman FitzMaurice</a> <span class="pill pill-probable">Probable</span> Son of James FitzMaurice and Catherine Moore, by the chart and the 1846 Chancery case. &#x27;Harman married 1st to Miss Evans.&#x27; An elder brother of John FitzMaurice of Carlow.</li>
+                <li><a href="family-tree.html#/person/miss-evans">Helena Maria Evans</a> <span class="pill pill-probable">Probable</span> First wife of Harman FitzMaurice. The chart gives only &#x27;Miss Evans&#x27;; the Chancery case gives her full name.</li>
+            </ul>
+        </details>
+        <details id="p6-james-7"><summary>John F. of Carlow, 1767 to 1840 <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">John F. Married to Henrietta Cary of Portarlington, Daughter of Robt Cary Esq, Grandson of Bishop Cary, Born 1767 Died 1840</div>
+            <p>Pat&#x27;s great-great-great-grandfather, if the chart is right. A published family history gives his birth as 9 January 1767 and his death at Killeshin, County Carlow, on 23 January 1840.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/john-fitzmaurice-carlow">John FitzMaurice of Carlow</a> <span class="pill pill-probable">Probable</span> Of Kelvin Grove, Killeshin, County Carlow (1767 to 1840). Married Henrietta Cary of Portarlington in 1797 and had twenty children, one of them John, born 1803, who is Pat&#x27;s John FitzMaurice of the Tower of London. Probable, not proved. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/henrietta-cary">Henrietta Frances Cary</a> <span class="pill pill-probable">Probable</span> Of Portarlington. Wife of John FitzMaurice of Carlow from 1797 and mother of his twenty children. Born 1778, died 18 January 1860, by a published family history.</li>
+                <li><a href="family-tree.html#/person/robert-cary">Robert Cary of Portarlington</a> <span class="pill pill-family-tradition">Family tradition</span> Father of Henrietta Cary, wife of John FitzMaurice of Carlow. &#x27;Robt Cary Esq&#x27;, grandson of Bishop Cary, says the chart. Link to parents: unverified.</li>
+                <li><a href="family-tree.html#/person/bishop-cary">Bishop Cary</a> <span class="pill pill-family-tradition">Family tradition</span> The chart&#x27;s &#x27;Bishop Cary&#x27;, grandfather of Robert Cary of Portarlington. Not identified.</li>
+            </ul>
+        </details>
+        <details id="p6-james-8"><summary>James and other children <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">James and other Children</div>
+            <ul>
+                <li><a href="family-tree.html#/person/james-fitzmaurice-other">James FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> &#x27;James and other Children&#x27; of James FitzMaurice and Miss Moore, by the chart.</li>
+            </ul>
+        </details>
+        <details id="p6-james-9"><summary>Harman, died unmarried <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Harman Died Unmarried</div>
+            <ul>
+                <li><a href="family-tree.html#/person/harman-fitzmaurice-unmarried">Harman FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Son of Harman FitzMaurice and Helena Maria Evans. &#x27;Died Unmarried&#x27;, says the chart. Very probably Harman the younger, born 13 November 1784, of the Chancery case.</li>
+            </ul>
+        </details>
+        <details id="p6-james-10"><summary>James of Old Derrig <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">James Married to Miss Thomas of Old Denis Queens County J.P.</div>
+            <p>&#x27;Old Denis&#x27; is read as Old Derrig, County Laois (then Queen&#x27;s County).</p>
+            <ul>
+                <li><a href="family-tree.html#/person/james-fitzmaurice-old-derrig">James FitzMaurice of Old Derrig</a> <span class="pill pill-family-tradition">Family tradition</span> Son of Harman FitzMaurice and Helena Maria Evans, by the chart. Possibly the plaintiff in Fitzmaurice v Sadlier, born 15 June 1789 (a lead). Married Miss Thomas &#x27;of Old Denis, Queens County, J.P.&#x27;, probably Old Derrig. Father of &#x27;Harman and a large family of sons and daughters&#x27;.</li>
+                <li><a href="family-tree.html#/person/miss-thomas">Miss Thomas</a> <span class="pill pill-family-tradition">Family tradition</span> Wife of James FitzMaurice, &#x27;of Old Denis, Queens County&#x27;, by the chart.</li>
+            </ul>
+        </details>
+        <details id="p6-james-11"><summary>Harman and a large family <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Harman and large family of sons and daughters</div>
+            <ul>
+                <li><a href="family-tree.html#/person/harman-fitzmaurice-old-derrig">Harman FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Son of James FitzMaurice and Miss Thomas: &#x27;Harman and large family of sons and daughters&#x27;, says the chart.</li>
+            </ul>
+        </details>
+        <details id="p6-james-12"><summary>Robert <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Robert</div>
+            <ul>
+                <li><a href="family-tree.html#/person/robert-fitzmaurice-1798">Robert FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 26 July 1798, died 1799. The Earl of Portarlington was a godparent. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-13"><summary>Caroline <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Caroline</div>
+            <ul>
+                <li><a href="family-tree.html#/person/caroline-fitzmaurice-1802">Caroline FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born and died on 24 May 1802. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-14"><summary>Henrietta <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Henrietta</div>
+            <ul>
+                <li><a href="family-tree.html#/person/henrietta-fitzmaurice-1800">Henrietta FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 16 July 1800. Married Robert Antoine Fleury, a barrister in Waterford, at Leighlin on 25 June 1820. Died 24 February 1878, aged 77, and buried at Mount Jerome, Dublin. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-15"><summary>John, who went to England <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">John</div>
+            <p>The line drawn from this name runs down to &#x27;married Eliza daughter of John Taylor of Birmingham&#x27;: John FitzMaurice, clerk at the Tower of London, Pat&#x27;s great-great-grandfather.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/john-fitzmaurice">John FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Clerk in the Board of Ordnance at the Tower of London, listed as a Junior Clerk under the Surveyor General from 1827 to 1841. The 1841 page was read from the image. He married Eliza Taylor at St Martin&#x27;s, Birmingham, on 3 February 1827. Father of William, John Richard and Robert William. He was probably of Holmes Street, Commercial Road, in 1830, and of Old Mint, Tower Hill, in 1834. By 1861 he was described as a gentleman. Grandma Pat&#x27;s FitzMaurice chart makes him the fourth of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, born in 1803, and traces his family back to the Lords of Kerry. That agrees with two published family histories, but no record yet proves it, so his parents are drawn with a dashed line. His death has not been found. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-16"><summary>James Harman <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">James</div>
+            <ul>
+                <li><a href="family-tree.html#/person/james-harman-fitzmaurice-1804">James Harman FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 12 June 1804; Harman FitzMaurice and James FitzMaurice were godparents. A James Harman FitzMaurice served as mate on the ship Isabella, taken off Sierra Leone in 1826, but whether that was him is not known. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-17"><summary>Mary Anne <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Maryain</div>
+            <ul>
+                <li><a href="family-tree.html#/person/mary-anne-fitzmaurice-1805">Mary Anne FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 23 June 1805. She did not marry, and died at Kelvin Grove on 22 August 1881, aged 76. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-18"><summary>Horace <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Horace</div>
+            <ul>
+                <li><a href="family-tree.html#/person/horace-fitzmaurice-1806">Horace Man FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 28 July 1806; Sir Horace Man was a godparent. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-19"><summary>William Raymond <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">William</div>
+            <ul>
+                <li><a href="family-tree.html#/person/william-raymond-fitzmaurice-1807">William Raymond FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 29 June 1807. A JP, known as the &#x27;Father of Carlow Lodge 116&#x27;. Married Anne Frances Hodson at Castletown in 1832. Died at Everton, Carlow, on 14 November 1896, aged 90. In 1854 he was a witness at a Dublin wedding in the Thomas family of Dunleckney. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-20"><summary>Robert Thomas <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Robert</div>
+            <p>Of the Ordnance Office, Dublin. His daughter Emma Frances married Samuel Dixon in 1859, possibly the source of Edward Dixon FitzMaurice&#x27;s middle name.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/robert-thomas-fitzmaurice-1808">Robert Thomas FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 2 June 1808. Married Elizabeth Georgiana Evans at St Mary&#x27;s, Lambeth, on 17 October 1833, when he was in the Ordnance Office, Dublin. Died at Surrey Lodge, Rathmines, on 31 May 1837. His daughter Emma Frances married Samuel Dixon in London in 1859. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-21"><summary>Charlotte <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Charlotte</div>
+            <ul>
+                <li><a href="family-tree.html#/person/charlotte-fitzmaurice-1809">Charlotte FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 11 May 1809. Married Peter Clarke of Carlow at St Anne&#x27;s, Carlow, on 2 February 1850. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-22"><summary>Alicia Maria <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Alice</div>
+            <ul>
+                <li><a href="family-tree.html#/person/alicia-maria-fitzmaurice-1810">Alicia Maria FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 18 July 1810. Married Guy Luther of Clonmel at Leighlin on 7 November 1832. Died 1886. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-23"><summary>Henry Rochford <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Henry</div>
+            <ul>
+                <li><a href="family-tree.html#/person/henry-rochford-fitzmaurice-1811">Henry Rochford Thomas FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 2 November 1811. Married first Amy Greene (1841) and second Leonora Farley. Emigrated to Australia and died at East Brighton, Melbourne, on 11 September 1877. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-24"><summary>Anne <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Anne</div>
+            <ul>
+                <li><a href="family-tree.html#/person/anne-fitzmaurice-1812">Anne FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 8 October 1812. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-25"><summary>Gamaliel <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Gamaliel</div>
+            <ul>
+                <li><a href="family-tree.html#/person/gamaliel-fitzmaurice-1813">Gamaliel FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 18 October 1813, the eighth son. Married Charlotte, eldest daughter of Captain James FitzMaurice of Old Derrig, at Killeshin on 20 June 1850. Died at Ballahide on 4 June 1876. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-26"><summary>Amelia <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Amelia</div>
+            <ul>
+                <li><a href="family-tree.html#/person/amelia-fitzmaurice-1814">Amelia FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 17 November 1814. Married John Church at Clontarf, Dublin, on 6 January 1847. Died 1892. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-27"><summary>George Burrel <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">George</div>
+            <ul>
+                <li><a href="family-tree.html#/person/george-burrel-fitzmaurice-1815">George Burrel FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 26 December 1815. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-28"><summary>Caroline Mary <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Caroline</div>
+            <p>The second Caroline: the first must have died young.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/caroline-mary-fitzmaurice-1817">Caroline Mary FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Baptised at Leighlin on 1 March 1817. Married John Henry Gavan, Superintendent of Police in Ceylon, at Crumlin, Dublin, on 5 September 1844. Died at Sydenham, Kent, on 16 February 1903. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-29"><summary>Augustus Burrel <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Augustus</div>
+            <ul>
+                <li><a href="family-tree.html#/person/augustus-burrel-fitzmaurice-1818">Augustus Burrel FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 1 August 1818. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-30"><summary>A child not named <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Nameless</div>
+            <p>Almost certainly a baby who died before being named.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/nameless-fitzmaurice">Nameless FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> The nineteenth of John and Henrietta FitzMaurice&#x27;s twenty children. The chart writes simply &#x27;Nameless&#x27;: almost certainly a baby who died before being named.</li>
+            </ul>
+        </details>
+        <details id="p6-james-31"><summary>Arthur <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Arthur</div>
+            <ul>
+                <li><a href="family-tree.html#/person/arthur-fitzmaurice-1819">Arthur FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born at Kelvin Grove on 12 November 1819. Married Frances (Fanny) Cary, eldest daughter of Captain Robert Cary of Portarlington, in 1842. Died at Kelvin Grove on 24 February 1892. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p6-james-32"><summary>Gamaliel and Charlotte <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Married to Charlotte Daughter of James Fitzmaurice Esq R.N.</div>
+            <p>Gamaliel married his cousin Charlotte, daughter of Captain James FitzMaurice of Old Derrig, in 1850.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/charlotte-fitzmaurice-old-derrig">Charlotte FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Wife of Gamaliel FitzMaurice, married 20 June 1850. Daughter of James FitzMaurice, R.N., of Old Derrig.</li>
+                <li><a href="family-tree.html#/person/james-fitzmaurice-rn">Captain James FitzMaurice, R.N.</a> <span class="pill pill-family-tradition">Family tradition</span> Father of Charlotte, wife of Gamaliel FitzMaurice. &#x27;James Fitzmaurice Esq R.N.&#x27; on the chart; Captain James FitzMaurice of Old Derrig in a published family history.</li>
+            </ul>
+        </details>
+    </div>
+    </section>
+
+    <section class="panel-sec" id="p7-london">
+    <h2 class="section-header">John and Eliza: the London and Birmingham family</h2>
+    <div class="prose"><p>The bottom of the James panel crosses the Irish Sea. Every name here that can be checked has been found in English records, which is the strongest sign that the chart is genuine family knowledge.</p></div>
+    <div class="chart-wrap" data-panel="p7-london" style="max-width:1000px">
+        <img src="images/chart/p7-london.jpg" alt="Part of the FitzMaurice chart: John and Eliza: the London and Birmingham family" loading="lazy">
+        <a class="spot" href="#p7-london-0" data-target="p7-london-0" style="left:3.42%;top:19.78%;width:25.39%;height:14.39%" aria-label="John FitzMaurice and Eliza Taylor"></a>
+        <a class="spot" href="#p7-london-1" data-target="p7-london-1" style="left:2.93%;top:35.25%;width:14.65%;height:15.11%" aria-label="John Richard and Anne Randell"></a>
+        <a class="spot" href="#p7-london-2" data-target="p7-london-2" style="left:19.04%;top:35.97%;width:29.79%;height:10.07%" aria-label="Robert William and Fanny Mary Falcke"></a>
+        <a class="spot" href="#p7-london-3" data-target="p7-london-3" style="left:44.43%;top:8.99%;width:44.43%;height:8.99%" aria-label="Gamaliel&#x27;s line"></a>
+        <a class="spot" href="#p7-london-4" data-target="p7-london-4" style="left:52.73%;top:37.77%;width:36.13%;height:7.19%" aria-label="Gamaliel&#x27;s daughters"></a>
+        <a class="spot" href="#p7-london-5" data-target="p7-london-5" style="left:15.62%;top:50.36%;width:9.28%;height:17.99%" aria-label="William and Isabel Vernon"></a>
+        <a class="spot" href="#p7-london-6" data-target="p7-london-6" style="left:24.90%;top:50.36%;width:4.88%;height:17.99%" aria-label="Ada and Edward Kendrick"></a>
+        <a class="spot" href="#p7-london-7" data-target="p7-london-7" style="left:29.79%;top:50.36%;width:3.91%;height:17.99%" aria-label="Rupert and Isabel Bennion"></a>
+        <a class="spot" href="#p7-london-8" data-target="p7-london-8" style="left:33.69%;top:50.36%;width:4.88%;height:17.99%" aria-label="Harry and Miss Harris"></a>
+        <a class="spot" href="#p7-london-9" data-target="p7-london-9" style="left:42.48%;top:50.36%;width:3.42%;height:17.99%" aria-label="Arthur"></a>
+        <a class="spot" href="#p7-london-10" data-target="p7-london-10" style="left:45.90%;top:50.36%;width:3.42%;height:17.99%" aria-label="Walter and Ellen May"></a>
+        <a class="spot" href="#p7-london-11" data-target="p7-london-11" style="left:51.27%;top:50.36%;width:8.30%;height:17.99%" aria-label="Edward and Edith"></a>
+        <a class="spot" href="#p7-london-12" data-target="p7-london-12" style="left:24.90%;top:88.13%;width:4.88%;height:8.99%" aria-label="John, son of Rupert"></a>
+        <a class="spot" href="#p7-london-13" data-target="p7-london-13" style="left:36.13%;top:86.33%;width:4.39%;height:7.91%" aria-label="Mary, daughter of Rupert"></a>
+        <a class="spot" href="#p7-london-14" data-target="p7-london-14" style="left:42.97%;top:83.45%;width:5.37%;height:7.19%" aria-label="Robert, son of Walter"></a>
+        <a class="spot" href="#p7-london-15" data-target="p7-london-15" style="left:53.22%;top:83.45%;width:5.37%;height:7.19%" aria-label="Patrick, son of Walter"></a>
+        <a class="spot" href="#p7-london-16" data-target="p7-london-16" style="left:61.04%;top:73.74%;width:6.35%;height:8.99%" aria-label="Marjorie"></a>
+        <a class="spot" href="#p7-london-17" data-target="p7-london-17" style="left:68.85%;top:73.74%;width:4.88%;height:8.99%" aria-label="Robert (Bob)"></a>
+        <a class="spot" href="#p7-london-18" data-target="p7-london-18" style="left:77.64%;top:73.74%;width:4.88%;height:8.99%" aria-label="Baron, Pat&#x27;s father"></a>
+        <a class="spot" href="#p7-london-19" data-target="p7-london-19" style="left:84.47%;top:73.74%;width:11.23%;height:8.99%" aria-label="Eileen Sybil"></a>
+    </div>
+    <div class="entries">
+        <details id="p7-london-0"><summary>John FitzMaurice and Eliza Taylor <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">married Eliza daughter of John Taylor of Birmingham</div>
+            <p>John FitzMaurice, later a clerk in the Ordnance Office at the Tower of London, married Eliza Taylor at St Martin&#x27;s, Birmingham, on 3 February 1827, with a John Taylor as witness. The chart is the only place her father is named.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/john-fitzmaurice">John FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Clerk in the Board of Ordnance at the Tower of London, listed as a Junior Clerk under the Surveyor General from 1827 to 1841. The 1841 page was read from the image. He married Eliza Taylor at St Martin&#x27;s, Birmingham, on 3 February 1827. Father of William, John Richard and Robert William. He was probably of Holmes Street, Commercial Road, in 1830, and of Old Mint, Tower Hill, in 1834. By 1861 he was described as a gentleman. Grandma Pat&#x27;s FitzMaurice chart makes him the fourth of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, born in 1803, and traces his family back to the Lords of Kerry. That agrees with two published family histories, but no record yet proves it, so his parents are drawn with a dashed line. His death has not been found. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/eliza-fitzmaurice">Eliza FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Eliza Taylor of St Martin&#x27;s parish, Birmingham. She married John FitzMaurice there on 3 February 1827. Mother of William, John Richard and Robert William. The family chart names her father as John Taylor of Birmingham. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/john-taylor-birmingham">John Taylor of Birmingham</a> <span class="pill pill-probable">Probable</span> Father of Eliza Taylor, wife of John FitzMaurice: &#x27;Eliza daughter of John Taylor of Birmingham&#x27;, says the chart. A John Taylor witnessed their wedding at St Martin&#x27;s, Birmingham, in 1827.</li>
+            </ul>
+        </details>
+        <details id="p7-london-1"><summary>John Richard and Anne Randell <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">John Richard married Anne Randell Guernsey</div>
+            <p>The marriage is in the GRO index, Lambeth, December quarter 1857, and Anne was born in Guernsey.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/john-richard-fitzmaurice">John Richard FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Baptised 4 November 1829 at St Dunstan&#x27;s, Stepney, son of John, a clerk in the Ordnance Office, and Eliza. In 1851 he was a surveyor lodging in Birmingham with his brother Robert William. By 1861 he was married to Anne, born in Guernsey, and living at Edgbaston, where in 1871, at Pershore Road, he gave his birthplace as the Tower of London. The family chart and the 1857 marriage index name his wife as Anne Randell.</li>
+                <li><a href="family-tree.html#/person/anne-randell">Anne Randell</a> <span class="pill pill-probable">Probable</span> Of Guernsey. Wife of John Richard FitzMaurice: married in Lambeth at the end of 1857. The chart, the marriage index and the 1861 and 1871 censuses agree.</li>
+            </ul>
+        </details>
+        <details id="p7-london-2"><summary>Robert William and Fanny Mary Falcke <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Robert William married Fanny Mary daughter of William Gotleb Falcke</div>
+            <p>Matches their marriage on 14 September 1861, already on the site.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/robert-william-fitzmaurice">Robert W. FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Baptised 30 September 1832 at St Dunstan&#x27;s, Stepney, son of John and Eliza. Surveyor, later a granite merchant and contractor. In 1879 he was a stone merchant in the Birmingham firm of Jones and Fitzmaurice, who probably opened the Cliffe Hill granite quarry at Markfield, Leicestershire. Married Fanny Mary Falcke in 1861. Died 10 May 1895 at Edgbaston.</li>
+                <li><a href="family-tree.html#/person/fanny-mary-falcke">Fanny Mary Falcke</a> <span class="pill pill-confirmed">Confirmed</span> Born 3 December 1836 and baptised 29 January 1837 at St Mary&#x27;s, Battersea, youngest child of William Gottlob Falcke, potter, and Elizabeth. Died 25 October 1917 at Erdington.</li>
+                <li><a href="family-tree.html#/person/william-gottlob-falcke">William G. Falcke</a> <span class="pill pill-confirmed">Confirmed</span> Potter at Battersea, born abroad about 1793. Father of Fanny Mary. Buried at St Mary&#x27;s, Battersea, on 27 August 1849, aged 56.</li>
+            </ul>
+        </details>
+        <details id="p7-london-3"><summary>Gamaliel&#x27;s line <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Married to Charlotte Daughter of James Fitzmaurice Esq R.N.</div>
+            <ul>
+                <li><a href="family-tree.html#/person/gamaliel-fitzmaurice-1813">Gamaliel FitzMaurice</a> <span class="pill pill-probable">Probable</span> One of the twenty children of John FitzMaurice of Carlow and Henrietta Cary, and so, if the chart is right, a brother or sister of Pat&#x27;s John FitzMaurice of the Tower of London. Born 18 October 1813, the eighth son. Married Charlotte, eldest daughter of Captain James FitzMaurice of Old Derrig, at Killeshin on 20 June 1850. Died at Ballahide on 4 June 1876. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-4"><summary>Gamaliel&#x27;s daughters <span class="pill pill-family-tradition">Family tradition</span></summary>
+            <div class="chart-words">Harriet Charlotte Agnes Eva Adeline</div>
+            <p>Family tradition; not yet checked in Irish records.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/harriet-fitzmaurice-gamaliel">Harriet FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Daughter of Gamaliel FitzMaurice and Charlotte, by the chart.</li>
+                <li><a href="family-tree.html#/person/charlotte-fitzmaurice-gamaliel">Charlotte FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Daughter of Gamaliel FitzMaurice and Charlotte, by the chart.</li>
+                <li><a href="family-tree.html#/person/agnes-fitzmaurice-gamaliel">Agnes FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Daughter of Gamaliel FitzMaurice and Charlotte, by the chart.</li>
+                <li><a href="family-tree.html#/person/eva-fitzmaurice-gamaliel">Eva FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Daughter of Gamaliel FitzMaurice and Charlotte, by the chart.</li>
+                <li><a href="family-tree.html#/person/adeline-fitzmaurice-gamaliel">Adeline FitzMaurice</a> <span class="pill pill-family-tradition">Family tradition</span> Daughter of Gamaliel FitzMaurice and Charlotte, by the chart.</li>
+            </ul>
+        </details>
+        <details id="p7-london-5"><summary>William and Isabel Vernon <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">William married ... Isabel Vernon</div>
+            <p>The chart draws three children under William but does not name them.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/william-robert-fitzmaurice">William R. FitzMaurice</a> <span class="pill pill-probable">Probable</span> Probably a son of Robert William and Fanny Mary. His birth was registered in the King&#x27;s Norton district in the summer of 1862, mother&#x27;s maiden name Falcke. He is not in the household in 1871. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/isabel-vernon">Isabel Vernon</a> <span class="pill pill-family-tradition">Family tradition</span> Wife of William FitzMaurice, Robert William&#x27;s eldest son, by the chart. &#x27;William ... married Deria[?] Isabel Vernon.&#x27; No marriage has been found yet.</li>
+            </ul>
+        </details>
+        <details id="p7-london-6"><summary>Ada and Edward Kendrick <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Ada married Edward Kendrick</div>
+            <p>GRO index: Aston, June quarter 1886.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/eliza-ada-fitzmaurice">Eliza Ada FitzMaurice</a> <span class="pill pill-probable">Probable</span> Probably a daughter of Robert William and Fanny Mary. With them at Aston in 1871 and 1881. She married Edward Kendrick at Aston in 1886. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/edward-kendrick">Edward Kendrick</a> <span class="pill pill-probable">Probable</span> Husband of Ada (Eliza Ada) FitzMaurice: married at Aston in the spring of 1886. The chart and the marriage index agree.</li>
+            </ul>
+        </details>
+        <details id="p7-london-7"><summary>Rupert and Isabel Bennion <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Rupert married Isabel Bennion</div>
+            <ul>
+                <li><a href="family-tree.html#/person/john-rupert-fitzmaurice">John Rupert FitzMaurice</a> <span class="pill pill-probable">Probable</span> Probably a son of Robert William and Fanny Mary. Called Rupert J. in 1871. He acquired the Cliffe Hill granite quarry at Markfield from his father in 1891, reopened it, and the Cliffe Hill Granite Company was formed in 1894. A quarry owner in 1895, and one of his father&#x27;s executors. Died at Leicester on 21 September 1949. He married Isabel Bennion in 1896 (she died in 1905) and Maria Adelaide Wood in 1907. His only son, John Herbert, was killed in France in 1918. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/isabel-bennion">Isabel FitzMaurice (Bennion)</a> <span class="pill pill-probable">Probable</span> First wife of John Rupert FitzMaurice, married in 1896, and mother of John Herbert and Mary Isabel. Probably the daughter of Herbert Bennion of Weeford, near Lichfield. The quarry engine Isabel, delivered in 1897, was named after her. She died in 1905, aged 35. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-8"><summary>Harry and Miss Harris <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Harry married Miss Harris</div>
+            <p>This settles that Harry was a son of Robert William. Two children are drawn but not named.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/harry-fitzmaurice">Harry FitzMaurice</a> <span class="pill pill-probable">Probable</span> A boy aged 5 in Robert and Fanny&#x27;s household at Little Bromwich in 1871. Grandma Pat&#x27;s FitzMaurice chart names him as their son, between Rupert and Arthur, and says he married a Miss Harris and had two children. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/miss-harris">Miss Harris</a> <span class="pill pill-family-tradition">Family tradition</span> Wife of Harry FitzMaurice, by the chart, which shows two children. Her first name is not given and the marriage has not been found.</li>
+            </ul>
+        </details>
+        <details id="p7-london-9"><summary>Arthur <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Arthur</div>
+            <ul>
+                <li><a href="family-tree.html#/person/arthur-percy-fitzmaurice">Arthur Percy FitzMaurice</a> <span class="pill pill-probable">Probable</span> Probably a son of Robert William and Fanny Mary, born at Aston in the summer of 1867. He is with them in 1871. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-10"><summary>Walter and Ellen May <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Walter married Ellen May</div>
+            <p>GRO index: King&#x27;s Norton, March quarter 1895.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/walter-fitzmaurice">Walter FitzMaurice</a> <span class="pill pill-probable">Probable</span> Probably a son of Robert William and Fanny Mary. With them in 1871 and 1881. A contractor, and an executor of his father, in 1895. He married Ellen Mabel May in 1895; their sons were Robert and Patrick. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/ellen-mabel-may">Ellen Mabel May</a> <span class="pill pill-probable">Probable</span> Wife of Walter FitzMaurice: married in the King&#x27;s Norton district early in 1895. The chart calls her Ellen May.</li>
+            </ul>
+        </details>
+        <details id="p7-london-11"><summary>Edward and Edith <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Edward married Edith Spencer</div>
+            <p>Edward Dixon FitzMaurice, Pat&#x27;s grandfather. &#x27;Edith Spencer&#x27; matches his 1897 marriage to Edith Madeline Spencer.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/edward-dixon-fitzmaurice">Edward Dixon FitzMaurice</a> <span class="pill pill-probable">Probable</span> Born 21 October 1872 and baptised at Ward End, Aston, on 19 June 1873, son of William and Fanny Mary Fitzmaurice. An engineer all his working life. He married Edith Madeline Spencer at St Matthew&#x27;s, Brixton, on 2 August 1897. Their son Baron Reginald was baptised at the Ascension, Balham Hill, on 21 August 1904. He lived in Cape Town from 1916 to about 1923. He died on 7 June 1928, probably aged 55, and was buried at Chingford Mount. He was not a son of the Earls of Orkney. Link to parents: probable.</li>
+                <li><a href="family-tree.html#/person/edith-madeleine-fitzmaurice">Edith Madeline FitzMaurice</a> <span class="pill pill-probable">Probable</span> Reg&#x27;s mother, not his sister. Edith Madeline Spencer married Edward Dixon FitzMaurice on 2 August 1897. She was probably born about 1866 to 1869 in Islington. She probably died in the Bridge district of Kent in early 1929, aged 61. She was probably in South Africa from about 1916 to 1925. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-12"><summary>John, son of Rupert <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">John</div>
+            <ul>
+                <li><a href="family-tree.html#/person/john-herbert-fitzmaurice">John Herbert FitzMaurice</a> <span class="pill pill-probable">Probable</span> Probably the only son of John Rupert FitzMaurice and his first wife Isabel, daughter of Herbert Bennion of Weeford. Born at Leicester on 23 June 1898, head boy at Shrewsbury School, he served in France with the 6th King&#x27;s Shropshire Light Infantry, was reported wounded and missing near St Quentin on 25 March 1918, and is named on the Pozieres Memorial on the Somme; he was at Shrewsbury School until 1916 and is not shown at the 1916 Battle of the Somme. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-13"><summary>Mary, daughter of Rupert <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Mary</div>
+            <p>She married her cousin Robert, Walter&#x27;s son, in 1926.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/mary-isabel-fitzmaurice">Mary Isabel FitzMaurice</a> <span class="pill pill-probable">Probable</span> Probably the daughter of John Rupert FitzMaurice and Isabel, born at Leicester in 1899. The family chart names her as Mary. She probably married her first cousin Robert FitzMaurice, Walter&#x27;s son, at Nottingham in 1926. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-14"><summary>Robert, son of Walter <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Robert</div>
+            <p>Born 1896, Birmingham. Married his cousin Mary Isabel in 1926.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/robert-fitzmaurice-1896">Robert FitzMaurice</a> <span class="pill pill-probable">Probable</span> Son of Walter FitzMaurice and Ellen May, by the chart. Probably born early 1896 at Birmingham. Probably married his cousin Mary Isabel FitzMaurice at Nottingham in 1926. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-15"><summary>Patrick, son of Walter <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Patrick</div>
+            <ul>
+                <li><a href="family-tree.html#/person/patrick-fitzmaurice-1900">Patrick FitzMaurice</a> <span class="pill pill-probable">Probable</span> Son of Walter FitzMaurice and Ellen May, by the chart. Probably born in the King&#x27;s Norton district in the spring of 1900. Probably married Winifred J. Ward at Stratford-on-Avon in 1931. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-16"><summary>Marjorie <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Marjorie</div>
+            <ul>
+                <li><a href="family-tree.html#/person/edith-marjorie-fitzmaurice">Edith Marjorie FitzMaurice</a> <span class="pill pill-probable">Probable</span> Reg&#x27;s elder sister, named after her mother. Probably born in late 1899 in the Greenwich district, and died the next summer in the Lewisham district, under a year old. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-17"><summary>Robert (Bob) <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Robert</div>
+            <ul>
+                <li><a href="family-tree.html#/person/bob-fitzmaurice">Edward Robert FitzMaurice</a> <span class="pill pill-probable">Probable</span> Reg&#x27;s brother, called Bob. Edward Robert FitzMaurice, born in the Lambeth district in 1901. He married in Cape Town in 1925 and died at Port Elizabeth on 7 May 1981. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-18"><summary>Baron, Pat&#x27;s father <span class="pill pill-probable">Probable</span></summary>
+            <div class="chart-words">Baron</div>
+            <p>Baron Reginald FitzMaurice, Grandma Pat&#x27;s father. The chart ends with his generation.</p>
+            <ul>
+                <li><a href="family-tree.html#/person/reg-fitzmaurice">Baron Reginald FitzMaurice</a> <span class="pill pill-probable">Probable</span> Pat&#x27;s father. Baron is his forename, not a title. He was baptised on 21 August 1904 at the Ascension, Balham Hill, the son of Edward Dixon and Edith Madeline Fitzmaurice. He was probably born on 26 May 1904 in the Wandsworth district. He probably married Lilian Maud Mary Bennett in late 1927. He died on 31 March 1977. Link to parents: probable.</li>
+            </ul>
+        </details>
+        <details id="p7-london-19"><summary>Eileen Sybil <span class="pill pill-confirmed">Confirmed</span></summary>
+            <div class="chart-words">Eileen Sybil</div>
+            <ul>
+                <li><a href="family-tree.html#/person/eileen-sybil-fitzmaurice">Eileen Sybil FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span> Reg&#x27;s younger sister, called Auntie Babs (confirmed by the family). Born late 1907 in the Blean district of Kent, daughter of Edward Dixon and Edith Madeline. She probably sailed to Cape Town in 1916, married Leslie Hugh Simmons at Staines in the summer of 1936, and probably died at Canterbury in early 1996.</li>
+            </ul>
+        </details>
+    </div>
+    </section>
+
+    <h2 class="section-header" id="where-the-chart-is-wrong">Where the chart and the records disagree</h2>
+    <div class="prose"><p>A good chart is still a copy of a copy. These are the places where it differs from published sources. None of them touches the London end.</p></div>
+    <div class="entries">
+        <details><summary>Thomas, 1st Earl of Kerry</summary><p>The chart says he died in 1737. Wikipedia gives 16 March 1741; 1737 is the year his wife Anne died.</p></details>
+        <details><summary>Gerald FitzWalter&#x27;s sons</summary><p>The chart makes Maurice the eldest and William the second son. Wikipedia makes William the elder.</p></details>
+        <details><summary>Raymond le Gros and Basilia</summary><p>The chart descends the Lords of Kerry from Raymond&#x27;s son Maurice. Wikipedia says Raymond and Basilia had no children.</p></details>
+        <details><summary>Patrick, 17th Lord</summary><p>The chart says he died in 1610; Wikipedia gives 1600.</p></details>
+        <details><summary>Lady Anne and the Knight of Kerry</summary><p>The chart gives 1761 for her marriage; other sources give 1764.</p></details>
+        <details><summary>Lord Shelburne&#x27;s second wife</summary><p>The chart says Lady Mary FitzPatrick. She was Lady Louisa FitzPatrick. It also calls him the 1st Earl of Shelburne; he was the 2nd.</p></details>
+        <details><summary>Kilmihill</summary><p>The chart puts Kilmihill in County Limerick. Kilmihil is in County Clare.</p></details>
+        <details><summary>John of Springfield&#x27;s wife</summary><p>The chart says Anne, daughter of James of Kilmihill. Some pedigrees say Catherine Odell. The chart&#x27;s own entry for Anne says she married first John &#x27;C. Dell&#x27;, which suggests the two accounts describe one woman.</p></details>
+        <details><summary>Lady Muskerry&#x27;s father</summary><p>The chart makes Anne the daughter of Captain John FitzMaurice. Wikipedia makes her the daughter of John FitzMaurice of Springfield.</p></details>
+        <details><summary>Margaret, daughter of James</summary><p>The chart writes &#x27;Catherine Margaret Ellnor&#x27; under James&#x27;s second marriage, to Mrs Cooper. The Chancery case Fitzmaurice v Sadlier (1846) recites a deed of 1760 naming a daughter Margaret born to his first wife, Catherine Moore. Either there were two Margarets, or these names belong to the first marriage.</p></details>
+        <details><summary>John F. of Carlow&#x27;s mother</summary><p>The chart puts him under James&#x27;s first wife, Miss Moore. thepeerage.com makes him a son of Juliana Cooper, but he was born nine years before that marriage, so the chart is more likely right.</p></details>
+        <details><summary>Old Denis</summary><p>The chart writes &#x27;Old Denis Queens County&#x27;. The published family history has Old Derrig, Queen&#x27;s County, now County Laois.</p></details>
+        <details><summary>The date of the copy</summary><p>The sheet is stamped &#x27;COPY 10-7-05&#x27;, but it names Eileen Sybil, born in 1907. Either the stamp is from 2005, or the date was read wrongly.</p></details>
+    </div>
+    <h2 class="section-header" id="read-more">Read more</h2>
+    <div class="prose">
+        <p><a href="windsor-to-kerry.html">From Windsor to Kerry</a>: Walter FitzOther, the keeper of the keys, and the Lords of Kerry.</p>
+        <p><a href="carlow-to-london.html">From Carlow to the Tower of London</a>: James of Kilmihill, the Carlow family of twenty children, and John FitzMaurice who moved to England.</p>
+        <p><a href="kerry-cousins.html">Cousins of a Prime Minister and the Earls of Orkney</a>: what the chart says about the Lansdownes and the Orkney FitzMaurices, and what it does not.</p>
+        <p class="note">Sources: the chart itself, photographed in December 2026; Wikipedia articles on each titled person; the FitzMaurice family history at fitzmaurice-family.com; thepeerage.com; and the GRO indexes through FreeBMD. Full citations are on the <a href="sources.html">sources page</a> and on each person's profile.</p>
+    </div>
+</div>
+<script>
+document.getElementById('navToggle').addEventListener('click', function () {
+    document.getElementById('navLinks').classList.toggle('open');
+});
+(function () {
+    var t = document.getElementById('spotToggle');
+    t.addEventListener('change', function () { document.body.classList.toggle('hide-spots', !t.checked); });
+    function mark(id) {
+        document.querySelectorAll('.spot.is-on').forEach(function (s) { s.classList.remove('is-on'); });
+        document.querySelectorAll('.spot[data-target="' + id + '"]').forEach(function (s) { s.classList.add('is-on'); });
+    }
+    function openEntry(id, scroll) {
+        var d = document.getElementById(id);
+        if (!d || d.tagName !== 'DETAILS') return;
+        d.open = true; mark(id);
+        d.classList.add('flash'); setTimeout(function () { d.classList.remove('flash'); }, 1600);
+        if (scroll) d.scrollIntoView({behavior: 'smooth', block: 'start'});
+    }
+    document.querySelectorAll('.spot[data-target]').forEach(function (s) {
+        s.addEventListener('click', function (ev) { ev.preventDefault(); var id = s.getAttribute('data-target'); history.replaceState(null, '', '#' + id); openEntry(id, true); });
+    });
+    document.querySelectorAll('.entries details[id]').forEach(function (d) {
+        d.addEventListener('toggle', function () { if (d.open) mark(d.id); });
+    });
+    if (location.hash) openEntry(location.hash.slice(1), true);
+})();
+</script>
+<script src="stuart.js" data-widget defer></script>
+</body>
+</html>

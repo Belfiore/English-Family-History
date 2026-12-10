@@ -2297,6 +2297,277 @@
    "changeNote": "Confirms what the site already said about the 1941 deaths. The register gives Rosina's birth year as 1882; her birth certificate gives 14 November 1881, which is kept. Ledger C0933, C0935, C0936.",
    "image": "images/records/s61/cwgc-henry-george-andrews.png",
    "imageAlt": "Fold3 index record for Andrews, Henry George, Civilian War Dead, highlighted"
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-the-chart",
+   "personIds": [
+    "john-fitzmaurice",
+    "reg-fitzmaurice",
+    "patricia-andrews"
+   ],
+   "headline": "A hand-drawn FitzMaurice family chart was found in Grandma Pat's documents. It runs from Walter FitzOtho, keeper of Windsor Castle, through twenty Lords of Kerry to Pat's father Baron and his brother and sisters. Every one of its 133 new people is now on the tree.",
+   "findType": "record",
+   "source": {
+    "text": "Grandma Pat's FitzMaurice chart, a hand-lettered family pedigree stamped 'COPY 10-7-05', photographed December 2026",
+    "url": "fitzmaurice-chart.html"
+   },
+   "confidence": "family tradition",
+   "changeNote": "The chart is a family pedigree, not a record. Each person carries their own label.",
+   "image": "images/chart/fitzmaurice-chart-thumb.jpg",
+   "imageAlt": "The whole FitzMaurice family chart"
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-carlow-parents",
+   "personIds": [
+    "john-fitzmaurice",
+    "john-fitzmaurice-carlow",
+    "henrietta-cary"
+   ],
+   "headline": "The chart lists John FitzMaurice as the fourth of the twenty children of John FitzMaurice of Carlow (1767 to 1840) and Henrietta Cary, agreeing with the published Carlow family history. John's parents are now drawn on the tree, with a dashed line.",
+   "findType": "connection",
+   "source": {
+    "text": "Grandma Pat's FitzMaurice chart, a hand-lettered family pedigree stamped 'COPY 10-7-05', photographed December 2026",
+    "url": "fitzmaurice-chart.html"
+   },
+   "confidence": "probable",
+   "changeNote": "Before this the Carlow origin was described but not drawn. No record yet names John's father.",
+   "image": "images/chart/p6-james.jpg",
+   "imageAlt": "The James panel of the chart"
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-john-taylor",
+   "personIds": [
+    "eliza-fitzmaurice",
+    "john-taylor-birmingham"
+   ],
+   "headline": "Eliza Taylor's father is named for the first time: 'Eliza daughter of John Taylor of Birmingham'. A John Taylor witnessed her wedding at St Martin's, Birmingham, in 1827.",
+   "findType": "person",
+   "source": {
+    "text": "Grandma Pat's FitzMaurice chart, a hand-lettered family pedigree stamped 'COPY 10-7-05', photographed December 2026",
+    "url": "fitzmaurice-chart.html"
+   },
+   "confidence": "probable",
+   "image": "images/chart/p7-london.jpg",
+   "imageAlt": "The London part of the chart"
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-anne-randell",
+   "personIds": [
+    "john-richard-fitzmaurice",
+    "anne-randell"
+   ],
+   "headline": "John Richard FitzMaurice married Anne Randell of Guernsey, as the chart says: the GRO index has them at Lambeth in the December quarter of 1857 (1d 633), and the 1861 and 1871 censuses give her birthplace as Guernsey.",
+   "findType": "record",
+   "source": {
+    "text": "FreeBMD, GRO marriage and birth indexes, searched 10 December 2026",
+    "url": "https://www.freebmd.org.uk/cgi/search.pl"
+   },
+   "confidence": "probable"
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-kendrick",
+   "personIds": [
+    "eliza-ada-fitzmaurice",
+    "edward-kendrick"
+   ],
+   "headline": "Ada FitzMaurice married Edward Kendrick, as the chart says: Aston, June quarter 1886 (6d 418).",
+   "findType": "record",
+   "source": {
+    "text": "FreeBMD, GRO marriage and birth indexes, searched 10 December 2026",
+    "url": "https://www.freebmd.org.uk/cgi/search.pl"
+   },
+   "confidence": "probable"
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-ellen-may",
+   "personIds": [
+    "walter-fitzmaurice",
+    "ellen-mabel-may",
+    "robert-fitzmaurice-1896",
+    "patrick-fitzmaurice-1900"
+   ],
+   "headline": "Walter FitzMaurice married Ellen Mabel May at King's Norton early in 1895 (6c 479). Their sons Robert and Patrick, named on the chart, were born in 1896 and 1900.",
+   "findType": "record",
+   "source": {
+    "text": "FreeBMD, GRO marriage and birth indexes, searched 10 December 2026",
+    "url": "https://www.freebmd.org.uk/cgi/search.pl"
+   },
+   "confidence": "probable"
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-cousin-marriage",
+   "personIds": [
+    "robert-fitzmaurice-1896",
+    "mary-isabel-fitzmaurice"
+   ],
+   "headline": "Two first cousins on the chart married each other: Robert, Walter's son, and Mary Isabel, Rupert's daughter, at Nottingham in the December quarter of 1926 (7b 693).",
+   "findType": "connection",
+   "source": {
+    "text": "FreeBMD, GRO marriage and birth indexes, searched 10 December 2026",
+    "url": "https://www.freebmd.org.uk/cgi/search.pl"
+   },
+   "confidence": "probable"
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-harry",
+   "personIds": [
+    "harry-fitzmaurice",
+    "miss-harris"
+   ],
+   "headline": "Harry, aged 5 in the 1871 census, is confirmed by the chart as a son of Robert William and Fanny Mary. He married a Miss Harris and had two children.",
+   "findType": "person",
+   "source": {
+    "text": "Grandma Pat's FitzMaurice chart, a hand-lettered family pedigree stamped 'COPY 10-7-05', photographed December 2026",
+    "url": "fitzmaurice-chart.html"
+   },
+   "confidence": "probable",
+   "changeNote": "Settles his place in the family; his marriage has not been found yet."
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-orkney-cousins",
+   "personIds": [
+    "cecil-8th",
+    "thomas-fitzmaurice-mp",
+    "lansdowne",
+    "kerry-lord-20"
+   ],
+   "headline": "The Orkney connection explained: the chart names 'The Honorable Thomas Fitzmaurice Married to The Countess of Orkney' in the family of the 1st Earl of Kerry. If the chart is right, the FitzMaurice Earls of Orkney and Lord Shelburne the Prime Minister were Pat's distant cousins through William, 20th Lord of Kerry (died 1697), not her ancestors.",
+   "findType": "connection",
+   "source": {
+    "text": "Grandma Pat's FitzMaurice chart, a hand-lettered family pedigree stamped 'COPY 10-7-05', photographed December 2026",
+    "url": "fitzmaurice-chart.html"
+   },
+   "confidence": "probable",
+   "changeNote": "Replaces the dashed 'suspected relative' link to Cecil. A descent from the Earls of Orkney stays ruled out.",
+   "image": "images/chart/p4-thomas.jpg",
+   "imageAlt": "The Lansdowne panel of the chart"
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-keeper-of-the-keys",
+   "personIds": [
+    "walter-fitzother"
+   ],
+   "headline": "The 'keeper of the keys' story most likely belongs to the first name on the chart: Walter FitzOther, Constable of Windsor Castle under William the Conqueror.",
+   "findType": "person",
+   "source": {
+    "text": "Grandma Pat's FitzMaurice chart, a hand-lettered family pedigree stamped 'COPY 10-7-05', photographed December 2026",
+    "url": "fitzmaurice-chart.html"
+   },
+   "confidence": "family tradition",
+   "changeNote": "Walter is a real, well recorded man; the descent from him rests on the chart and on old printed pedigrees.",
+   "image": "photos/thumbs/chart-windsor-vorsterman.jpg",
+   "imageAlt": "A View of Windsor Castle, about 1680"
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-dixon",
+   "personIds": [
+    "robert-thomas-fitzmaurice-1808",
+    "edward-dixon-fitzmaurice"
+   ],
+   "headline": "A possible source for Edward Dixon FitzMaurice's middle name: his father's first cousin Emma Frances, daughter of Robert Thomas FitzMaurice of the Carlow family, married Samuel Dixon in London in 1859.",
+   "findType": "connection",
+   "source": {
+    "text": "FitzMaurice family history, Carlow page, and the 1859 marriage register already on the site",
+    "url": "falcke.html#a-carlow-origin-likely-but-not-proved"
+   },
+   "confidence": "unverified",
+   "changeNote": "An idea to test, not a finding."
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "sadlier-harman-margaret",
+   "personIds": [
+    "harman-fitzmaurice-1704",
+    "margaret-fitzgerald",
+    "gamaliel-fitzgerald"
+   ],
+   "headline": "Found the Chancery case Fitzmaurice v Sadlier (1846): it confirms that Harman FitzMaurice married Margaret, daughter of Gamaliel Fitzgerald, under a settlement of 1732, and that James was their only son.",
+   "findType": "record",
+   "sourceId": "fitzmaurice-v-sadlier-1846",
+   "source": {
+    "text": "Fitzmaurice v. Sadlier, Court of Chancery (Ireland), 1846, Irish Equity Reports vol. 9 p. 595 (free preview on vLex Ireland)",
+    "url": "https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369"
+   },
+   "confidence": "probable",
+   "changeNote": "Margaret FitzGerald and Gamaliel FitzGerald move from family tradition to probable: the chart and the court report agree."
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "sadlier-james-catherine-moore",
+   "personIds": [
+    "james-fitzmaurice-1735",
+    "catherine-moore",
+    "harman-fitzmaurice-evans"
+   ],
+   "headline": "The same case shows James FitzMaurice married Catherine Moore while still a minor, and that by 1760 they had two sons, Harman and Thomas, and a daughter, Margaret.",
+   "findType": "record",
+   "sourceId": "fitzmaurice-v-sadlier-1846",
+   "source": {
+    "text": "Fitzmaurice v. Sadlier, Court of Chancery (Ireland), 1846, Irish Equity Reports vol. 9 pp. 595 to 597, reciting the deed of 26 April 1760",
+    "url": "https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369"
+   },
+   "confidence": "probable",
+   "changeNote": "Catherine Moore and her son Harman move from family tradition to probable. John of Carlow, born in 1767, is not named in the free pages."
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "sadlier-helena-maria-evans",
+   "personIds": [
+    "miss-evans",
+    "harman-fitzmaurice-evans",
+    "harman-fitzmaurice-unmarried"
+   ],
+   "headline": "The chart's 'Miss Evans' was Helena Maria Evans: a hearing of 1848 says Harman FitzMaurice married her, and their sons were Harman the younger, born 13 November 1784, and a second son born 15 June 1789.",
+   "findType": "record",
+   "sourceId": "fitzmaurice-v-sadlier-1848",
+   "source": {
+    "text": "Fitzmaurice v. Sadlier, Rolls Court (Ireland), judgment 17 April 1848 (free preview on vLex Ireland)",
+    "url": "https://ie.vlex.com/vid/fitzmaurice-v-sadlier-802484649"
+   },
+   "confidence": "probable",
+   "changeNote": "Her name and her elder son's birth date are new to the site."
+  },
+  {
+   "found": "2026-12-10",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "sadlier-old-derrig-lead",
+   "personIds": [
+    "james-fitzmaurice-old-derrig"
+   ],
+   "headline": "A lead: the plaintiff in Fitzmaurice v Sadlier, born 15 June 1789, may be James FitzMaurice of Old Derrig, and in 1902 the Fitzmaurice Estate still had a Queen's County portion.",
+   "findType": "connection",
+   "sourceId": "hansard-1902-fitzmaurice-estate",
+   "source": {
+    "text": "Fitzmaurice v. Sadlier (Rolls, 1848) and Hansard, House of Commons, 20 March 1902, vol 105 cc559-60",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1902/mar/20/fitzmaurice-estate"
+   },
+   "confidence": "unverified",
+   "changeNote": "An idea to test, not a finding."
   }
  ]
 }

@@ -252,7 +252,11 @@ const ok = (m) => console.log('  ok   ' + m);
                 want.forEach(([a, b, l]) => { const g = r(a, b); if (g !== l) out.push(`${a} -> ${b}: "${g}", expected "${l}"`); });
                 if (!t.D.byId['james-ii'] || !t.D.byId['george-orkney']) out.push('the Orkney line should be on the tree');
                 if (!t.D.byId['cecil-8th']) out.push('Cecil should stay on the tree');
-                else if (t.relInfo('sebastian-belfiore', 'cecil-8th').kind !== 'none') out.push('Cecil should have no proven link to Sebastian');
+                else {
+                    // since Grandma Pat's chart (December 2026) Cecil is a distant cousin through William, 20th Lord of Kerry, never an ancestor
+                    const ci = t.relInfo('sebastian-belfiore', 'cecil-8th');
+                    if (ci.kind !== 'blood' || (ci.commons || []).indexOf('kerry-lord-20') < 0 || !/cousin/.test(ci.label || '')) out.push('Cecil should be a distant cousin of Sebastian through the 20th Lord of Kerry, got ' + JSON.stringify(ci));
+                }
                 if (t.relInfo('sebastian-belfiore', 'edith-madeleine-fitzmaurice').label !== 'great-great-grandmother') out.push('Edith should be Sebastian\'s great-great-grandmother');
                 let n = 0;
                 t.D.people.forEach(a => t.D.people.forEach(b => { if (a.id === b.id) return; const i = t.relInfo(a.id, b.id); n++; if (i.kind !== 'none' && !i.label) out.push(`${a.id} -> ${b.id}: no label`); if (i.kind !== 'none' && !t.relPath(a.id, b.id)) out.push(`${a.id} -> ${b.id}: no path`); }));

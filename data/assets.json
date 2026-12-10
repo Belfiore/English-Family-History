@@ -2516,6 +2516,232 @@
     }
    ],
    "replaces": "1ec3456a2b"
+  },
+  {
+   "id": "images-chart-fitzmaurice-chart-full",
+   "file": "images/chart/fitzmaurice-chart-full.jpg",
+   "highlights": [
+    {
+     "id": "r1",
+     "label": "William, 20th Lord of Kerry, father of Thomas, William and James",
+     "region": {
+      "type": "rect",
+      "x": 0.4561,
+      "y": 0.2852,
+      "w": 0.0709,
+      "h": 0.056
+     },
+     "supports": {
+      "personId": "kerry-lord-20",
+      "sourceId": "fitzmaurice-chart"
+     },
+     "transcription": "Twentieth Lord. William Eldest son of Patrick 19th Lord Died 1697 Leaving 3 sons, Thomas, William and James and 2 daughters",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the chart photographs on a contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r2",
+     "label": "The Hon. James FitzMaurice of Kilmihill, third son of the 20th Lord, where Pat's line starts",
+     "region": {
+      "type": "rect",
+      "x": 0.6003,
+      "y": 0.4414,
+      "w": 0.1565,
+      "h": 0.0573
+     },
+     "supports": {
+      "personId": "james-fitzmaurice-kilmihill",
+      "sourceId": "fitzmaurice-chart"
+     },
+     "transcription": "The Honble James Fitzmaurice of Kilmihill Co Limerick and Banugh in the Co Kerry, Third son of William the 20th Baron of Kerry, Married",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the chart photographs on a contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r3",
+     "label": "Harman, son of James, married Margaret FitzGerald",
+     "region": {
+      "type": "rect",
+      "x": 0.5709,
+      "y": 0.5438,
+      "w": 0.1269,
+      "h": 0.0117
+     },
+     "supports": {
+      "personId": "harman-fitzmaurice-1704",
+      "sourceId": "fitzmaurice-chart"
+     },
+     "transcription": "Harman married Margaret daughter of Gamaliel Fitzgerald",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the chart photographs on a contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r4",
+     "label": "James, son of Harman, married Miss Moore and Mrs Cooper",
+     "region": {
+      "type": "rect",
+      "x": 0.5749,
+      "y": 0.556,
+      "w": 0.1269,
+      "h": 0.0352
+     },
+     "supports": {
+      "personId": "james-fitzmaurice-1735",
+      "sourceId": "fitzmaurice-chart"
+     },
+     "transcription": "James Married 1st to Miss Moore and 2nd to Mrs Cooper by whom he had several children",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the chart photographs on a contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r5",
+     "label": "John F. of Carlow, 1767 to 1840, married Henrietta Cary",
+     "region": {
+      "type": "rect",
+      "x": 0.6484,
+      "y": 0.6198,
+      "w": 0.1016,
+      "h": 0.0234
+     },
+     "supports": {
+      "personId": "john-fitzmaurice-carlow",
+      "sourceId": "fitzmaurice-chart"
+     },
+     "transcription": "John F. Married to Henrietta Cary of Portarlington, Daughter of Robt Cary Esq, Grandson of Bishop Cary, Born 1767 Died 1840",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the chart photographs on a contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r6",
+     "label": "John married Eliza, daughter of John Taylor of Birmingham",
+     "region": {
+      "type": "rect",
+      "x": 0.5498,
+      "y": 0.7188,
+      "w": 0.0771,
+      "h": 0.0306
+     },
+     "supports": {
+      "personId": "john-fitzmaurice",
+      "sourceId": "fitzmaurice-chart"
+     },
+     "transcription": "married Eliza daughter of John Taylor of Birmingham",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the chart photographs on a contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r7",
+     "label": "Robert William married Fanny Mary Falcke",
+     "region": {
+      "type": "rect",
+      "x": 0.5957,
+      "y": 0.7324,
+      "w": 0.0898,
+      "h": 0.0208
+     },
+     "supports": {
+      "personId": "robert-william-fitzmaurice",
+      "sourceId": "fitzmaurice-chart"
+     },
+     "transcription": "Robert William married Fanny Mary daughter of William Gotleb Falcke",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the chart photographs on a contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    },
+    {
+     "id": "r8",
+     "label": "Edward married Edith Spencer: Marjorie, Robert, Baron, Eileen Sybil",
+     "region": {
+      "type": "rect",
+      "x": 0.6909,
+      "y": 0.7539,
+      "w": 0.1294,
+      "h": 0.0391
+     },
+     "supports": {
+      "personId": "edward-dixon-fitzmaurice",
+      "sourceId": "fitzmaurice-chart"
+     },
+     "transcription": "Edward married Edith Spencer. Marjorie Robert Baron Eileen Sybil",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (genealogy research bot), hand-checked against the chart photographs on a contact sheet, for the owner to confirm in this pull request",
+     "method": "read against the page"
+    }
+   ]
+  },
+  {
+   "id": "images-chart-p1-origins",
+   "file": "images/chart/p1-origins.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "One whole panel of the chart, cut from the full sheet and transcribed entry by entry on the chart page. The key entries are boxed on the full chart."
+  },
+  {
+   "id": "images-chart-p2a-lords-1",
+   "file": "images/chart/p2a-lords-1.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "One whole panel of the chart, cut from the full sheet and transcribed entry by entry on the chart page. The key entries are boxed on the full chart."
+  },
+  {
+   "id": "images-chart-p2b-lords-2",
+   "file": "images/chart/p2b-lords-2.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "One whole panel of the chart, cut from the full sheet and transcribed entry by entry on the chart page. The key entries are boxed on the full chart."
+  },
+  {
+   "id": "images-chart-p3-lords-3",
+   "file": "images/chart/p3-lords-3.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "One whole panel of the chart, cut from the full sheet and transcribed entry by entry on the chart page. The key entries are boxed on the full chart."
+  },
+  {
+   "id": "images-chart-p4-thomas",
+   "file": "images/chart/p4-thomas.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "One whole panel of the chart, cut from the full sheet and transcribed entry by entry on the chart page. The key entries are boxed on the full chart."
+  },
+  {
+   "id": "images-chart-p5-william",
+   "file": "images/chart/p5-william.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "One whole panel of the chart, cut from the full sheet and transcribed entry by entry on the chart page. The key entries are boxed on the full chart."
+  },
+  {
+   "id": "images-chart-p6-james",
+   "file": "images/chart/p6-james.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "One whole panel of the chart, cut from the full sheet and transcribed entry by entry on the chart page. The key entries are boxed on the full chart."
+  },
+  {
+   "id": "images-chart-p7-london",
+   "file": "images/chart/p7-london.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "One whole panel of the chart, cut from the full sheet and transcribed entry by entry on the chart page. The key entries are boxed on the full chart."
+  },
+  {
+   "id": "images-chart-p8-copy",
+   "file": "images/chart/p8-copy.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "The copy mark alone: 'COPY 10-7-05'."
+  },
+  {
+   "id": "images-chart-fitzmaurice-chart-view",
+   "file": "images/chart/fitzmaurice-chart-view.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "A smaller copy of the full chart for the chart page, where every panel can be clicked; the key entries are boxed on the full-size file."
   }
  ]
 }

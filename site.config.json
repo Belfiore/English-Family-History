@@ -81,6 +81,12 @@
       "overview": true
     },
     {
+      "href": "fitzmaurice-chart.html",
+      "label": "Grandma Pat's FitzMaurice chart",
+      "label_de": "Großmutter Pats FitzMaurice-Tafel",
+      "section": "branches"
+    },
+    {
       "href": "falcke.html",
       "label": "Falcke and FitzMaurice",
       "label_de": "Falcke und FitzMaurice",
@@ -118,6 +124,24 @@
     },
     {
       "comment": "Family Crest is switched off for now. Restore this link to bring it back: <a href=\"family-crest.html\">Family Crest</a>"
+    },
+    {
+      "href": "windsor-to-kerry.html",
+      "label": "From Windsor to Kerry",
+      "label_de": "Von Windsor nach Kerry",
+      "section": "stories"
+    },
+    {
+      "href": "carlow-to-london.html",
+      "label": "From Carlow to the Tower",
+      "label_de": "Von Carlow zum Tower",
+      "section": "stories"
+    },
+    {
+      "href": "kerry-cousins.html",
+      "label": "Cousins of a Prime Minister",
+      "label_de": "Vettern eines Premierministers",
+      "section": "stories"
     },
     {
       "href": "ron-egypt.html",
@@ -162,9 +186,7 @@
       "rightLabel_de": "Großmutter Pats Familie"
     },
     "hiddenRegions": [],
-    "suspectedRelatives": {
-      "cecil-8th": "patricia-andrews"
-    },
+    "suspectedRelatives": {},
     "cardPhotos": "set",
     "coupleBlocks": "explicit",
     "familyLabel": "FitzMaurice & Andrews family",
@@ -174,171 +196,209 @@
       {
         "generation": 0,
         "label": "I",
-        "title": "Royal Stewarts",
-        "range": "c. 1430 to 1460",
-        "title_de": "Die königlichen Stewarts",
-        "range_de": "um 1430 bis 1460"
+        "title": "Otho",
+        "range": "before 1066"
       },
       {
         "generation": 1,
         "label": "II",
-        "title": "Mary Stewart",
-        "range": "c. 1453 to 1488",
-        "title_de": "Mary Stewart",
-        "range_de": "um 1453 bis 1488"
+        "title": "Windsor",
+        "range": "fl. 1086"
       },
       {
         "generation": 2,
         "label": "III",
-        "title": "Hamiltons, Earls of Arran",
-        "range": "c. 1475 to 1529",
-        "title_de": "Hamiltons, Earls of Arran",
-        "range_de": "um 1475 bis 1529"
+        "title": "Gerald of Windsor",
+        "range": "c. 1075 to 1135"
       },
       {
         "generation": 3,
         "label": "IV",
-        "title": "Hamiltons",
-        "range": "c. 1516 to 1575",
-        "title_de": "Hamiltons",
-        "range_de": "um 1516 bis 1575"
+        "title": "Sons of Gerald",
+        "range": "1100s"
       },
       {
         "generation": 4,
         "label": "V",
-        "title": "Marquesses of Hamilton",
-        "range": "c. 1540 to 1604",
-        "title_de": "Marquesses of Hamilton",
-        "range_de": "um 1540 bis 1604"
+        "title": "Raymond le Gros",
+        "range": "d. 1176 to 1198"
       },
       {
         "generation": 5,
         "label": "VI",
-        "title": "Marquesses of Hamilton",
-        "range": "1589 to 1625",
-        "title_de": "Marquesses of Hamilton",
-        "range_de": "1589 bis 1625"
+        "title": "Maurice FitzRaymond",
+        "range": "c. 1200"
       },
       {
         "generation": 6,
         "label": "VII",
-        "title": "Dukes of Hamilton",
-        "range": "1606 to 1649",
-        "title_de": "Dukes of Hamilton",
-        "range_de": "1606 bis 1649"
+        "title": "1st Lord of Kerry",
+        "range": "c. 1220 to 1280"
       },
       {
         "generation": 7,
         "label": "VIII",
-        "title": "Duchess Anne",
-        "range": "1632 to 1716",
-        "title_de": "Herzogin Anne",
-        "range_de": "1632 bis 1716"
+        "title": "2nd Lord",
+        "range": "d. 1303"
       },
       {
         "generation": 8,
         "label": "IX",
-        "title": "First Earl of Orkney",
-        "range": "1666 to 1737",
-        "title_de": "Erster Earl of Orkney",
-        "range_de": "1666 bis 1737"
+        "title": "3rd Lord",
+        "range": "d. 1324"
       },
       {
         "generation": 9,
         "label": "X",
-        "title": "Countesses of Orkney",
-        "range": "born 1690s to 1700s",
-        "title_de": "Countesses of Orkney",
-        "range_de": "geboren in den 1690er bis 1700er Jahren"
+        "title": "4th and 5th Lords",
+        "range": "d. 1339, 1348"
       },
       {
         "generation": 10,
         "label": "XI",
-        "title": "Countesses of Orkney",
-        "range": "born 1700s to 1720s",
-        "title_de": "Countesses of Orkney",
-        "range_de": "geboren in den 1700er bis 1720er Jahren"
+        "title": "6th Lord",
+        "range": "d. 1398"
       },
       {
         "generation": 11,
         "label": "XII",
-        "title": "O'Brien and FitzMaurice",
-        "range": "born 1730s to 1750s",
-        "title_de": "O'Brien und FitzMaurice",
-        "range_de": "geboren in den 1730er bis 1750er Jahren"
+        "title": "7th Lord; Stewarts",
+        "range": "1380 to 1460"
       },
       {
         "generation": 12,
         "label": "XIII",
-        "title": "Viscount Kirkwall",
-        "range": "1778 to 1820",
-        "title_de": "Viscount Kirkwall",
-        "range_de": "1778 bis 1820"
+        "title": "8th Lord; Mary Stewart",
+        "range": "1420 to 1488"
       },
       {
         "generation": 13,
         "label": "XIV",
-        "title": "Early nineteenth century",
-        "range": "about 1790 to 1845",
-        "title_de": "Frühes 19. Jahrhundert",
-        "range_de": "etwa 1790 bis 1845"
+        "title": "9th Lord; Arran",
+        "range": "1450 to 1529"
       },
       {
         "generation": 14,
         "label": "XV",
+        "title": "10th Lord; Hamiltons",
+        "range": "1480 to 1575"
+      },
+      {
+        "generation": 15,
+        "label": "XVI",
+        "title": "Lords; Hamiltons",
+        "range": "1500 to 1604"
+      },
+      {
+        "generation": 16,
+        "label": "XVII",
+        "title": "Lords; Hamiltons",
+        "range": "1540 to 1625"
+      },
+      {
+        "generation": 17,
+        "label": "XVIII",
+        "title": "18th Lord; Dukes",
+        "range": "1574 to 1649"
+      },
+      {
+        "generation": 18,
+        "label": "XIX",
+        "title": "19th Lord; Anne",
+        "range": "1595 to 1716"
+      },
+      {
+        "generation": 19,
+        "label": "XX",
+        "title": "20th Lord; Orkney",
+        "range": "1633 to 1737"
+      },
+      {
+        "generation": 20,
+        "label": "XXI",
+        "title": "Earls of Kerry; Orkney",
+        "range": "born 1660s to 1700s"
+      },
+      {
+        "generation": 21,
+        "label": "XXII",
+        "title": "Shelburne; Harman",
+        "range": "born 1694 to 1721"
+      },
+      {
+        "generation": 22,
+        "label": "XXIII",
+        "title": "Prime Minister; James",
+        "range": "born 1730s to 1750s"
+      },
+      {
+        "generation": 23,
+        "label": "XXIV",
+        "title": "John of Carlow",
+        "range": "born 1760s to 1780s"
+      },
+      {
+        "generation": 24,
+        "label": "XXV",
+        "title": "John of the Tower",
+        "range": "c. 1790 to 1845"
+      },
+      {
+        "generation": 25,
+        "label": "XXVI",
         "title": "Victorian parents",
         "range": "about 1830 to 1865",
         "title_de": "Viktorianische Eltern",
         "range_de": "etwa 1830 bis 1865"
       },
       {
-        "generation": 15,
-        "label": "XVI",
+        "generation": 26,
+        "label": "XXVII",
         "title": "Late Victorians",
         "range": "about 1860 to 1890",
         "title_de": "Späte Viktorianer",
         "range_de": "etwa 1860 bis 1890"
       },
       {
-        "generation": 16,
-        "label": "XVII",
+        "generation": 27,
+        "label": "XXVIII",
         "title": "Edwardian generation",
         "range": "about 1880 to 1910",
         "title_de": "Eduardianische Generation",
         "range_de": "etwa 1880 bis 1910"
       },
       {
-        "generation": 17,
-        "label": "XVIII",
+        "generation": 28,
+        "label": "XXIX",
         "title": "Pat and Ron",
         "range": "born about 1915 to 1930",
         "title_de": "Pat und Ron",
         "range_de": "geboren etwa 1915 bis 1930"
       },
       {
-        "generation": 18,
-        "label": "XIX",
+        "generation": 29,
+        "label": "XXX",
         "title": "Amanda and Venetia",
         "range": null,
         "title_de": "Amanda und Venetia"
       },
       {
-        "generation": 19,
-        "label": "XX",
+        "generation": 30,
+        "label": "XXXI",
         "title": "Sebastian's generation",
         "range": null,
         "title_de": "Sebastians Generation"
       },
       {
-        "generation": 20,
-        "label": "XXI",
+        "generation": 31,
+        "label": "XXXII",
         "title": "The newest generation",
         "range": null,
         "title_de": "Die jüngste Generation"
       }
     ],
     "rootOrder": [
-      "john-fitzmaurice",
+      "otho",
       "william-gottlob-falcke",
       "henry-stacey-elder",
       "robert-walter",
@@ -348,32 +408,28 @@
       "john-gall",
       "charles-bennett",
       "charles-spencer",
-      "james-ii",
-      "john-petty-shelburne"
+      "james-ii"
     ],
     "kinAnchor": "edward-dixon-fitzmaurice",
     "kinLabel": "FitzMaurice kin · relationship unproven",
     "regions": [
       {
         "id": "orkney",
-        "label": "The Hamiltons and the Earls of Orkney",
-        "sub": "No proven link to this family",
-        "label_de": "Die Hamiltons und die Earls of Orkney",
-        "sub_de": "Keine nachgewiesene Verbindung zu dieser Familie"
+        "label": "The Hamiltons, the O’Briens and the Earls of Orkney",
+        "sub": "Cousins through Thomas FitzMaurice, not ancestors"
       }
     ],
-    "regionKicker": "Earls of Orkney (link unproven)",
+    "regionKicker": "Earls of Orkney: kin by marriage and distant cousins",
     "initialView": {
       "ids": [
         "patricia-andrews",
         "sebastian-belfiore"
       ],
-      "fromGen": 16,
-      "toGen": 19
+      "fromGen": 27,
+      "toGen": 30
     },
     "familyLabel_de": "Familie FitzMaurice und Andrews",
     "directLineLabel_de": "Sebastians direkte Linie",
-    "regionKicker_de": "Earls of Orkney (Verbindung nicht nachgewiesen)",
     "kinLabel_de": "FitzMaurice-Verwandtschaft: Verbindung nicht nachgewiesen"
   },
   "map": {
@@ -446,7 +502,7 @@
       },
       {
         "id": "orkney",
-        "label": "Cecil O'Bryen FitzMaurice (no proven link)",
+        "label": "The Orkney FitzMaurices (Pat's distant cousins)",
         "pages": [],
         "regions": [
           "orkney"

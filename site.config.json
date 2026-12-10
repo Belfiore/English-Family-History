@@ -81,6 +81,12 @@
       "overview": true
     },
     {
+      "href": "fitzmaurice-chart.html",
+      "label": "Grandma Pat's FitzMaurice chart",
+      "label_de": "Großmutter Pats FitzMaurice-Tafel",
+      "section": "branches"
+    },
+    {
       "href": "falcke.html",
       "label": "Falcke and FitzMaurice",
       "label_de": "Falcke und FitzMaurice",
@@ -118,6 +124,24 @@
     },
     {
       "comment": "Family Crest is switched off for now. Restore this link to bring it back: <a href=\"family-crest.html\">Family Crest</a>"
+    },
+    {
+      "href": "windsor-to-kerry.html",
+      "label": "From Windsor to Kerry",
+      "label_de": "Von Windsor nach Kerry",
+      "section": "stories"
+    },
+    {
+      "href": "carlow-to-london.html",
+      "label": "From Carlow to the Tower",
+      "label_de": "Von Carlow zum Tower",
+      "section": "stories"
+    },
+    {
+      "href": "kerry-cousins.html",
+      "label": "Cousins of a Prime Minister",
+      "label_de": "Vettern eines Premierministers",
+      "section": "stories"
     },
     {
       "href": "ron-egypt.html",

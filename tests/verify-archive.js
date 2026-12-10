@@ -102,7 +102,7 @@ const real = [
 ];
 const rbad = real.filter(([a, b, w]) => RK.relate(a, b).label !== w).map(([a, b, w]) => `${a}->${b}: "${RK.relate(a, b).label}" not "${w}"`);
 check(!rbad.length, `${real.length} relationships on the real tree`, rbad.join('; '));
-check(RK.relate('patricia-andrews', 'cecil-8th').kind === 'none', 'Cecil has no proven link to Grandma Pat');
+{ const rc = RK.relate('patricia-andrews', 'cecil-8th'); check(rc.kind === 'blood' && rc.label === '8th cousin' && rc.commons.includes('kerry-lord-20') && rc.weak.length > 0, 'Cecil is a distant cousin of Grandma Pat through the 20th Lord of Kerry, by probable links only'); }
 const weak = RK.relate('patricia-andrews', 'john-fitzmaurice').weak.map(w => w.child);
 check(weak.includes('reg-fitzmaurice') && weak.includes('edward-dixon-fitzmaurice'), 'probable parent links in a chain are reported', weak.join(','));
 

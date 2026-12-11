@@ -407,7 +407,8 @@ function expectScope(id, scope) {
     check(closed.hidden && closed.focus === 'test-pin', 'Esc closes the panel and returns focus to the marker', JSON.stringify(closed));
 
     // the list view and the tray
-    await page.click('#listOpen');
+    // with the follow bar, "View as list" shows only while focused, so open it as a keyboard user does
+    await page.focus('#listOpen'); await page.keyboard.press('Enter');
     await page.waitForTimeout(500);
     const list = await page.evaluate(() => { const v = document.getElementById('listView'); return { shown: !v.hidden, text: v.innerText }; });
     const listMissing = expectedPlaces.filter(id => !list.text.includes(PL[id].name));
@@ -440,11 +441,12 @@ function expectScope(id, scope) {
     check(q.get('style') === 'atlas' && q.get('family') === 'pat' && q.get('gen') === '2' && q.get('hide').split(',').sort().join() === 'died,lived' && q.get('from') === '1850' && q.get('to') === '1950' && q.get('place') === 'st-marys-church-wanstead', 'Explore state round-trips through the URL', rt);
     await page.click('#modeSwitch [data-mode="timeline"]');
     await page.waitForTimeout(1200);
-    const kept = await page.evaluate(() => ({ mode: FM.state.mode, style: FM.state.style, died: !!FM.state.hidden.died, fam: FM.state.fam, url: location.search }));
+    // with the follow bar's simpler Timeline (engine 2.15), the old map follows the year while it plays, and the style chosen before comes back after
+    const kept = await page.evaluate(() => ({ mode: FM.state.mode, style: FM.state.style, died: !!FM.state.hidden.died, fam: FM.state.fam, url: location.search, simple: document.getElementById('timeline').classList.contains('fm-tl--simple') }));
     await page.click('#modeSwitch [data-mode="explore"]');
     await page.waitForTimeout(800);
     const kept2 = await page.evaluate(() => ({ mode: FM.state.mode, style: FM.state.style, died: !!FM.state.hidden.died }));
-    check(kept.mode === 'timeline' && kept.style === 'atlas' && kept.died && kept.fam === 'pat' && kept2.mode === 'explore' && kept2.style === 'atlas' && kept2.died, 'switching modes keeps the filters and the map style', JSON.stringify([kept, kept2]));
+    check(kept.mode === 'timeline' && kept.style === (kept.simple ? 'then' : 'atlas') && kept.died && kept.fam === 'pat' && kept2.mode === 'explore' && kept2.style === 'atlas' && kept2.died, 'switching modes keeps the filters and the map style (Timeline shows the old map with the follow bar)', JSON.stringify([kept, kept2]));
     await s.close();
 
     s = await open('map.html?person=patricia-andrews&scope=ancestors');

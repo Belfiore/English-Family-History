@@ -175,8 +175,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.528,
+    "targetLng": 0.024,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "todayNote_de": "Riles Road lag 1938 in Plaistow, steht aber nicht auf der heutigen Karte; wo sie verlief, ist noch nicht gefunden worden."
   },
@@ -653,8 +663,18 @@
    "blurb": "Robert William FitzMaurice died here on 10 May 1895.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026).",
+   "streetView": {
+    "targetLat": 52.472945,
+    "targetLng": -1.941594,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "probate-robert-1895"
    ],
@@ -717,8 +737,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1200 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.4705,
+    "targetLng": -0.1395,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "todayNote_de": "Elm Terrace ist auf einer Karte noch nicht gefunden worden; dies ist daher der Abschnitt der Wandsworth Road, an dem sie lag."
   },
@@ -1162,8 +1192,18 @@
    "blurb": "In 1901 William Cousins lived at No. 3 and his son Robert at No. 5, next door.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 350 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.5097,
+    "targetLng": 0.0245,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "census-cousins"
    ],
@@ -1229,8 +1269,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 900 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.5062,
+    "targetLng": -0.0581,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "todayNote_de": "New Street ist auf einer Karte noch nicht gefunden worden."
   },
@@ -1292,8 +1342,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). Google showed no street imagery. A user photo of a restaurant interior is not a street panorama, so it is not used.",
+   "streetView": {
+    "targetLat": 51.497096,
+    "targetLng": -0.212645,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -1824,8 +1884,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.5174,
+    "targetLng": -0.0462,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "todayNote_de": "Rutland Street ist auf einer Karte noch nicht gefunden worden."
   },
@@ -1987,8 +2057,18 @@
    "blurb": "The address Reg gave in 1925, written three ways on three passenger lists.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.4638,
+    "targetLng": -0.1508,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "passenger-1925-montrose-out",
     "passenger-1925-montrose-in",
@@ -2056,8 +2136,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.525,
+    "targetLng": 0.015,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "todayNote_de": "Harper Road in West Ham ist auf einer Karte noch nicht gefunden worden."
   },
@@ -2195,8 +2285,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.249417,
+    "targetLng": -0.763015,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -2253,8 +2353,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of the churchyard does not show the church, so it is not used.",
+   "streetView": {
+    "targetLat": 51.673414,
+    "targetLng": -0.352907,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -2380,8 +2490,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.506636,
+    "targetLng": -1.881269,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -2438,8 +2558,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.515814,
+    "targetLng": -1.872823,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -2654,8 +2784,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.470793,
+    "targetLng": -0.172214,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -2714,8 +2854,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.421479,
+    "targetLng": -0.206403,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -2796,8 +2946,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.497012,
+    "targetLng": -0.063268,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -2857,8 +3017,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.33,
+    "targetLng": 1.08,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -3467,8 +3637,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 50.470725,
+    "targetLng": -4.724321,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -3531,8 +3711,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.4708,
+    "targetLng": -0.1722,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "todayNote_de": "Bolingbroke Gardens ist auf einer Karte noch nicht gefunden worden."
   },
@@ -3589,8 +3779,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.878032,
+    "targetLng": 0.553654,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -3648,8 +3848,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.245,
+    "targetLng": 1.125,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -3706,8 +3916,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 50.821463,
+    "targetLng": -0.140056,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -3817,8 +4037,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.463391,
+    "targetLng": -0.114802,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -3902,8 +4132,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.644157,
+    "targetLng": -0.362186,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -3960,8 +4200,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.513989,
+    "targetLng": 0.008299,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -4017,8 +4267,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.280028,
+    "targetLng": 1.080253,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -4077,8 +4337,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -33.9249,
+    "targetLng": 18.4241,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -4257,8 +4527,18 @@
    "blurb": "Edward Dixon lived in South Africa from 1916 to about 1923, at Cape Town; Edith and the children probably sailed here from London in August 1916.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -33.92883,
+    "targetLng": 18.41722,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "passenger-1916-balmoral",
     "passenger-1916-llanstephan"
@@ -4320,8 +4600,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 4000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.619635,
+    "targetLng": -0.56318,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -4381,8 +4671,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 900 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.53595,
+    "targetLng": -1.832412,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -4442,8 +4742,18 @@
    "blurb": "Edward Dixon FitzMaurice was buried here on 13 June 1928, in section F12.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026).",
+   "streetView": {
+    "targetLat": 51.621741,
+    "targetLng": -0.011976,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "burial-chingford-1928"
    ],
@@ -4502,8 +4812,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.492314,
+    "targetLng": -0.263818,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -4561,8 +4881,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.477144,
+    "targetLng": -0.285566,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -4633,8 +4963,18 @@
    "blurb": "Edward Dixon, Edith and the children were here on census night in 1911.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Westgate Terrace is now placed to about 200 m, but which house was Clifton Ville is not known. Street View was not opened at this point on 24 November 2026. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.362185,
+    "targetLng": 1.029941,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "census-1911-whitstable"
    ],
@@ -4696,8 +5036,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.88969,
+    "targetLng": 0.899465,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -4937,8 +5287,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.572992,
+    "targetLng": -0.499801,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5066,8 +5426,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 200 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.663654,
+    "targetLng": -0.402856,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5130,8 +5500,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -29.861815,
+    "targetLng": 31.009909,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5189,8 +5569,18 @@
    "blurb": "In 1921 May Cousins worked here as a ward maid, and probably her sister Grace as a housemaid.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of a park is not the hospital site, so it is not used.",
+   "streetView": {
+    "targetLat": 51.5248,
+    "targetLng": 0.0478,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "census-1921-may"
    ],
@@ -5252,8 +5642,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.54,
+    "targetLng": 0.055,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5309,8 +5709,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a parish. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 50.509315,
+    "targetLng": -4.784481,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5392,8 +5802,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.523251,
+    "targetLng": -1.839511,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5449,8 +5869,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.585,
+    "targetLng": 0.01,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5531,8 +5961,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.444223,
+    "targetLng": -0.410659,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5591,8 +6031,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Too wide an area for Street View.",
+   "streetView": {
+    "targetLat": 46.603354,
+    "targetLng": 1.888334,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5650,8 +6100,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.48,
+    "targetLng": 0.0,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5733,8 +6193,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.54324,
+    "targetLng": -0.049362,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5790,8 +6260,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.945301,
+    "targetLng": 0.642501,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5851,8 +6331,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.66,
+    "targetLng": -0.348,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -5981,8 +6471,18 @@
    "blurb": "Reg and Lilian probably married in the Hammersmith district in late 1927, and Pat's birth was probably registered here in early 1929. The family remembers Windsor (family), which is not the registered birthplace.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.497,
+    "targetLng": -0.225,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "gro-marriage-1927",
     "family-testimony"
@@ -6042,8 +6542,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.427844,
+    "targetLng": -0.355081,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -6099,8 +6609,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 3000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.596827,
+    "targetLng": -0.337305,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -6181,8 +6701,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.507715,
+    "targetLng": -0.418147,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -6388,8 +6918,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.538429,
+    "targetLng": -0.099905,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -6541,8 +7081,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a county. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.207075,
+    "targetLng": 0.721036,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -6644,8 +7194,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.44,
+    "targetLng": -1.92,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -6704,8 +7264,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.468,
+    "targetLng": -0.115,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -6847,8 +7417,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.691393,
+    "targetLng": -0.414415,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -6907,8 +7487,18 @@
    "blurb": "Henry Stacey married Mary Walter here on 5 June 1858.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of a church hall is not a view of the church, so it is not used.",
+   "streetView": {
+    "targetLat": 51.6955,
+    "targetLng": -0.3884,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "parish-leavesden-1858"
    ],
@@ -7015,8 +7605,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.6362,
+    "targetLng": -1.133197,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7100,8 +7700,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.66741,
+    "targetLng": -0.336119,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7159,8 +7769,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.445,
+    "targetLng": 0.01,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7242,8 +7862,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.477702,
+    "targetLng": -1.824626,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7310,8 +7940,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 53.4047,
+    "targetLng": -2.9958,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7373,8 +8013,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 300 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.513227,
+    "targetLng": -0.073278,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7436,8 +8086,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.644157,
+    "targetLng": -0.362186,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7546,8 +8206,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a parish. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.5215,
+    "targetLng": -0.044,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7607,8 +8277,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 900 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.664295,
+    "targetLng": -0.351311,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7690,8 +8370,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.531154,
+    "targetLng": 0.016683,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7751,8 +8441,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 300 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.515241,
+    "targetLng": 0.019862,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7810,8 +8510,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 50.376,
+    "targetLng": -4.143,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7869,8 +8579,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.51,
+    "targetLng": -0.015,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -7968,8 +8688,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 6000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.509394,
+    "targetLng": 0.035008,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -8031,8 +8761,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 300 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.486587,
+    "targetLng": -0.165668,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "todayNote_de": "Queen Street heißt heute Flood Street."
   },
@@ -8090,8 +8830,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.50614,
+    "targetLng": 0.058033,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -8173,8 +8923,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.48267,
+    "targetLng": 0.062334,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -8268,8 +9028,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 45.278799,
+    "targetLng": -66.058519,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -8442,8 +9212,18 @@
     }
    ],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a country. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -28.816624,
+    "targetLng": 24.991639,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -8593,8 +9373,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 50.902535,
+    "targetLng": -1.404189,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -8652,8 +9442,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.433024,
+    "targetLng": -0.461984,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -8710,8 +9510,18 @@
    "blurb": "Henry George Andrews was baptised here on 9 June 1889.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of an interior passage is not a view of the abbey, so it is not used.",
+   "streetView": {
+    "targetLat": 51.750531,
+    "targetLng": -0.342564,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "parish-st-albans-1889"
    ],
@@ -8794,8 +9604,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.753051,
+    "targetLng": -0.337967,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -8930,8 +9750,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 50.424,
+    "targetLng": -5.0,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -9014,8 +9844,18 @@
    "blurb": "John Richard (1829) and Robert William (1832), sons of John and Eliza FitzMaurice, were baptised here.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of the churchyard is not a street panorama, so it is not used.",
+   "streetView": {
+    "targetLat": 51.516849,
+    "targetLng": -0.041666,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "parish-stepney-1829",
     "parish-stepney-1832"
@@ -9081,8 +9921,18 @@
    "blurb": "William Cousins was probably baptised here on 1 December 1850.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo in the churchyard is not a street panorama, so it is not used.",
+   "streetView": {
+    "targetLat": 51.549082,
+    "targetLng": -0.05324,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "parish-hackney-1850"
    ],
@@ -9172,8 +10022,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of the riverside garden is not a view of the church, so it is not used.",
+   "streetView": {
+    "targetLat": 51.483,
+    "targetLng": -0.1708,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "todayNote_de": "Die alte Kirche wurde 1941 bombardiert und wieder aufgebaut; vieles von dem, was steht, stammt aus der Nachkriegszeit."
   },
@@ -9316,8 +10176,18 @@
    "blurb": "John FitzMaurice, of His Majesty's Tower of London, married Eliza Taylor here by licence on 3 February 1827.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo inside the Bullring is not a view of the church, so it is not used.",
+   "streetView": {
+    "targetLat": 52.477,
+    "targetLng": -1.8932,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "parish-birmingham-1827"
    ],
@@ -9905,8 +10775,18 @@
    "blurb": "William, son of John and Eliza FitzMaurice, was baptised here on 25 December 1827.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of Altab Ali Park is not a street panorama, so it is not used.",
+   "streetView": {
+    "targetLat": 51.516188,
+    "targetLng": -0.068521,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "parish-whitechapel-1827"
    ],
@@ -9970,8 +10850,18 @@
    "blurb": "Edward Dixon FitzMaurice married Edith Madeline Spencer here on 2 August 1897.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). The only picture offered was a private indoor photo, not the church.",
+   "streetView": {
+    "targetLat": 51.459685,
+    "targetLng": -0.115954,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "parish-brixton-1897"
    ],
@@ -10032,8 +10922,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.497,
+    "targetLng": -0.07,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -10090,8 +10990,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.525915,
+    "targetLng": -0.129097,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -10152,8 +11062,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of the church interior is not a street panorama, so it is not used.",
+   "streetView": {
+    "targetLat": 51.5062,
+    "targetLng": -0.0581,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -10211,8 +11131,18 @@
    "blurb": "William Cousins married Anne Gall here on 15 January 1871.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of a library interior could not be confirmed as this church, so it is not used.",
+   "streetView": {
+    "targetLat": 51.5173,
+    "targetLng": -0.0605,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "parish-stepney-1871"
    ],
@@ -10297,8 +11227,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.434012,
+    "targetLng": -0.511044,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -10354,8 +11294,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.907225,
+    "targetLng": -0.598681,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -10459,8 +11409,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.517402,
+    "targetLng": -0.046219,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -10520,8 +11480,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 50.381,
+    "targetLng": -4.163,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -10582,8 +11552,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.541289,
+    "targetLng": -0.003547,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -10728,8 +11708,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.5158,
+    "targetLng": -1.8728,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "todayNote_de": "Sutton Road in Aston Manor ist auf einer Karte noch nicht gefunden worden."
   },
@@ -10787,8 +11777,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 900 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.533599,
+    "targetLng": -1.829296,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -10845,8 +11845,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.4156,
+    "targetLng": 0.748712,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -10998,8 +12008,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.884428,
+    "targetLng": -0.571367,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -11059,8 +12079,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of an indoor armoury is not a street panorama, so it is not used.",
+   "streetView": {
+    "targetLat": 51.508217,
+    "targetLng": -0.076188,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -11128,8 +12158,18 @@
     }
    ],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage here.",
+   "streetView": {
+    "targetLat": 29.93,
+    "targetLng": 31.3,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "ron-album"
    ],
@@ -11190,8 +12230,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.54,
+    "targetLng": -0.47,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -11269,8 +12319,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.50662,
+    "targetLng": 0.02842,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -11353,8 +12413,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.455,
+    "targetLng": -0.165,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -11412,8 +12482,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a parish. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.492066,
+    "targetLng": -1.826817,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -11787,8 +12867,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.53,
+    "targetLng": 0.01,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -11872,8 +12962,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.360629,
+    "targetLng": 1.024063,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12005,8 +13105,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 50.39524,
+    "targetLng": -3.514544,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12132,8 +13242,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 53.349379,
+    "targetLng": -6.260559,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12259,8 +13379,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of the ruined nave is not a street panorama, so it is not used.",
+   "streetView": {
+    "targetLat": 55.953151,
+    "targetLng": -3.171648,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "todayNote_de": "Die Abteikirche ist heute eine dachlose Ruine neben dem Palace of Holyroodhouse."
   },
@@ -12317,8 +13447,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.046889,
+    "targetLng": -0.386019,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12374,8 +13514,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.507446,
+    "targetLng": -0.127765,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12431,8 +13581,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026).",
+   "streetView": {
+    "targetLat": 55.596609,
+    "targetLng": -2.456165,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12490,8 +13650,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "No Street View coverage near this place (checked 24 November 2026). A user photo of St Mary's Bay is the beach, not the church, so it is not used.",
+   "streetView": {
+    "targetLat": 50.386615,
+    "targetLng": -3.503585,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12547,8 +13717,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 56.118124,
+    "targetLng": -3.936001,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12604,8 +13784,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.920104,
+    "targetLng": -0.765809,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12666,8 +13856,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.7016,
+    "targetLng": -0.4166,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12727,8 +13927,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a parish. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.5225,
+    "targetLng": -0.155,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12790,8 +14000,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a registration district. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.879,
+    "targetLng": -0.47,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12848,8 +14068,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not yet looked at in Street View (added 24 November 2026).",
+   "streetView": {
+    "targetLat": -33.92487,
+    "targetLng": 18.41942,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12905,8 +14135,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the house called Auleta was not found, only the suburb. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -33.90917,
+    "targetLng": 18.39556,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -12962,8 +14202,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the point is the street, not a matched house number. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -33.9145,
+    "targetLng": 18.39326,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13024,8 +14274,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the house number may be 14, so the point is the street. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -33.9374,
+    "targetLng": 18.41584,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13086,8 +14346,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: which 1st Avenue in Bellville was not found. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -33.90643,
+    "targetLng": 18.62706,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13143,8 +14413,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: a parish, not a single church building. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -33.93056,
+    "targetLng": 18.44722,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13200,8 +14480,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not yet looked at in Street View (added 24 November 2026).",
+   "streetView": {
+    "targetLat": -33.90511,
+    "targetLng": 18.41631,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13257,8 +14547,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: no street is known, only the city. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -33.96186,
+    "targetLng": 25.61867,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13316,8 +14616,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the point is the avenue, not a matched house number. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.468,
+    "targetLng": -2.56301,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13375,8 +14685,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not yet looked at in Street View (added 24 November 2026).",
+   "streetView": {
+    "targetLat": 50.39057,
+    "targetLng": -4.137,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13435,8 +14755,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the point is the street, not a matched house number. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.46044,
+    "targetLng": -0.114,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13495,8 +14825,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the house was not found, so the circle is Brixton. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.463391,
+    "targetLng": -0.114802,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13554,8 +14894,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not yet looked at in Street View (added 24 November 2026).",
+   "streetView": {
+    "targetLat": 52.62615,
+    "targetLng": -1.12136,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13613,8 +14963,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the point is Highfield Road, and number 205 was not matched on its own. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.44493,
+    "targetLng": -0.41434,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13673,8 +15033,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: no house number is known, only the street. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 50.47122,
+    "targetLng": -4.72133,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13730,8 +15100,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the house name is from the census index and was not found on the map. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.43219,
+    "targetLng": -0.36735,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13787,8 +15167,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the street has not been found, so the circle covers Stepney near the church. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.5173,
+    "targetLng": -0.0605,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13849,8 +15239,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: number 140A was not matched, so the circle covers part of Clapham Road. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.47683,
+    "targetLng": -0.11767,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13906,8 +15306,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: no street is known, only the suburb. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.49182,
+    "targetLng": -0.17833,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -13963,8 +15373,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the hospital building was not found, so the circle covers Ealing. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.51266,
+    "targetLng": -0.3052,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -14029,8 +15449,18 @@
    "blurb": "In 1851 the brothers John Richard and Robert William FitzMaurice lodged here, both young surveyors.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 400 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.47376,
+    "targetLng": -1.9124,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "census-1851-birmingham-st-thomas"
    ],
@@ -14067,8 +15497,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.470994,
+    "targetLng": -1.922586,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -14140,8 +15580,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not checked in this session (27 November 2026).",
+   "streetView": {
+    "targetLat": 52.691102,
+    "targetLng": -1.300504,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "id": "old-cliffe-hill-quarry-markfield",
    "name": "Cliffe Hill granite quarry, Markfield",
@@ -14202,8 +15652,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not checked in this session (27 November 2026).",
+   "streetView": {
+    "targetLat": 52.478928,
+    "targetLng": -1.92155,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "id": "tindal-street-ladywood",
    "name": "Tindal Street, Ladywood, Birmingham",
@@ -14263,8 +15723,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not checked in this session (27 November 2026).",
+   "streetView": {
+    "targetLat": 51.45076,
+    "targetLng": -0.149347,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "id": "ascension-balham-hill",
    "name": "Church of the Ascension, Balham Hill",
@@ -14326,8 +15796,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not checked in this session (27 November 2026).",
+   "streetView": {
+    "targetLat": 51.4511,
+    "targetLng": -0.147462,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "id": "29-cathles-road",
    "name": "29 Cathles Road, Balham Hill",
@@ -14387,8 +15867,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not checked in this session (27 November 2026).",
+   "streetView": {
+    "targetLat": 51.5153,
+    "targetLng": -0.0503,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "id": "holmes-street-commercial-road",
    "name": "33 Holmes Street, Commercial Road, Stepney",
@@ -14447,8 +15937,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not checked in this session (27 November 2026).",
+   "streetView": {
+    "targetLat": 51.507718,
+    "targetLng": -0.075145,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [],
    "id": "old-mint-tower-of-london",
    "name": "27 Old Mint, Tower of London",
@@ -14524,8 +16024,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not looked at in Street View (added 27 November 2026).",
+   "streetView": {
+    "targetLat": 52.6305,
+    "targetLng": -1.155,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -14585,8 +16095,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not looked at in Street View (added 27 November 2026).",
+   "streetView": {
+    "targetLat": 52.609144,
+    "targetLng": -1.081307,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -14644,8 +16164,18 @@
    "blurb": "Isabel FitzMaurice's gravestone (1905), which also remembers her son John Herbert, killed in 1918.",
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not looked at in Street View (added 27 November 2026).",
+   "streetView": {
+    "targetLat": 52.566312,
+    "targetLng": -1.815662,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": [
     "iwm-memorial-68733"
    ],
@@ -14707,8 +16237,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not looked at in Street View (added 27 November 2026).",
+   "streetView": {
+    "targetLat": 52.577856,
+    "targetLng": 1.727335,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -14767,8 +16307,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not looked at in Street View (added 27 November 2026).",
+   "streetView": {
+    "targetLat": 49.8465,
+    "targetLng": 3.2876,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -14825,8 +16375,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not looked at in Street View (added 27 November 2026).",
+   "streetView": {
+    "targetLat": 52.632539,
+    "targetLng": -1.792383,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -14859,8 +16419,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 3000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.4796992,
+    "targetLng": -1.9026911,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -14894,8 +16464,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 10000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 52.682,
+    "targetLng": -1.829,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -14928,8 +16508,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 1500 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": 51.4436913,
+    "targetLng": -0.3052934,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -14962,8 +16552,18 @@
    "blurb": null,
    "images": [],
    "historicMap": null,
-   "streetView": null,
-   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 500000 metres. The panel offers the Then and Today maps instead.",
+   "streetView": {
+    "targetLat": -31.0,
+    "targetLng": 22.0,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null,
    "blurbSourceIds": []
   },
   {
@@ -15052,7 +16652,19 @@
    ],
    "coordinateSourceIds": [
     "osm-nominatim-2026-12-03"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.5251136,
+    "targetLng": 0.014581,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "central-home-leytonstone",
@@ -15117,7 +16729,19 @@
    ],
    "coordinateSourceIds": [
     "osm-nominatim-2026-12-03"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.5559116,
+    "targetLng": 0.0005914,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "29-haldane-road-east-ham",
@@ -15161,7 +16785,19 @@
    ],
    "coordinateSourceIds": [
     "osm-nominatim-2026-12-03"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.5268681,
+    "targetLng": 0.0471445,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "27-haldane-road-east-ham",
@@ -15205,7 +16841,19 @@
    ],
    "coordinateSourceIds": [
     "osm-nominatim-2026-12-03"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.5268681,
+    "targetLng": 0.0471445,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "st-georges-east-ham",
@@ -15250,7 +16898,19 @@
    ],
    "coordinateSourceIds": [
     "osm-nominatim-2026-12-03"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.5257685,
+    "targetLng": 0.0485507,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "20-devonshire-road-custom-house",
@@ -15294,7 +16954,19 @@
    ],
    "coordinateSourceIds": [
     "osm-nominatim-2026-12-03"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.513361,
+    "targetLng": 0.0307019,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "sutton-court-road-upperton-road",
@@ -15338,7 +17010,19 @@
    ],
    "coordinateSourceIds": [
     "osm-nominatim-2026-12-03"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.5274,
+    "targetLng": 0.0352,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "17-albert-street-st-albans",
@@ -15382,7 +17066,19 @@
    ],
    "coordinateSourceIds": [
     "osm-nominatim-2026-12-03"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.7489874,
+    "targetLng": -0.3383871,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "28-deynecourt-gardens-wanstead",
@@ -15426,7 +17122,19 @@
    ],
    "coordinateSourceIds": [
     "osm-nominatim-2026-12-03"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.5830339,
+    "targetLng": 0.0365341,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "colchester-general-hospital",
@@ -15470,7 +17178,19 @@
    ],
    "coordinateSourceIds": [
     "osm-nominatim-2026-12-03"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.9088659,
+    "targetLng": 0.8997426,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "gammons-farm-watford",
@@ -15514,7 +17234,19 @@
    ],
    "coordinateSourceIds": [
     "osm-openstreetmap-approximate"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.6565,
+    "targetLng": -0.3903,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "ashford-hospital-stanwell",
@@ -15558,7 +17290,19 @@
    ],
    "coordinateSourceIds": [
     "osm-openstreetmap-approximate"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.4467,
+    "targetLng": -0.4807,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   },
   {
    "id": "10-culloden-street-bow",
@@ -15604,7 +17348,19 @@
    ],
    "coordinateSourceIds": [
     "osm-openstreetmap-approximate"
-   ]
+   ],
+   "streetView": {
+    "targetLat": 51.5148,
+    "targetLng": -0.0067,
+    "panoLat": null,
+    "panoLng": null,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+   },
+   "streetViewReason": null
   }
  ]
 }

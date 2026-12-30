@@ -40,6 +40,24 @@
       "title_de": "Familienkarte | FitzMaurice und Andrews",
       "description_de": "Eine interaktive Karte der Orte, an denen die Familien FitzMaurice und Andrews geboren wurden, lebten, heirateten, arbeiteten, dienten, zur See fuhren, starben und begraben wurden, mit einer Zeitlinie zum Abspielen."
     },
+    "photos": {
+      "title": "Photos | The FitzMaurice & Andrews Heritage",
+      "heading": "Photos",
+      "title_de": "Fotos | FitzMaurice und Andrews",
+      "heading_de": "Fotos",
+      "description": "Every photograph, document and newspaper cutting of the FitzMaurice and Andrews families on this site, by decade, with a search.",
+      "description_de": "Alle Fotos, Dokumente und Zeitungsausschnitte der Familien FitzMaurice und Andrews auf dieser Website, nach Jahrzehnten geordnet, mit Suche.",
+      "exclude": ["photos/home/tree.jpg", "photos/home/map.jpg"],
+      "same": [
+        ["photos/wedding-church-steps-couple.jpg", "photos/home/hero-ron-and-pat.jpg"],
+        ["photos/andrews-family-sepia.jpg", "photos/home/branches.jpg"],
+        ["photos/wedding-album-cover-inscription.jpg", "photos/home/wedding.jpg"],
+        ["images/records/1841-falcke-household-battersea.jpg", "photos/home/sources.jpg"],
+        ["images/chart/fitzmaurice-chart-full.jpg", "images/chart/fitzmaurice-chart-view.jpg", "images/chart/p8-copy.jpg"],
+        ["images/records/s60/marriage-1915-scan-b.jpg", "images/records/s60/marriage-1915-scan-c.jpg"]
+      ],
+      "documents": [{ "match": ["images/records/notebook/*"], "title": "Research notebook", "title_de": "Forschungsnotizbuch" }]
+    },
     "ask": {
       "file": "ask.html",
       "title": "Ask Stuart | FitzMaurice & Andrews",
@@ -72,6 +90,11 @@
       "group": "Explore",
       "label": "Family Map",
       "label_de": "Familienkarte"
+    },
+    {
+      "href": "photos.html",
+      "label": "Photos",
+      "label_de": "Fotos"
     },
     {
       "href": "branches.html",

@@ -4,12 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grandma Pat's FitzMaurice chart | Family history</title>
-    <meta name="description" content="A hand-drawn FitzMaurice family chart found in a box of Grandma Pat's genealogy research, from Walter FitzOtho of Windsor through the Lords of Kerry to Edward FitzMaurice's children. Click any name to read it.">
+    <meta name="description" content="The large hand-lettered FitzMaurice family chart that Grandma Pat Andrews drew up from her own genealogy research, found among her papers: what it shows, the main findings, and every name explained.">
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="branch.css">
     <link rel="stylesheet" href="stuart.css">
 <link rel="stylesheet" href="nav.css">
 <style>
+
+/* ===== Grandma Pat's chart page (rebuilt 30 December 2026) ===== */
 .chart-wrap{position:relative;margin:1.2rem auto;max-width:1100px;border:1px solid var(--border);background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.12)}
 .chart-wrap img{display:block;width:100%;height:auto}
 .spot{position:absolute;display:block;border:2px solid rgba(184,134,11,.55);background:rgba(255,215,0,.08);border-radius:3px;cursor:pointer;transition:background .15s,border-color .15s}
@@ -45,6 +47,127 @@
 .panel-jump a{font-family:'Cinzel',serif;font-size:.75rem;padding:.25rem .7rem;border:1px solid var(--gold-dark);border-radius:999px;color:var(--burgundy);text-decoration:none;background:#fff}
 @media (max-width:700px){.spot-label{display:none!important}.entries summary{font-size:.9rem}}
 
+/* Exhibit hero */
+.exhibit-hero{margin:0 calc(50% - 50vw) 1.6rem;padding:2.2rem max(1rem, calc(50vw - 50%)) 2.4rem;background:radial-gradient(ellipse at 50% 0%, #26264a 0%, #1a1a2e 60%, #12121f 100%);color:#f4ecd8;text-align:center}
+.exhibit-hero .eyebrow{font-family:'Cinzel',serif;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;color:var(--gold);margin:0 0 .6rem}
+.exhibit-hero h1{font-family:'Cinzel',serif;font-weight:600;font-size:clamp(1.7rem,4.2vw,3rem);line-height:1.15;margin:.2rem 0 .5rem;color:#fff}
+.exhibit-hero .credit{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.15rem,2.4vw,1.55rem);color:#f1d77a;margin:.2rem 0 1rem}
+.exhibit-hero .lede{max-width:820px;margin:0 auto 1.4rem;color:#e9e1cf;font-size:1.12rem}
+.exhibit-hero .credit-src{font-family:'EB Garamond',serif;font-size:.92rem;color:#c9c0aa;margin:-.6rem auto 1.2rem}
+.viewer{position:relative;max-width:1180px;margin:0 auto;border:1px solid rgba(255,215,0,.45);border-radius:6px;background:#0d0d16;box-shadow:0 18px 50px rgba(0,0,0,.55), 0 0 0 6px rgba(255,215,0,.08);overflow:hidden}
+.viewer-stage{position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;cursor:grab;touch-action:none;background:#0d0d16}
+.viewer-stage.dragging{cursor:grabbing}
+.viewer-layer{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0;will-change:transform}
+.viewer-layer img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.viewer .spot{border-color:rgba(255,215,0,.0);background:transparent}
+.viewer.show-panels .spot{border-color:rgba(255,215,0,.75);background:rgba(255,215,0,.10)}
+.viewer .spot:hover,.viewer .spot:focus{border-color:#FFD700;background:rgba(255,215,0,.22)}
+.viewer .spot-label{display:none;top:4px;left:4px}
+.viewer.show-panels .spot:hover .spot-label,.viewer.show-panels .spot:focus .spot-label{display:block}
+.viewer-bar{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;justify-content:center;padding:.55rem .6rem;background:#16162a;border-top:1px solid rgba(255,215,0,.3);font-family:'EB Garamond',serif}
+.viewer-bar button,.viewer-bar a.vbtn{font-family:'Cinzel',serif;font-size:.74rem;letter-spacing:.04em;color:#FFD700;background:transparent;border:1px solid rgba(255,215,0,.55);border-radius:999px;padding:.3rem .8rem;cursor:pointer;text-decoration:none;line-height:1.3}
+.viewer-bar button:hover,.viewer-bar a.vbtn:hover{background:rgba(255,215,0,.15)}
+.viewer-bar .zlvl{min-width:3.4rem;color:#e9e1cf;font-size:.95rem}
+.viewer-bar label{color:#e9e1cf;font-size:.95rem;cursor:pointer;display:inline-flex;gap:.35rem;align-items:center}
+.viewer-hint{font-family:'EB Garamond',serif;color:#c9c0aa;font-size:.92rem;margin:.7rem auto 0;max-width:820px}
+.viewer.is-full{position:fixed;inset:0;z-index:3000;max-width:none;border-radius:0;display:flex;flex-direction:column}
+.viewer.is-full .viewer-stage{flex:1;aspect-ratio:auto}
+body.viewer-open{overflow:hidden}
+.hero-facts{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1.3rem auto 0;padding:0;list-style:none;max-width:1000px}
+.hero-facts li{border:1px solid rgba(255,215,0,.35);border-radius:6px;padding:.45rem .9rem;min-width:120px;background:rgba(255,255,255,.04)}
+.hero-facts b{display:block;font-family:'Cinzel',serif;color:#FFD700;font-size:1.25rem;font-weight:600}
+.hero-facts span{font-family:'EB Garamond',serif;font-size:.92rem;color:#e9e1cf}
+
+/* Contents */
+.contents{display:flex;flex-wrap:wrap;gap:.45rem;justify-content:center;margin:.4rem auto 1.6rem;max-width:1000px}
+.contents a{font-family:'Cinzel',serif;font-size:.76rem;padding:.35rem .85rem;border:1px solid var(--gold-dark);border-radius:999px;color:var(--burgundy);text-decoration:none;background:#fff}
+.contents a:hover{background:var(--parchment)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;max-width:1080px;margin:1rem auto}
+.about-card{background:#fff;border:1px solid var(--border);border-top:4px solid var(--gold-dark);border-radius:6px;padding:.9rem 1.1rem;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.about-card h3{font-family:'Cinzel',serif;font-size:1rem;color:var(--burgundy);margin:.1rem 0 .5rem}
+.about-card p{margin:.3rem 0;font-size:1.05rem}
+.about-card .src{font-family:'EB Garamond',serif;font-size:.9rem;color:#555}
+.read-steps{counter-reset:rs;list-style:none;max-width:900px;margin:1rem auto;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem}
+.read-steps li{position:relative;background:var(--parchment);border:1px solid var(--border);border-radius:6px;padding:.8rem .9rem .8rem 3rem}
+.read-steps li::before{counter-increment:rs;content:counter(rs);position:absolute;left:.8rem;top:.8rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--burgundy);color:#FFD700;font:600 .85rem/1.6rem 'Cinzel',serif;text-align:center}
+.stamp-fig{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:center;max-width:900px;margin:1.2rem auto;background:#fff;border:1px solid var(--border);border-radius:6px;padding:.8rem 1rem}
+.stamp-fig img{max-width:300px;width:100%;border:1px solid var(--border)}
+.stamp-fig figcaption{flex:1;min-width:240px;font-family:'EB Garamond',serif;font-size:1rem}
+
+/* Findings */
+.finding-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1rem;max-width:1120px;margin:1rem auto}
+.finding{background:#fff;border:1px solid var(--border);border-radius:8px;padding:1rem 1.1rem .9rem;box-shadow:0 3px 14px rgba(0,0,0,.06);display:flex;flex-direction:column}
+.finding .fnum{font-family:'Cinzel',serif;color:var(--gold-dark);font-size:.8rem;letter-spacing:.12em}
+.finding h3{font-family:'Cinzel',serif;font-size:1.02rem;line-height:1.35;margin:.2rem 0 .5rem;color:var(--ink)}
+.finding p{margin:.25rem 0 .5rem;font-size:1.04rem}
+.finding .fsrc{margin-top:auto;font-family:'EB Garamond',serif;font-size:.9rem;color:#555;border-top:1px dotted var(--border);padding-top:.45rem}
+.legend{display:flex;flex-wrap:wrap;gap:.5rem 1rem;justify-content:center;max-width:1000px;margin:.8rem auto 1rem;font-family:'EB Garamond',serif;font-size:.95rem}
+.legend span.lg{display:inline-flex;gap:.35rem;align-items:center}
+
+/* Generation bands */
+.gen-band{max-width:1080px;margin:2.6rem auto .6rem;padding:.9rem 1.2rem;background:linear-gradient(90deg,#1a1a2e,#2a2a4a);color:#f4ecd8;border-left:6px solid var(--gold);border-radius:4px}
+.gen-band .gnum{font-family:'Cinzel',serif;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#FFD700}
+.gen-band h3{font-family:'Cinzel',serif;font-weight:600;font-size:1.25rem;margin:.15rem 0 .3rem;color:#fff}
+.gen-band p{margin:.2rem 0;font-size:1.05rem;color:#e9e1cf}
+.gen-band a{color:#f1d77a}
+
+/* Tables */
+.table-scroll{overflow-x:auto;max-width:1140px;margin:1rem auto;-webkit-overflow-scrolling:touch}
+table.cmp{width:100%;border-collapse:collapse;background:#fff;font-size:1rem;min-width:720px}
+table.cmp caption{caption-side:top;text-align:left;font-family:'Cinzel',serif;color:var(--burgundy);padding:.4rem 0;font-size:1rem}
+table.cmp th{background:#1a1a2e;color:#FFD700;font-family:'Cinzel',serif;font-weight:600;font-size:.8rem;text-align:left;padding:.55rem .6rem}
+table.cmp td{border-bottom:1px solid var(--border);padding:.55rem .6rem;vertical-align:top}
+table.cmp tr:nth-child(even) td{background:var(--parchment)}
+table.cmp td.st{white-space:nowrap}
+.verdict{font-family:'EB Garamond',serif;font-weight:600}
+.verdict.agree{color:#155724}
+.verdict.diff{color:#8B0000}
+.verdict.open{color:#6b4e00}
+
+/* Big questions */
+.question{max-width:1000px;margin:1.4rem auto;background:#fff;border:1px solid var(--border);border-radius:8px;overflow:hidden;box-shadow:0 3px 14px rgba(0,0,0,.06)}
+.question .qhead{background:var(--parchment);border-bottom:1px solid var(--border);padding:.8rem 1.2rem}
+.question .qhead .qn{font-family:'Cinzel',serif;font-size:.75rem;letter-spacing:.14em;color:var(--gold-dark);text-transform:uppercase}
+.question h3{font-family:'Cinzel',serif;font-size:1.15rem;margin:.15rem 0 0;color:var(--burgundy)}
+.question .qbody{padding:.8rem 1.2rem 1rem}
+.question .answer{font-size:1.12rem;border-left:4px solid var(--gold-dark);padding:.2rem 0 .2rem .8rem;margin:.3rem 0 .8rem}
+.question p{margin:.35rem 0 .6rem}
+.qfig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:1rem;align-items:start;margin:.6rem 0}
+.qfig img{width:100%;border:1px solid var(--border);border-radius:4px}
+.qfig figcaption{font-family:'EB Garamond',serif;font-size:.95rem;color:#444;margin-top:.3rem}
+@media (max-width:760px){.qfig{grid-template-columns:1fr}}
+.chain{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin:.6rem 0}
+.chain .node{background:var(--parchment);border:1px solid var(--border);border-radius:999px;padding:.2rem .75rem;font-size:.98rem}
+.chain .arrow{color:var(--gold-dark);font-weight:bold}
+.chain .node.dashed{border:2px dashed var(--burgundy);background:#fff}
+.chain .node.cousin{border-color:#0b4f8a}
+
+/* Open questions */
+.oq{max-width:960px;margin:1rem auto;padding:0;list-style:none;counter-reset:oq}
+.oq li{position:relative;background:#fff;border:1px solid var(--border);border-radius:6px;padding:.8rem 1rem .8rem 3.2rem;margin:.6rem 0}
+.oq li::before{counter-increment:oq;content:counter(oq);position:absolute;left:.9rem;top:.8rem;width:1.6rem;height:1.6rem;border-radius:50%;background:#1a1a2e;color:#FFD700;font:600 .85rem/1.6rem 'Cinzel',serif;text-align:center}
+.oq h3{font-family:'Cinzel',serif;font-size:1rem;margin:0 0 .3rem;color:var(--burgundy)}
+.oq p{margin:.2rem 0}
+
+/* Sources */
+.src-list{max-width:960px;margin:1rem auto;padding-left:1.4rem}
+.src-list li{margin:.45rem 0}
+.src-note{font-family:'EB Garamond',serif;color:#555}
+
+/* Entry card (popup for a clicked name) */
+.entry-card{position:fixed;right:1rem;bottom:1rem;z-index:3100;width:min(420px,calc(100vw - 2rem));max-height:min(70vh,560px);overflow:auto;background:#fff;border:1px solid var(--gold-dark);border-top:5px solid var(--burgundy);border-radius:8px;box-shadow:0 14px 40px rgba(0,0,0,.35);padding:.9rem 1rem 1rem;display:none}
+.entry-card.open{display:block}
+.entry-card h3{font-family:'Cinzel',serif;font-size:1.02rem;margin:0 2rem .4rem 0;color:var(--ink)}
+.entry-card .chart-words{font-family:'EB Garamond',serif;font-style:italic;background:#FDF8F0;border-left:3px solid var(--gold-dark);padding:.4rem .8rem;margin:.3rem 0 .6rem}
+.entry-card p{font-size:1.02rem;margin:.3rem 0 .6rem}
+.entry-card ul{margin:.2rem 0 .6rem 1.2rem}
+.entry-card .card-close{position:absolute;right:.5rem;top:.45rem;border:none;background:transparent;font-size:1.5rem;line-height:1;cursor:pointer;color:var(--burgundy)}
+.entry-card .card-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem;font-family:'EB Garamond',serif}
+.entry-card .card-actions a,.entry-card .card-actions button{font-family:'Cinzel',serif;font-size:.72rem;border:1px solid var(--gold-dark);border-radius:999px;padding:.25rem .7rem;background:#fff;color:var(--burgundy);text-decoration:none;cursor:pointer}
+@media (max-width:700px){.entry-card{right:.5rem;left:.5rem;bottom:.5rem;width:auto;max-height:60vh}}
+
 </style>
 </head>
 <body>
@@ -57,13 +180,164 @@
         <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
     </div>
 </nav>
-<div class="page-container">
-    <div class="hero-intro">
-        <div class="hero-title">Found in a box of Grandma Pat's genealogy research</div>
-        <h1 id="the-fitzmaurice-family-chart">The FitzMaurice family chart</h1>
-        <p class="lede">A copy of a large hand-lettered family tree, found in December 2026 in a box of Grandma Pat's genealogy research. She had done this research at some point, possibly working with a professional genealogist. It starts with Walter FitzOtho, keeper of Windsor Castle for William the Conqueror, runs through twenty Lords of Kerry, and ends with Pat's father Baron and his brother and sisters. Click any panel, then any name, to read what the chart says and what the records say.</p>
+<div class="entry-card" id="entryCard" role="dialog" aria-modal="false" aria-labelledby="entryCardTitle">
+    <button type="button" class="card-close" id="entryCardClose" aria-label="Close">&times;</button>
+    <h3 id="entryCardTitle"></h3>
+    <div id="entryCardBody"></div>
+    <div class="card-actions"><a href="#" id="entryCardJump">Read it in the walkthrough</a></div>
+</div>
+<header class="exhibit-hero" id="top">
+    <p class="eyebrow">A family document from Grandma Pat's papers</p>
+    <h1 id="the-fitzmaurice-family-chart">Grandma Pat's FitzMaurice family chart</h1>
+    <p class="credit">Drawn up by Grandma Pat from her own genealogy research</p>
+    <p class="credit-src">Patricia (Pat) Andrews, née FitzMaurice, probably born early 1929, died 2020. That she made the chart is the family's account (Sebastian Belfiore, 30 December 2026). <span class="pill pill-family-tradition">Family tradition</span></p>
+    <p class="lede">One large hand-lettered sheet that carries the FitzMaurice family from Walter FitzOtho, keeper of Windsor Castle for William the Conqueror, through twenty Lords of Kerry and a Carlow family of twenty children, to Pat's father Baron and his brother and sisters. Zoom in, drag to move around, and click a panel to jump to it.</p>
+    <div class="viewer" id="viewer">
+        <div class="viewer-stage" id="viewerStage" aria-label="The whole chart. Drag to pan, use the buttons or the scroll wheel to zoom.">
+            <div class="viewer-layer" id="viewerLayer">
+                <img src="images/chart/fitzmaurice-chart-full.jpg" alt="The whole FitzMaurice family chart made by Grandma Pat: a coat of arms and crest at the top, two rows of draped panels for the Lords of Kerry, and three large panels below for the three sons of the 20th Lord of Kerry" width="4000" height="3000" draggable="false">
+                <a class="spot" href="#p1-origins" style="left:29.30%;top:9.11%;width:35.16%;height:11.98%" aria-label="The arms and the opening words"><span class="spot-label">The arms and the opening words</span></a>
+                <a class="spot" href="#p2a-lords-1" style="left:8.79%;top:18.88%;width:36.62%;height:8.07%" aria-label="Raymond le Gros to the fifth Lord of Kerry"><span class="spot-label">Raymond le Gros to the fifth Lord of Kerry</span></a>
+                <a class="spot" href="#p2b-lords-2" style="left:44.43%;top:18.88%;width:37.11%;height:8.07%" aria-label="The sixth to the twelfth Lords"><span class="spot-label">The sixth to the twelfth Lords</span></a>
+                <a class="spot" href="#p3-lords-3" style="left:8.79%;top:27.34%;width:45.41%;height:7.16%" aria-label="The thirteenth to the twentieth Lords"><span class="spot-label">The thirteenth to the twentieth Lords</span></a>
+                <a class="spot" href="#p4-thomas" style="left:9.28%;top:41.67%;width:29.30%;height:36.46%" aria-label="Thomas, 1st Earl of Kerry: the Lansdowne panel"><span class="spot-label">Thomas, 1st Earl of Kerry: the Lansdowne panel</span></a>
+                <a class="spot" href="#p5-william" style="left:38.57%;top:41.67%;width:16.11%;height:29.30%" aria-label="William FitzMaurice of Gallane: the middle panel"><span class="spot-label">William FitzMaurice of Gallane: the middle panel</span></a>
+                <a class="spot" href="#p6-james" style="left:54.69%;top:41.67%;width:27.34%;height:31.25%" aria-label="James FitzMaurice of Kilmihill: Pat's own line"><span class="spot-label">James FitzMaurice of Kilmihill: Pat's own line</span></a>
+                <a class="spot" href="#p7-london" style="left:54.20%;top:70.31%;width:28.81%;height:10.42%" aria-label="John and Eliza: the London and Birmingham family"><span class="spot-label">John and Eliza: the London and Birmingham family</span></a>
+            </div>
+        </div>
+        <div class="viewer-bar" role="toolbar" aria-label="Chart viewer controls">
+            <button type="button" id="zoomOut" aria-label="Zoom out">&minus;</button>
+            <span class="zlvl" id="zoomLevel" aria-live="polite">100%</span>
+            <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+            <button type="button" id="zoomReset">Reset</button>
+            <button type="button" id="zoomFull" aria-pressed="false">Full screen</button>
+            <label><input type="checkbox" id="panelToggle"> Show the panels</label>
+            <a class="vbtn" href="images/chart/fitzmaurice-chart-full.jpg" target="_blank" rel="noopener">Open the full-size photograph</a>
+        </div>
     </div>
-    <div class="note"><strong>How sure is it?</strong> The chart is a family pedigree, not a record. Its London end is right in every detail that can be checked: Eliza Taylor's father, Anne Randell of Guernsey, the Falcke marriage, Ada's husband, Walter's wife and Edward's children all match English records. Its Irish middle agrees with a published history of the Carlow FitzMaurices. Its medieval top is copied from old printed pedigrees, and the step from Raymond le Gros to the Lords of Kerry is doubtful. The link from John FitzMaurice of the Tower of London to John FitzMaurice of Carlow is <em>probable</em>, not proved, and is drawn dashed on the family tree. Each entry below carries its own label: <span class="pill pill-confirmed">Confirmed</span> <span class="pill pill-probable">Probable</span> <span class="pill pill-family-tradition">Family tradition</span> <span class="pill pill-unverified">Unverified</span></div>
+    <p class="viewer-hint">On a computer, use the scroll wheel to zoom and drag to move. On a phone, pinch to zoom and drag with one finger. Double-click or double-tap to zoom in. Turn on &lsquo;Show the panels&rsquo; to see the eight parts of the chart, then click one to go to it.</p>
+    <ul class="hero-facts">
+        <li><b>8</b><span>parts of the sheet</span></li>
+        <li><b>20</b><span>Lords of Kerry</span></li>
+        <li><b>3</b><span>sons of the 20th Lord</span></li>
+        <li><b>20</b><span>children of John of Carlow</span></li>
+        <li><b>133</b><span>people added to the tree</span></li>
+    </ul>
+</header>
+<nav class="contents" aria-label="On this page">
+    <a href="#about-the-chart">About the chart</a>
+    <a href="#key-findings">Key findings</a>
+    <a href="#pats-line">Pat's line</a>
+    <a href="#walkthrough">Generation by generation</a>
+    <a href="#chart-vs-records">Chart versus records</a>
+    <a href="#big-questions">The big questions</a>
+    <a href="#open-questions">Open questions</a>
+    <a href="#sources">Sources</a>
+</nav>
+<div class="page-container">
+
+    <h2 class="section-header" id="about-the-chart">About the chart</h2>
+    <div class="about-grid">
+        <div class="about-card">
+            <h3>Who made it</h3>
+            <p>Grandma Pat, Patricia Andrews, née FitzMaurice, drew up this chart herself from her own genealogy research. <span class="pill pill-family-tradition">Family tradition</span></p>
+            <p class="src">Source: the family's account, Sebastian Belfiore, 30 December 2026.</p>
+        </div>
+        <div class="about-card">
+            <h3>What it is</h3>
+            <p>A large hand-lettered pedigree on one sheet, headed by a shield of arms and the motto <em>Virtute non verbis</em> (&lsquo;by deeds, not words&rsquo;), with a crest of a centaur drawing a bow. The sheet we have is stamped <em>COPY 10-7-05</em>, so it is a copy of the drawing. <span class="pill pill-confirmed">Proved</span></p>
+            <p class="src">Source: the chart itself, photographed in December 2026 (<a href="#stamp">the stamp</a>).</p>
+        </div>
+        <div class="about-card">
+            <h3>How it was found</h3>
+            <p>The chart was found among Pat's papers, and Sebastian photographed it in December 2026: one photograph of the whole sheet and six close-ups. <span class="pill pill-family-tradition">Family tradition</span></p>
+            <p class="src">Source: the family's account; <a href="research-notes.html#chart-december-2026">research notes, 10 December 2026</a>.</p>
+        </div>
+        <div class="about-card">
+            <h3>What it covers</h3>
+            <p>From Walter FitzOtho, castellan of Windsor Castle in the reign of William the Conqueror (1066 to 1087), down to the children of Edward Dixon FitzMaurice, the youngest of whom, Eileen Sybil, was born in 1907. The places run from Windsor through Kerry, Limerick and Carlow in Ireland to Birmingham and London. <span class="pill pill-confirmed">Proved</span> as a description of the sheet.</p>
+            <p class="src">Source: the chart, <a href="#p1-origins">opening words</a> and <a href="#p7-london">London panel</a>; Eileen Sybil's birth on her <a href="family-tree.html#/person/eileen-sybil-fitzmaurice">profile</a>.</p>
+        </div>
+    </div>
+
+    <h3 class="sub-head" id="how-to-read" style="font-family:'Cinzel',serif;text-align:center;color:var(--burgundy);margin-top:2rem">How to read the chart</h3>
+    <ol class="read-steps">
+        <li><strong>Start at the top.</strong> The shield of arms is on the left, the opening words about Walter FitzOtho are in the middle, and the centaur crest is on the right.</li>
+        <li><strong>Follow the two rows of draped panels.</strong> Each small panel is one Lord of Kerry, from Raymond le Gros and the 1st Lord to William, the 20th Lord, who died in 1697 &lsquo;Leaving 3 sons, Thomas, William and James&rsquo;.</li>
+        <li><strong>Look at the three large panels below.</strong> They belong to those three sons: Thomas, 1st Earl of Kerry, on the left (the Lansdowne and Orkney cousins), William of Gallane in the middle, and James of Kilmihill on the right.</li>
+        <li><strong>Follow the right-hand panel down.</strong> James's line runs through Harman and John of Carlow and his twenty children, then crosses to London, where it ends with &lsquo;Edward married Edith Spencer&rsquo; and their children Marjorie, Robert, Baron and Eileen Sybil. Baron was Pat's father.</li>
+        <li><strong>Click as you go.</strong> In each panel below, click a name on the picture to open a card with what the chart says, what the records say, and a link to that person's profile.</li>
+    </ol>
+
+    <figure class="stamp-fig" id="stamp">
+        <img src="images/chart/p8-copy.jpg" alt="The bottom right corner of the chart, stamped COPY 10-7-05" loading="lazy">
+        <figcaption>The bottom right corner of the sheet, stamped <em>COPY 10-7-05</em>. The drawing names Eileen Sybil, born at the end of 1907, so it cannot be earlier than 1907. If the stamp is a date, it is more likely 2005 than 1905. <span class="pill pill-possible">Possible</span> Source: the chart; Eileen Sybil's birth on her <a href="family-tree.html#/person/eileen-sybil-fitzmaurice">profile</a>.</figcaption>
+    </figure>
+
+    <div class="note"><strong>How sure is it?</strong> The chart is a family pedigree, not a record. Its London end is right in every detail that can be checked: Eliza Taylor's father, Anne Randell of Guernsey, the Falcke marriage, Ada's husband, Walter's wife and Edward's children all match English records. Its Irish middle agrees with a published history of the Carlow FitzMaurices. Its medieval top follows old printed pedigrees, and the step from Raymond le Gros to the Lords of Kerry is doubtful. The link from John FitzMaurice of the Tower of London to John FitzMaurice of Carlow is <em>probable</em>, not proved, and is drawn dashed on the family tree. Each entry below carries its own label.</div>
+    <div class="legend" aria-label="What the labels mean">
+        <span class="lg"><span class="pill pill-confirmed">Proved</span> shown by records, or confirmed on the sheet itself</span>
+        <span class="lg"><span class="pill pill-probable">Probable</span> two sources agree, but no record proves it outright</span>
+        <span class="lg"><span class="pill pill-possible">Possible</span> a reasonable reading, not yet checked</span>
+        <span class="lg"><span class="pill pill-family-tradition">Family tradition</span> rests on the chart or the family's account</span>
+        <span class="lg"><span class="pill pill-unverified">Unverified</span> not yet checked against another source</span>
+        <span class="lg"><span class="pill pill-disproved">Disproved</span> the records rule it out</span>
+    </div>
+    <p class="prose" style="text-align:center;font-family:'EB Garamond',serif">On the entries further down, the label <span class="pill pill-confirmed">Confirmed</span> means the same as Proved.</p>
+
+    <h2 class="section-header" id="key-findings">Key findings</h2>
+    <div class="prose"><p>The main things the chart tells us, in plain language. Each one has a label saying how sure it is, and the source behind it.</p></div>
+    <div class="finding-grid">
+        <article class="finding">
+            <div class="fnum">FINDING 1</div>
+            <h3>Pat drew up the chart herself</h3>
+            <p>The chart is Grandma Pat's own work, drawn up from her own genealogy research, and it was found among her papers. <span class="pill pill-family-tradition">Family tradition</span></p>
+            <p class="fsrc">Source: the family's account, Sebastian Belfiore, 30 December 2026.</p>
+        </article>
+        <article class="finding">
+            <div class="fnum">FINDING 2</div>
+            <h3>It joins Pat's known family to a much older pedigree</h3>
+            <p>The bottom of the chart is Pat's own close family: her grandfather Edward, her father Baron, and Baron's brother and sisters. Above them it carries the line back through London, Carlow and Kerry to Windsor. 133 people named on the chart were added to the family tree. <span class="pill pill-confirmed">Proved</span> as a description of the sheet.</p>
+            <p class="fsrc">Source: the chart, <a href="#p7-london">London panel</a>; <a href="research-notes.html#chart-december-2026">research notes, 10 December 2026</a>.</p>
+        </article>
+        <article class="finding">
+            <div class="fnum">FINDING 3</div>
+            <h3>The London end matches the records</h3>
+            <p>Every name at the bottom that could be checked agrees with English records: Anne Randell of Guernsey, Fanny Mary Falcke, Ada's husband Edward Kendrick, Walter's wife Ellen May, and Edward's four children. The chart also names Eliza Taylor's father, John Taylor of Birmingham, which no record on the site had done. <span class="pill pill-probable">Probable</span> for John Taylor as her father; <span class="pill pill-confirmed">Proved</span> for the marriages checked in the indexes.</p>
+            <p class="fsrc">Source: <a href="https://www.freebmd.org.uk/cgi/search.pl" target="_blank" rel="noopener">FreeBMD, GRO indexes</a>, searched 10 December 2026; <a href="family-tree.html#/person/john-fitzmaurice">John FitzMaurice's profile</a>.</p>
+        </article>
+        <article class="finding">
+            <div class="fnum">FINDING 4</div>
+            <h3>Pat's line probably goes back to a Carlow family</h3>
+            <p>The chart lists John, the clerk at the Tower of London, as the fourth of the twenty children of John FitzMaurice of Carlow (1767 to 1840) and Henrietta Cary. A published family history says the same. No record yet names John's father, so this step is probable, not proved. <span class="pill pill-probable">Probable</span></p>
+            <p class="fsrc">Source: the chart, <a href="#p6-james">James panel</a>; <a href="https://www.fitzmaurice-family.com/John_FitzMaurice_of_Carlow.html" target="_blank" rel="noopener">fitzmaurice-family.com, John FitzMaurice of Carlow</a>.</p>
+        </article>
+        <article class="finding">
+            <div class="fnum">FINDING 5</div>
+            <h3>The Earls of Orkney are cousins, not ancestors</h3>
+            <p>The chart names &lsquo;The Honorable Thomas Fitzmaurice Married to The Countess of Orkney&rsquo; among the descendants of Thomas, 1st Earl of Kerry. Pat's line, as the chart draws it, comes from that earl's younger brother James. If the chart is right, the FitzMaurice Earls of Orkney were Pat's distant cousins through William, 20th Lord of Kerry. <span class="pill pill-probable">Probable</span></p>
+            <p class="fsrc">Source: the chart, <a href="#p4-thomas">Lansdowne panel</a>; <a href="kerry-cousins.html">Cousins of a Prime Minister and the Earls of Orkney</a>. A descent from the earls is <span class="pill pill-disproved">Disproved</span> by the <a href="https://www.thegazette.co.uk/London/issue/26051/page/2823/data.pdf" target="_blank" rel="noopener">London Gazette of 23 April 1890</a>.</p>
+        </article>
+        <article class="finding">
+            <div class="fnum">FINDING 6</div>
+            <h3>The &lsquo;keeper of the keys&rsquo; may be the first name on the chart</h3>
+            <p>The chart opens with &lsquo;Walter FitzOtho, Castellan of Windsor Castle&rsquo;. A castellan kept a royal castle, and its keys, for the king. That is the most likely meaning of the family's &lsquo;keeper of the keys&rsquo; story. <span class="pill pill-family-tradition">Family tradition</span></p>
+            <p class="fsrc">Source: the chart, <a href="#p1-origins">opening words</a>; <a href="windsor-to-kerry.html">From Windsor to Kerry</a>; <a href="https://en.wikipedia.org/wiki/Walter_FitzOther" target="_blank" rel="noopener">Wikipedia, Walter FitzOther</a>.</p>
+        </article>
+        <article class="finding">
+            <div class="fnum">FINDING 7</div>
+            <h3>A court case of 1846 backs the older Irish generations</h3>
+            <p>The Chancery case Fitzmaurice v Sadlier confirms that Harman FitzMaurice married Margaret, daughter of Gamaliel Fitzgerald, and that James was their only son. A later hearing names the chart's &lsquo;Miss Evans&rsquo; as Helena Maria Evans. The free pages do not name John of Carlow or his son, so they do not prove the step from Carlow to London. <span class="pill pill-probable">Probable</span></p>
+            <p class="fsrc">Source: <a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369" target="_blank" rel="noopener">Fitzmaurice v Sadlier, 1846, Irish Equity Reports vol. 9 p. 595</a>; <a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-802484649" target="_blank" rel="noopener">Rolls Court, 1848</a>.</p>
+        </article>
+        <article class="finding">
+            <div class="fnum">FINDING 8</div>
+            <h3>The top of the chart is the weakest part</h3>
+            <p>The chart makes the Lords of Kerry descend from Raymond le Gros through a son, Maurice. Wikipedia says Raymond and his wife Basilia had no children, and the old pedigrees do not agree on this link. <span class="pill pill-unverified">Unverified</span></p>
+            <p class="fsrc">Source: the chart, <a href="#p2a-lords-1">first row of Lords</a>; <a href="https://en.wikipedia.org/wiki/Raymond_FitzGerald" target="_blank" rel="noopener">Wikipedia, Raymond FitzGerald</a>.</p>
+        </article>
+    </div>
 
     <h2 class="section-header" id="pats-line">Pat's line on the chart</h2>
     <div class="prose"><p>Read from the top, the chart gives Grandma Pat this line of descent. Each name opens that person on the family tree.</p></div>
@@ -83,25 +357,14 @@
         <li><a href="family-tree.html#/person/robert-william-fitzmaurice">Robert W. FitzMaurice</a> <span class="pill pill-confirmed">Confirmed</span></li>
         <li><a href="family-tree.html#/person/edward-dixon-fitzmaurice">Edward Dixon FitzMaurice</a> <span class="pill pill-probable">Probable</span></li>
         <li><a href="family-tree.html#/person/reg-fitzmaurice">Baron Reginald FitzMaurice</a> <span class="pill pill-probable">Probable</span></li>
-        <li><a href="family-tree.html#/person/patricia-andrews">Grandma Pat</a>, Baron's daughter, who kept the chart.</li>
+        <li><a href="family-tree.html#/person/patricia-andrews">Grandma Pat</a>, Baron's daughter, who drew up the chart from her own genealogy research (family account, 30 December 2026).</li>
     </ol>
-    <h2 class="section-header" id="the-whole-sheet">The whole sheet</h2>
-    <div class="prose"><p>Its three large panels are the three sons of William, 20th Lord of Kerry: Thomas, the eldest, on the left, whose family became the Marquesses of Lansdowne; William of Gallane in the middle; and James of Kilmihill on the right, the line that leads to Pat. Click a panel to jump to it.</p></div>
-    <div class="panel-jump"><a href="#p1-origins">The arms and the opening words</a><a href="#p2a-lords-1">Raymond le Gros to the fifth Lord of Kerry</a><a href="#p2b-lords-2">The sixth to the twelfth Lords</a><a href="#p3-lords-3">The thirteenth to the twentieth Lords</a><a href="#p4-thomas">Thomas, 1st Earl of Kerry: the Lansdowne panel</a><a href="#p5-william">William FitzMaurice of Gallane: the middle panel</a><a href="#p6-james">James FitzMaurice of Kilmihill: Pat&#x27;s own line</a><a href="#p7-london">John and Eliza: the London and Birmingham family</a></div>
-    <div class="chart-tools"><label><input type="checkbox" id="spotToggle" checked> Show the clickable areas</label> <a href="images/chart/fitzmaurice-chart-full.jpg" target="_blank" rel="noopener">Open the full-size photograph</a></div>
-    <div class="chart-wrap chart-overview" id="overview">
-        <img src="images/chart/fitzmaurice-chart-view.jpg" alt="The whole FitzMaurice family chart: a coat of arms and crest at the top, two rows of draped panels for the Lords of Kerry, and three large panels below" width="2000" height="1500">
-        <a class="spot" href="#p1-origins" style="left:29.30%;top:9.11%;width:35.16%;height:11.98%" aria-label="The arms and the opening words"><span class="spot-label">The arms and the opening words</span></a>
-        <a class="spot" href="#p2a-lords-1" style="left:8.79%;top:18.88%;width:36.62%;height:8.07%" aria-label="Raymond le Gros to the fifth Lord of Kerry"><span class="spot-label">Raymond le Gros to the fifth Lord of Kerry</span></a>
-        <a class="spot" href="#p2b-lords-2" style="left:44.43%;top:18.88%;width:37.11%;height:8.07%" aria-label="The sixth to the twelfth Lords"><span class="spot-label">The sixth to the twelfth Lords</span></a>
-        <a class="spot" href="#p3-lords-3" style="left:8.79%;top:27.34%;width:45.41%;height:7.16%" aria-label="The thirteenth to the twentieth Lords"><span class="spot-label">The thirteenth to the twentieth Lords</span></a>
-        <a class="spot" href="#p4-thomas" style="left:9.28%;top:41.67%;width:29.30%;height:36.46%" aria-label="Thomas, 1st Earl of Kerry: the Lansdowne panel"><span class="spot-label">Thomas, 1st Earl of Kerry: the Lansdowne panel</span></a>
-        <a class="spot" href="#p5-william" style="left:38.57%;top:41.67%;width:16.11%;height:29.30%" aria-label="William FitzMaurice of Gallane: the middle panel"><span class="spot-label">William FitzMaurice of Gallane: the middle panel</span></a>
-        <a class="spot" href="#p6-james" style="left:54.69%;top:41.67%;width:27.34%;height:31.25%" aria-label="James FitzMaurice of Kilmihill: Pat&#x27;s own line"><span class="spot-label">James FitzMaurice of Kilmihill: Pat&#x27;s own line</span></a>
-        <a class="spot" href="#p7-london" style="left:54.20%;top:70.31%;width:28.81%;height:10.42%" aria-label="John and Eliza: the London and Birmingham family"><span class="spot-label">John and Eliza: the London and Birmingham family</span></a>
-    </div>
-    <p class="note">In the bottom right corner the sheet is stamped <em>COPY 10-7-05</em>. The drawing itself must be later than 1907, because it names Eileen Sybil, born that year. It calls Henry Petty-FitzMaurice 'Earl of Shelburne', a title he held from 1836 to 1863, so the Lansdowne part was copied from a book of those years. Who drew it is not known. The photographs were supplied by Seb in December 2026.</p>
 
+    <h2 class="section-header" id="walkthrough">Generation by generation</h2>
+    <div class="prose"><p>The chart, part by part, from the top of the sheet down to Pat's father. Each part shows the clean photograph of that piece of the chart. Click a name on the picture to open a card with the chart's own words, what the records say, and links to the people named. The same entries are listed under each picture.</p></div>
+    <div class="panel-jump"><a href="#p1-origins">The arms and the opening words</a><a href="#p2a-lords-1">Raymond le Gros to the fifth Lord of Kerry</a><a href="#p2b-lords-2">The sixth to the twelfth Lords</a><a href="#p3-lords-3">The thirteenth to the twentieth Lords</a><a href="#p4-thomas">Thomas, 1st Earl of Kerry: the Lansdowne panel</a><a href="#p5-william">William FitzMaurice of Gallane: the middle panel</a><a href="#p6-james">James FitzMaurice of Kilmihill: Pat&#x27;s own line</a><a href="#p7-london">John and Eliza: the London and Birmingham family</a></div>
+    <div class="chart-tools"><label><input type="checkbox" id="spotToggle" checked> Show the clickable areas</label></div>
+    <div class="gen-band"><div class="gnum">Part 1 of 8: the top of the sheet</div><h3>The arms and the opening words</h3><p>The shield, the motto, and Walter FitzOtho, keeper of Windsor Castle. The people here are real and well recorded; the family's descent from them is family tradition.</p></div>
     <section class="panel-sec" id="p1-origins">
     <h2 class="section-header">The arms and the opening words</h2>
     <div class="prose"><p>The top of the sheet: a shield of arms, a draped panel of text about where the family came from, and the crest, a centaur drawing a bow. The motto on both scrolls is Virtute non verbis, &#x27;by deeds, not words&#x27;.</p></div>
@@ -134,6 +397,7 @@
     </div>
     </section>
 
+    <div class="gen-band"><div class="gnum">Parts 2 to 4 of 8: the Lords of Kerry</div><h3>From Raymond le Gros through twenty Lords of Kerry</h3><p>Two rows of draped panels, one for each generation, ending with William, 20th Lord of Kerry, who died in 1697 and left three sons.</p></div>
     <section class="panel-sec" id="p2a-lords-1">
     <h2 class="section-header">Raymond le Gros to the fifth Lord of Kerry</h2>
     <div class="prose"><p>The first row of draped panels. Each panel is one generation, with the Lords of Kerry numbered from one.</p></div>
@@ -326,6 +590,7 @@
     </div>
     </section>
 
+    <div class="gen-band"><div class="gnum">Part 5 of 8: the eldest son</div><h3>Thomas, 1st Earl of Kerry, and the Lansdowne and Orkney cousins</h3><p>The left-hand panel. These are Pat's cousins, not her ancestors: the Earls of Shelburne, the Marquesses of Lansdowne, and the family that became the FitzMaurice Earls of Orkney.</p></div>
     <section class="panel-sec" id="p4-thomas">
     <h2 class="section-header">Thomas, 1st Earl of Kerry: the Lansdowne panel</h2>
     <div class="prose"><p>The eldest son&#x27;s panel. These are Pat&#x27;s cousins, not her ancestors: the Earls of Kerry, the Earls of Shelburne and the Marquesses of Lansdowne, and Thomas FitzMaurice who married the Countess of Orkney.</p></div>
@@ -486,6 +751,7 @@
     </div>
     </section>
 
+    <div class="gen-band"><div class="gnum">Part 6 of 8: the middle son</div><h3>William FitzMaurice of Gallane and Springfield Castle</h3><p>The middle panel, for the 20th Lord's second son and his descendants, including the family of Springfield Castle.</p></div>
     <section class="panel-sec" id="p5-william">
     <h2 class="section-header">William FitzMaurice of Gallane: the middle panel</h2>
     <div class="prose"><p>The second son&#x27;s panel. His daughter Mary married her cousin John, Earl of Shelburne, and his son John married James&#x27;s daughter Anne, so the three panels are knotted together.</p></div>
@@ -556,6 +822,7 @@
     </div>
     </section>
 
+    <div class="gen-band"><div class="gnum">Part 7 of 8: the third son, Pat's own line</div><h3>James FitzMaurice of Kilmihill, Harman, and John of Carlow</h3><p>The right-hand panel. From James through Harman to John FitzMaurice of Carlow and his twenty children, one of whom, John, went to England.</p></div>
     <section class="panel-sec" id="p6-james">
     <h2 class="section-header">James FitzMaurice of Kilmihill: Pat&#x27;s own line</h2>
     <div class="prose"><p>The third son&#x27;s panel is the one that leads to Pat. It runs from James of Kilmihill through Harman and James to John FitzMaurice of Carlow and his twenty children, the fourth of whom, John, moved to England.</p></div>
@@ -826,6 +1093,7 @@
     </div>
     </section>
 
+    <div class="gen-band"><div class="gnum">Part 8 of 8: London and Birmingham</div><h3>John and Eliza, and their children down to Baron</h3><p>The bottom of the right-hand panel. Every name here that can be checked matches English records, and it ends with Pat's father Baron and his brother and sisters.</p></div>
     <section class="panel-sec" id="p7-london">
     <h2 class="section-header">John and Eliza: the London and Birmingham family</h2>
     <div class="prose"><p>The bottom of the James panel crosses the Irish Sea. Every name here that can be checked has been found in English records, which is the strongest sign that the chart is genuine family knowledge.</p></div>
@@ -1003,29 +1271,165 @@
     </div>
     </section>
 
-    <h2 class="section-header" id="where-the-chart-is-wrong">Where the chart and the records disagree</h2>
-    <div class="prose"><p>A good chart is still a copy of a copy. These are the places where it differs from published sources. None of them touches the London end.</p></div>
-    <div class="entries">
-        <details><summary>Thomas, 1st Earl of Kerry</summary><p>The chart says he died in 1737. Wikipedia gives 16 March 1741; 1737 is the year his wife Anne died.</p></details>
-        <details><summary>Gerald FitzWalter&#x27;s sons</summary><p>The chart makes Maurice the eldest and William the second son. Wikipedia makes William the elder.</p></details>
-        <details><summary>Raymond le Gros and Basilia</summary><p>The chart descends the Lords of Kerry from Raymond&#x27;s son Maurice. Wikipedia says Raymond and Basilia had no children.</p></details>
-        <details><summary>Patrick, 17th Lord</summary><p>The chart says he died in 1610; Wikipedia gives 1600.</p></details>
-        <details><summary>Lady Anne and the Knight of Kerry</summary><p>The chart gives 1761 for her marriage; other sources give 1764.</p></details>
-        <details><summary>Lord Shelburne&#x27;s second wife</summary><p>The chart says Lady Mary FitzPatrick. She was Lady Louisa FitzPatrick. It also calls him the 1st Earl of Shelburne; he was the 2nd.</p></details>
-        <details><summary>Kilmihill</summary><p>The chart puts Kilmihill in County Limerick. Kilmihil is in County Clare.</p></details>
-        <details><summary>John of Springfield&#x27;s wife</summary><p>The chart says Anne, daughter of James of Kilmihill. Some pedigrees say Catherine Odell. The chart&#x27;s own entry for Anne says she married first John &#x27;C. Dell&#x27;, which suggests the two accounts describe one woman.</p></details>
-        <details><summary>Lady Muskerry&#x27;s father</summary><p>The chart makes Anne the daughter of Captain John FitzMaurice. Wikipedia makes her the daughter of John FitzMaurice of Springfield.</p></details>
-        <details><summary>Margaret, daughter of James</summary><p>The chart writes &#x27;Catherine Margaret Ellnor&#x27; under James&#x27;s second marriage, to Mrs Cooper. The Chancery case Fitzmaurice v Sadlier (1846) recites a deed of 1760 naming a daughter Margaret born to his first wife, Catherine Moore. Either there were two Margarets, or these names belong to the first marriage.</p></details>
-        <details><summary>John F. of Carlow&#x27;s mother</summary><p>The chart puts him under James&#x27;s first wife, Miss Moore. thepeerage.com makes him a son of Juliana Cooper, but he was born nine years before that marriage, so the chart is more likely right.</p></details>
-        <details><summary>Old Denis</summary><p>The chart writes &#x27;Old Denis Queens County&#x27;. The published family history has Old Derrig, Queen&#x27;s County, now County Laois.</p></details>
-        <details><summary>The date of the copy</summary><p>The sheet is stamped &#x27;COPY 10-7-05&#x27;, but it names Eileen Sybil, born in 1907. Either the stamp is from 2005, or the date was read wrongly.</p></details>
+    <h2 class="section-header" id="chart-vs-records">Chart versus records</h2>
+    <div class="prose"><p>Where the chart agrees with other sources, where it differs, and what is still unproved. Scroll the table sideways on a phone.</p></div>
+
+    <div class="table-scroll">
+    <table class="cmp">
+        <caption>Where the chart agrees</caption>
+        <thead><tr><th>Point</th><th>The chart says</th><th>The records say</th><th>Status</th><th>Source</th></tr></thead>
+        <tbody>
+            <tr><td>John Richard's wife</td><td>&lsquo;John Richard married Anne Randell Guernsey&rsquo;</td><td>Married at Lambeth, December quarter 1857 (1d 633). The 1861 and 1871 censuses give his wife's birthplace as Guernsey.</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="https://www.freebmd.org.uk/cgi/search.pl" target="_blank" rel="noopener">FreeBMD</a>; <a href="#p7-london-1">entry</a></td></tr>
+            <tr><td>Robert William's wife</td><td>&lsquo;Robert William married Fanny Mary daughter of William Gotleb Falcke&rsquo;</td><td>Married on 14 September 1861, already on this site.</td><td class="st"><span class="pill pill-confirmed">Proved</span></td><td><a href="family-tree.html#/person/robert-william-fitzmaurice">Robert William's profile</a></td></tr>
+            <tr><td>Ada's husband</td><td>&lsquo;Ada married Edward Kendrick&rsquo;</td><td>Eliza Ada Fitzmaurice and Edward Kendrick, Aston, June quarter 1886 (6d 418).</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="https://www.freebmd.org.uk/cgi/search.pl" target="_blank" rel="noopener">FreeBMD</a>; <a href="#p7-london-6">entry</a></td></tr>
+            <tr><td>Walter's wife and sons</td><td>&lsquo;Walter married Ellen May&rsquo;, with sons Robert and Patrick</td><td>Walter and Ellen Mabel May, King's Norton, March quarter 1895 (6c 479). Robert born 1896, Patrick born 1900.</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="https://www.freebmd.org.uk/cgi/search.pl" target="_blank" rel="noopener">FreeBMD</a>; <a href="#p7-london-10">entry</a></td></tr>
+            <tr><td>Edward's wife and children</td><td>&lsquo;Edward married Edith Spencer&rsquo;: Marjorie, Robert, Baron, Eileen Sybil</td><td>Edward Dixon married Edith Madeline Spencer at Brixton in 1897. The four children match the family records, including &lsquo;Baron&rsquo;, Reg's real first name.</td><td class="st"><span class="pill pill-confirmed">Proved</span></td><td><a href="family-tree.html#/person/edward-dixon-fitzmaurice">Edward Dixon's profile</a>; <a href="#p7-london-11">entry</a></td></tr>
+            <tr><td>Harry</td><td>&lsquo;Harry married Miss Harris&rsquo;, among Robert William's children</td><td>The 1871 census has a Harry, aged 5, in Robert William and Fanny Mary's household. His marriage has not been found.</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="#p7-london-8">entry</a></td></tr>
+            <tr><td>Eliza's father</td><td>&lsquo;married Eliza daughter of John Taylor of Birmingham&rsquo;</td><td>John married Eliza Taylor at St Martin's, Birmingham, on 3 February 1827, and a John Taylor witnessed the marriage. The chart is the only place her father is named.</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="family-tree.html#/person/john-fitzmaurice">John FitzMaurice's profile</a>; <a href="#p7-london-0">entry</a></td></tr>
+            <tr><td>Harman and Margaret</td><td>&lsquo;Harman married Margaret daughter of Gamaliel Fitzgerald&rsquo;</td><td>The Chancery case Fitzmaurice v Sadlier (1846) confirms the marriage, under a settlement of 1732.</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369" target="_blank" rel="noopener">Irish Equity Reports vol. 9 p. 595</a></td></tr>
+            <tr><td>John of Carlow</td><td>&lsquo;John F. Married to Henrietta Cary of Portarlington &hellip; Born 1767 Died 1840&rsquo;</td><td>The published family history gives his birth as 9 January 1767 and his death at Killeshin, County Carlow, on 23 January 1840, and names Henrietta Frances Cary.</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="https://www.fitzmaurice-family.com/John_FitzMaurice_of_Carlow.html" target="_blank" rel="noopener">fitzmaurice-family.com</a></td></tr>
+            <tr><td>The twenty children</td><td>Twenty children of John of Carlow, including one written &lsquo;Nameless&rsquo;</td><td>The published history numbers the children one to twenty and leaves out number 19, which fits a baby who died before being named.</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="carlow-to-london.html">From Carlow to the Tower</a></td></tr>
+            <tr><td>The Lords of Kerry</td><td>Twenty Lords, each with a death year</td><td>The death years mostly agree with Wikipedia's list of the Barons Kerry.</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="https://en.wikipedia.org/wiki/Baron_Kerry" target="_blank" rel="noopener">Wikipedia, Baron Kerry</a></td></tr>
+        </tbody>
+    </table>
     </div>
+
+    <div class="table-scroll">
+    <table class="cmp" id="where-the-chart-is-wrong">
+        <caption>Where the chart differs from other sources</caption>
+        <thead><tr><th>Point</th><th>The chart says</th><th>Other sources say</th><th>Status</th><th>Source</th></tr></thead>
+        <tbody>
+            <tr><td>Thomas, 1st Earl of Kerry</td><td>Died 1737</td><td>Died 16 March 1741. 1737 is the year his wife Anne died.</td><td class="st"><span class="verdict diff">Differs</span></td><td><a href="#p4-thomas-0">entry</a></td></tr>
+            <tr><td>Gerald FitzWalter's sons</td><td>Maurice the eldest, William the second son</td><td>Wikipedia makes William the elder.</td><td class="st"><span class="verdict diff">Differs</span></td><td><a href="https://en.wikipedia.org/wiki/Gerald_de_Windsor" target="_blank" rel="noopener">Wikipedia, Gerald de Windsor</a></td></tr>
+            <tr><td>Raymond le Gros and Basilia</td><td>The Lords of Kerry descend from Raymond's son Maurice</td><td>Wikipedia says Raymond and Basilia had no children.</td><td class="st"><span class="verdict diff">Differs</span></td><td><a href="https://en.wikipedia.org/wiki/Raymond_FitzGerald" target="_blank" rel="noopener">Wikipedia, Raymond FitzGerald</a></td></tr>
+            <tr><td>Patrick, 17th Lord</td><td>Died 1610</td><td>Wikipedia gives 1600.</td><td class="st"><span class="verdict diff">Differs</span></td><td><a href="https://en.wikipedia.org/wiki/Baron_Kerry" target="_blank" rel="noopener">Wikipedia, Baron Kerry</a></td></tr>
+            <tr><td>Lady Anne and the Knight of Kerry</td><td>Married 1761</td><td>Other sources give 1764.</td><td class="st"><span class="verdict diff">Differs</span></td><td><a href="#p4-thomas-8">entry</a></td></tr>
+            <tr><td>Lord Shelburne</td><td>&lsquo;1st Earl of Shelbourne&rsquo;, married &lsquo;Lady Mary Fitzpatrick&rsquo;</td><td>He was the 2nd Earl of Shelburne, and his second wife was Lady Louisa FitzPatrick.</td><td class="st"><span class="verdict diff">Differs</span></td><td><a href="https://en.wikipedia.org/wiki/William_Petty,_2nd_Earl_of_Shelburne" target="_blank" rel="noopener">Wikipedia, Lord Shelburne</a></td></tr>
+            <tr><td>Kilmihill</td><td>&lsquo;Kilmihill Co Limerick&rsquo;</td><td>Kilmihil is in County Clare.</td><td class="st"><span class="verdict diff">Differs</span></td><td><a href="#p6-james-0">entry</a></td></tr>
+            <tr><td>John of Springfield's wife</td><td>Anne, daughter of James of Kilmihill</td><td>Some pedigrees say Catherine Odell. The chart's own entry for Anne says she married first John &lsquo;C. Dell&rsquo;, which suggests the two accounts describe one woman.</td><td class="st"><span class="verdict open">Unresolved</span></td><td><a href="#p5-william-1">entry</a></td></tr>
+            <tr><td>Lady Muskerry's father</td><td>Anne, daughter of Captain John FitzMaurice</td><td>Wikipedia makes her the daughter of John FitzMaurice of Springfield.</td><td class="st"><span class="verdict diff">Differs</span></td><td><a href="#p5-william-6">entry</a></td></tr>
+            <tr><td>Margaret, daughter of James</td><td>&lsquo;Catherine Margaret Ellnor&rsquo;, written under James's second marriage</td><td>Fitzmaurice v Sadlier (1846) recites a deed of 1760 naming a daughter Margaret born to his first wife, Catherine Moore.</td><td class="st"><span class="verdict open">Unresolved</span></td><td><a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369" target="_blank" rel="noopener">Irish Equity Reports vol. 9 p. 595</a></td></tr>
+            <tr><td>John F. of Carlow's mother</td><td>Placed under James's first wife, Miss Moore</td><td>thepeerage.com makes him a son of Juliana Cooper, but he was born nine years before that marriage, so the chart is more likely right.</td><td class="st"><span class="verdict agree">Chart more likely right</span></td><td><a href="https://www.thepeerage.com/p16098.htm" target="_blank" rel="noopener">thepeerage.com p. 16098</a></td></tr>
+            <tr><td>Old Denis</td><td>&lsquo;Old Denis Queens County&rsquo;</td><td>The published family history has Old Derrig, Queen's County, now County Laois.</td><td class="st"><span class="verdict diff">Differs</span></td><td><a href="#p6-james-10">entry</a></td></tr>
+            <tr><td>The date of the copy</td><td>Stamped &lsquo;COPY 10-7-05&rsquo;</td><td>The sheet names Eileen Sybil, born in 1907. Either the stamp is from 2005, or the date was read wrongly.</td><td class="st"><span class="pill pill-possible">Possible</span></td><td><a href="#stamp">the stamp</a></td></tr>
+        </tbody>
+    </table>
+    </div>
+    <div class="prose"><p>None of these differences touches the London end of the chart, where every detail that could be checked agrees with the records.</p></div>
+
+    <div class="table-scroll">
+    <table class="cmp">
+        <caption>What is still unproved</caption>
+        <thead><tr><th>Point</th><th>The chart says</th><th>What is missing</th><th>Status</th><th>Source</th></tr></thead>
+        <tbody>
+            <tr><td>Carlow to London</td><td>John, who married Eliza Taylor, is one of the twenty children of John of Carlow</td><td>No record yet names the father of John, clerk at the Tower of London.</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="carlow-to-london.html">From Carlow to the Tower</a></td></tr>
+            <tr><td>James of Kilmihill</td><td>Third son of William, 20th Lord of Kerry</td><td>Wikipedia names only Thomas among the 20th Lord's sons. James's place rests on the chart and the published family history.</td><td class="st"><span class="pill pill-probable">Probable</span></td><td><a href="windsor-to-kerry.html">From Windsor to Kerry</a></td></tr>
+            <tr><td>Raymond le Gros to the 1st Lord</td><td>&lsquo;Maurice son of Raymond Le Grosse&rsquo;</td><td>Raymond is said to have had no children, and the old pedigrees differ.</td><td class="st"><span class="pill pill-unverified">Unverified</span></td><td><a href="#p2a-lords-1-1">entry</a></td></tr>
+            <tr><td>The line back to Walter FitzOtho</td><td>Walter was father of Gerald, whose son William was ancestor of the Earls of Kerry</td><td>Walter, Gerald and Raymond are real, well recorded men. That Pat's family descends from them rests on the chart and old printed pedigrees.</td><td class="st"><span class="pill pill-family-tradition">Family tradition</span></td><td><a href="windsor-to-kerry.html">From Windsor to Kerry</a></td></tr>
+            <tr><td>Otho, &lsquo;a Noble of Italy&rsquo;</td><td>Walter descended from Otho, or from &lsquo;Otherus a Baron&rsquo;</td><td>Neither story has been proved.</td><td class="st"><span class="pill pill-unverified">Unverified</span></td><td><a href="#p1-origins-1">entry</a></td></tr>
+            <tr><td>Gamaliel's daughters</td><td>&lsquo;Harriet Charlotte Agnes Eva Adeline&rsquo;</td><td>Not yet checked in Irish records.</td><td class="st"><span class="pill pill-family-tradition">Family tradition</span></td><td><a href="#p7-london-4">entry</a></td></tr>
+            <tr><td>Deborah's father</td><td>&lsquo;Deborah Daughter of Sir John Burks Bart. of Yorkshire 1701&rsquo;</td><td>&lsquo;Sir John Burks Bart.&rsquo; has not been identified.</td><td class="st"><span class="pill pill-unverified">Unverified</span></td><td><a href="#p5-william-0">entry</a></td></tr>
+        </tbody>
+    </table>
+    </div>
+
+    <h2 class="section-header" id="big-questions">The big questions</h2>
+    <div class="prose"><p>Four questions the chart helps to answer, explained simply.</p></div>
+
+    <article class="question" id="q-carlow">
+        <div class="qhead"><div class="qn">Question 1</div><h3>Does Pat's family come from the Carlow FitzMaurices, and so from the Lords of Kerry?</h3></div>
+        <div class="qbody">
+            <p class="answer"><strong>Probably, yes.</strong> The chart and a published family history both place John, the clerk at the Tower of London, among the children of John FitzMaurice of Carlow. No record yet names his father, so the step is drawn dashed on the family tree. <span class="pill pill-probable">Probable</span></p>
+            <div class="chain" aria-label="Pat's line on the chart">
+                <span class="node"><a href="family-tree.html#/person/kerry-lord-20">William, 20th Lord of Kerry</a></span><span class="arrow">&rsaquo;</span>
+                <span class="node"><a href="family-tree.html#/person/james-fitzmaurice-kilmihill">James of Kilmihill</a></span><span class="arrow">&rsaquo;</span>
+                <span class="node"><a href="family-tree.html#/person/harman-fitzmaurice-1704">Harman</a></span><span class="arrow">&rsaquo;</span>
+                <span class="node"><a href="family-tree.html#/person/james-fitzmaurice-1735">James</a></span><span class="arrow">&rsaquo;</span>
+                <span class="node"><a href="family-tree.html#/person/john-fitzmaurice-carlow">John of Carlow</a></span><span class="arrow">&rsaquo;</span>
+                <span class="node dashed"><a href="family-tree.html#/person/john-fitzmaurice">John of the Tower</a></span><span class="arrow">&rsaquo;</span>
+                <span class="node"><a href="family-tree.html#/person/robert-william-fitzmaurice">Robert William</a></span><span class="arrow">&rsaquo;</span>
+                <span class="node"><a href="family-tree.html#/person/edward-dixon-fitzmaurice">Edward Dixon</a></span><span class="arrow">&rsaquo;</span>
+                <span class="node"><a href="family-tree.html#/person/reg-fitzmaurice">Baron (Reg)</a></span><span class="arrow">&rsaquo;</span>
+                <span class="node"><a href="family-tree.html#/person/patricia-andrews">Pat</a></span>
+            </div>
+            <p class="src-note">The dashed outline marks the probable step from John of Carlow to John of the Tower.</p>
+            <figure class="qfig">
+                <a href="images/chart/p6-james.jpg" target="_blank" rel="noopener"><img src="images/chart/p6-james.jpg" alt="The James panel of the chart, with John of Carlow and his twenty children" loading="lazy"></a>
+                <figcaption>The panel of James of Kilmihill. Near the bottom, John of Carlow's children are listed in two rows, and a line runs from &lsquo;John&rsquo; down to &lsquo;married Eliza daughter of John Taylor of Birmingham&rsquo;. <a href="#p6-james">See every entry in this panel</a>.</figcaption>
+            </figure>
+            <p>Why it is taken seriously: the bottom of the chart, which can be checked against English records, is right in every detail. Two of the Carlow brothers also worked for the same department: John was a clerk of the Board of Ordnance at the Tower of London, and Robert Thomas worked in the Ordnance Office in Dublin. That is the strongest outside sign that the chart has John in the right family. <span class="pill pill-probable">Probable</span></p>
+            <p>Source: the chart; <a href="https://www.fitzmaurice-family.com/John_FitzMaurice_of_Carlow.html" target="_blank" rel="noopener">fitzmaurice-family.com, John FitzMaurice of Carlow</a>; <a href="carlow-to-london.html">From Carlow to the Tower</a>.</p>
+        </div>
+    </article>
+
+    <article class="question" id="q-orkney">
+        <div class="qhead"><div class="qn">Question 2</div><h3>How is Pat related to the Earls of Orkney?</h3></div>
+        <div class="qbody">
+            <p class="answer"><strong>As distant cousins, not by descent.</strong> If the chart is right, Pat and Cecil, 8th Earl of Orkney, were roughly eighth cousins, sharing William, 20th Lord of Kerry, who died in 1697. <span class="pill pill-probable">Probable</span></p>
+            <figure class="qfig">
+                <a href="images/chart/p4-thomas.jpg" target="_blank" rel="noopener"><img src="images/chart/p4-thomas.jpg" alt="The Lansdowne panel of the chart, naming the Hon. Thomas FitzMaurice married to the Countess of Orkney" loading="lazy"></a>
+                <figcaption>The panel of Thomas, 1st Earl of Kerry. It names &lsquo;The Honorable Thomas Fitzmaurice Married to The Countess of Orkney&rsquo;. <a href="#p4-thomas-10">See that entry</a>.</figcaption>
+            </figure>
+            <p>Pat kept two Evening News cuttings about Cecil FitzMaurice, who became the 8th Earl of Orkney in 1951 while serving in Korea, and the family believed there was a connection. There was one, but a few branches over. Thomas, the eldest son of the 20th Lord, became the 1st Earl of Kerry. His grandson, the Hon. Thomas FitzMaurice, married Mary O'Brien, Countess of Orkney, and their descendants were the FitzMaurice Earls of Orkney. His other grandson was William, Lord Shelburne, the Prime Minister. Pat's line, as the chart draws it, comes from James, the 20th Lord's third son.</p>
+            <p>The older idea that Pat's family descends from the Earls of Orkney stays ruled out: the London Gazette of 23 April 1890 names the 7th Earl's surviving brother and sister, and Edward Dixon is not among them. <span class="pill pill-disproved">Disproved</span></p>
+            <p>Source: the chart; <a href="kerry-cousins.html">Cousins of a Prime Minister and the Earls of Orkney</a>; <a href="https://www.thegazette.co.uk/London/issue/26051/page/2823/data.pdf" target="_blank" rel="noopener">London Gazette, 23 April 1890</a>.</p>
+        </div>
+    </article>
+
+    <article class="question" id="q-keys">
+        <div class="qhead"><div class="qn">Question 3</div><h3>Who was the &lsquo;keeper of the keys&rsquo;?</h3></div>
+        <div class="qbody">
+            <p class="answer"><strong>Most likely Walter FitzOtho, the first name on the chart.</strong> He was Castellan, or Constable, of Windsor Castle for William the Conqueror, the man who kept the castle for the king. <span class="pill pill-family-tradition">Family tradition</span></p>
+            <figure class="qfig">
+                <a href="images/chart/p1-origins.jpg" target="_blank" rel="noopener"><img src="images/chart/p1-origins.jpg" alt="The top of the chart: the shield of arms, the opening words about Walter FitzOtho, and the centaur crest" loading="lazy"></a>
+                <figcaption>The top of the sheet. The opening words begin &lsquo;Walter FitzOtho, Castellan of Windsor Castle in the reign of William the Conqueror&rsquo;. <a href="#p1-origins-1">See that entry</a>.</figcaption>
+            </figure>
+            <p>The family has long spoken of a &lsquo;keeper of the keys&rsquo;. There is also a later echo: Pat's great-great-grandfather John worked at the Tower of London, and his son John Richard gave his birthplace as the Tower. Either memory could have become the story. The chart points to the older one, but a family phrase cannot be proved from the chart alone.</p>
+            <p>Walter himself is a real, well recorded man. That Pat's family descends from him is family tradition. <span class="pill pill-family-tradition">Family tradition</span></p>
+            <p>Source: the chart; <a href="windsor-to-kerry.html">From Windsor to Kerry</a>; <a href="https://en.wikipedia.org/wiki/Walter_FitzOther" target="_blank" rel="noopener">Wikipedia, Walter FitzOther</a>.</p>
+        </div>
+    </article>
+
+    <article class="question" id="q-sadlier">
+        <div class="qhead"><div class="qn">Question 4</div><h3>What does the court case Fitzmaurice v Sadlier tell us?</h3></div>
+        <div class="qbody">
+            <p class="answer"><strong>It supports the older generations of the Carlow family, but it does not prove the step from Carlow to London.</strong> <span class="pill pill-probable">Probable</span></p>
+            <p>Fitzmaurice v Sadlier was a case in the Irish Court of Chancery, reported in 1846. The published family history cites it for James of Kilmihill's place in the family. The free pages read in December 2026 begin a generation lower. They confirm that Harman FitzMaurice married Margaret, daughter of Gamaliel Fitzgerald, under a settlement of 1732, and that James was their only son. They also say that James married Catherine Moore, and a deed of 1760 names their children so far.</p>
+            <p>A later hearing, in the Rolls Court in 1848, says that Harman the younger married Helena Maria Evans. That gives a name to the chart's &lsquo;Miss Evans&rsquo;. <span class="pill pill-probable">Probable</span></p>
+            <p>The free pages do not mention John of Carlow or his son John, so they cannot prove that the clerk at the Tower was a Carlow son. A court report can confirm older generations without naming the later person who links them.</p>
+            <p>Source: <a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369" target="_blank" rel="noopener">Fitzmaurice v Sadlier, Court of Chancery (Ireland), 1846, Irish Equity Reports vol. 9 p. 595</a>; <a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-802484649" target="_blank" rel="noopener">Fitzmaurice v Sadlier, Rolls Court (Ireland), 17 April 1848</a>.</p>
+        </div>
+    </article>
+
+    <h2 class="section-header" id="open-questions">Open questions and next steps</h2>
+    <ol class="oq">
+        <li><h3>Who was the father of John, clerk at the Tower of London?</h3><p>This is the one step that would turn the Carlow link from probable into proved. <span class="pill pill-probable">Probable</span> for now.</p><p>Next steps: the FitzMaurice Papers at the National Library of Ireland, the estate papers of the Kelvin Grove, Carlow family, and the Board of Ordnance establishment books at The National Archives, which may give John's age or place of birth. Both need a visit or a paid researcher. Nothing will be ordered without Sebastian's yes.</p></li>
+        <li><h3>Was James of Kilmihill a son of the 20th Lord of Kerry?</h3><p>Wikipedia names only Thomas among his sons. James's place rests on the chart and the published family history. <span class="pill pill-probable">Probable</span></p><p>Next step: look for the full report of Fitzmaurice v Sadlier, or a pedigree that names the 20th Lord's younger sons.</p></li>
+        <li><h3>When was the copy made, and does the original drawing survive?</h3><p>The sheet is stamped &lsquo;COPY 10-7-05&rsquo; and names a child born in 1907. <span class="pill pill-possible">Possible</span> that the stamp is from 2005.</p><p>Next step: ask the family whether anyone remembers Pat drawing the chart, or has the original.</p></li>
+        <li><h3>Where did the older parts of the chart come from?</h3><p>The Lansdowne panel calls Henry Petty-FitzMaurice &lsquo;Earl of Shelburne&rsquo;, a title he held from 1836 to 1863, so that part follows a book of those years. <span class="pill pill-probable">Probable</span></p><p>Next step: compare the wording with printed peerages of 1836 to 1863, to see which book it follows.</p></li>
+        <li><h3>Smaller checks</h3><p>A birth or marriage for Harry FitzMaurice and Miss Harris; the five daughters of Gamaliel; &lsquo;Sir John Burks Bart. of Yorkshire&rsquo;; and whether Emma Frances FitzMaurice's marriage to Samuel Dixon in 1859 explains Edward Dixon's middle name, which is an idea, not a finding. <span class="pill pill-unverified">Unverified</span></p></li>
+    </ol>
+
+    <h2 class="section-header" id="sources">Sources</h2>
+    <ul class="src-list">
+        <li><strong>The chart itself.</strong> Grandma Pat's FitzMaurice chart, a hand-lettered pedigree stamped &lsquo;COPY 10-7-05&rsquo;, found among her papers and photographed by Sebastian Belfiore in December 2026. <a href="images/chart/fitzmaurice-chart-full.jpg" target="_blank" rel="noopener">Full-size photograph</a>. <span class="pill pill-family-tradition">Family tradition</span> unless another source agrees.</li>
+        <li><strong>The family's account</strong> that Pat made the chart herself from her own genealogy research: Sebastian Belfiore, 30 December 2026. <span class="pill pill-family-tradition">Family tradition</span></li>
+        <li><a href="https://www.fitzmaurice-family.com/John_FitzMaurice_of_Carlow.html" target="_blank" rel="noopener">FitzMaurice family history: John FitzMaurice of Carlow</a> and <a href="https://www.fitzmaurice-family.com/Harman_FitzMaurice.html" target="_blank" rel="noopener">Harman FitzMaurice and his descendants</a>.</li>
+        <li><a href="https://www.thepeerage.com/p16098.htm" target="_blank" rel="noopener">thepeerage.com, pages 16098 and 16099</a>: John FitzMaurice, born 6 July 1803, and his family.</li>
+        <li><a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-807026369" target="_blank" rel="noopener">Fitzmaurice v Sadlier, Court of Chancery (Ireland), 1846, Irish Equity Reports vol. 9 p. 595</a>.</li>
+        <li><a href="https://ie.vlex.com/vid/fitzmaurice-v-sadlier-802484649" target="_blank" rel="noopener">Fitzmaurice v Sadlier, Rolls Court (Ireland), judgment 17 April 1848</a>.</li>
+        <li><a href="https://api.parliament.uk/historic-hansard/commons/1902/mar/20/fitzmaurice-estate" target="_blank" rel="noopener">Hansard, House of Commons, 20 March 1902: the Fitzmaurice Estate</a>.</li>
+        <li><a href="https://www.thegazette.co.uk/London/issue/26051/page/2823/data.pdf" target="_blank" rel="noopener">London Gazette, issue 26051, page 2823, 23 April 1890</a>.</li>
+        <li><a href="https://www.freebmd.org.uk/cgi/search.pl" target="_blank" rel="noopener">FreeBMD, GRO birth, marriage and death indexes</a>, searched 10 December 2026.</li>
+        <li>Wikipedia: <a href="https://en.wikipedia.org/wiki/Walter_FitzOther" target="_blank" rel="noopener">Walter FitzOther</a>, <a href="https://en.wikipedia.org/wiki/Gerald_de_Windsor" target="_blank" rel="noopener">Gerald de Windsor</a>, <a href="https://en.wikipedia.org/wiki/Raymond_FitzGerald" target="_blank" rel="noopener">Raymond FitzGerald</a>, <a href="https://en.wikipedia.org/wiki/Baron_Kerry" target="_blank" rel="noopener">Baron Kerry</a>, <a href="https://en.wikipedia.org/wiki/William_Petty,_2nd_Earl_of_Shelburne" target="_blank" rel="noopener">Lord Shelburne</a>.</li>
+        <li>On this site: <a href="windsor-to-kerry.html">From Windsor to Kerry</a>, <a href="carlow-to-london.html">From Carlow to the Tower of London</a>, <a href="kerry-cousins.html">Cousins of a Prime Minister and the Earls of Orkney</a>, <a href="family-crest.html">the crest page</a>, <a href="sources.html">sources</a> and <a href="research-notes.html#chart-december-2026">research notes</a>.</li>
+    </ul>
+
     <h2 class="section-header" id="read-more">Read more</h2>
     <div class="prose">
         <p><a href="windsor-to-kerry.html">From Windsor to Kerry</a>: Walter FitzOther, the keeper of the keys, and the Lords of Kerry.</p>
         <p><a href="carlow-to-london.html">From Carlow to the Tower of London</a>: James of Kilmihill, the Carlow family of twenty children, and John FitzMaurice who moved to England.</p>
         <p><a href="kerry-cousins.html">Cousins of a Prime Minister and the Earls of Orkney</a>: what the chart says about the Lansdownes and the Orkney FitzMaurices, and what it does not.</p>
-        <p class="note">Sources: the chart itself, photographed in December 2026; Wikipedia articles on each titled person; the FitzMaurice family history at fitzmaurice-family.com; thepeerage.com; and the GRO indexes through FreeBMD. Full citations are on the <a href="sources.html">sources page</a> and on each person's profile.</p>
     </div>
 </div>
 <script>
@@ -1034,7 +1438,7 @@ document.getElementById('navToggle').addEventListener('click', function () {
 });
 (function () {
     var t = document.getElementById('spotToggle');
-    t.addEventListener('change', function () { document.body.classList.toggle('hide-spots', !t.checked); });
+    if (t) t.addEventListener('change', function () { document.body.classList.toggle('hide-spots', !t.checked); });
     function mark(id) {
         document.querySelectorAll('.spot.is-on').forEach(function (s) { s.classList.remove('is-on'); });
         document.querySelectorAll('.spot[data-target="' + id + '"]').forEach(function (s) { s.classList.add('is-on'); });
@@ -1046,13 +1450,159 @@ document.getElementById('navToggle').addEventListener('click', function () {
         d.classList.add('flash'); setTimeout(function () { d.classList.remove('flash'); }, 1600);
         if (scroll) d.scrollIntoView({behavior: 'smooth', block: 'start'});
     }
+
+    /* Card that shows a clicked entry beside the picture */
+    var card = document.getElementById('entryCard');
+    var cardBody = document.getElementById('entryCardBody');
+    var cardTitle = document.getElementById('entryCardTitle');
+    var cardJump = document.getElementById('entryCardJump');
+    var lastFocus = null;
+    function showCard(id) {
+        var d = document.getElementById(id);
+        if (!d || d.tagName !== 'DETAILS' || !card) return false;
+        var sum = d.querySelector('summary');
+        cardTitle.innerHTML = sum ? sum.innerHTML : '';
+        var html = '';
+        Array.prototype.forEach.call(d.children, function (c) { if (c.tagName !== 'SUMMARY') html += c.outerHTML; });
+        cardBody.innerHTML = html;
+        cardJump.setAttribute('href', '#' + id);
+        cardJump.setAttribute('data-entry', id);
+        lastFocus = document.activeElement;
+        card.classList.add('open');
+        d.open = true; mark(id);
+        return true;
+    }
+    function hideCard() { if (card) { card.classList.remove('open'); if (lastFocus && lastFocus.focus) lastFocus.focus(); } }
+    if (card) {
+        document.getElementById('entryCardClose').addEventListener('click', hideCard);
+        cardJump.addEventListener('click', function (ev) {
+            ev.preventDefault();
+            var id = cardJump.getAttribute('data-entry');
+            card.classList.remove('open');
+            history.replaceState(null, '', '#' + id);
+            openEntry(id, true);
+        });
+        document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') { hideCard(); setFull(false); } });
+    }
     document.querySelectorAll('.spot[data-target]').forEach(function (s) {
-        s.addEventListener('click', function (ev) { ev.preventDefault(); var id = s.getAttribute('data-target'); history.replaceState(null, '', '#' + id); openEntry(id, true); });
+        s.addEventListener('click', function (ev) {
+            ev.preventDefault();
+            var id = s.getAttribute('data-target');
+            history.replaceState(null, '', '#' + id);
+            if (!showCard(id)) openEntry(id, true);
+        });
     });
     document.querySelectorAll('.entries details[id]').forEach(function (d) {
         d.addEventListener('toggle', function () { if (d.open) mark(d.id); });
     });
     if (location.hash) openEntry(location.hash.slice(1), true);
+
+    /* Zoom and pan viewer */
+    var viewer = document.getElementById('viewer');
+    var stage = document.getElementById('viewerStage');
+    var layer = document.getElementById('viewerLayer');
+    if (!viewer || !stage || !layer) return;
+    var scale = 1, tx = 0, ty = 0, maxScale = 8;
+    var level = document.getElementById('zoomLevel');
+    function clamp() {
+        var w = stage.clientWidth, h = stage.clientHeight;
+        var minX = w - w * scale, minY = h - h * scale;
+        tx = Math.min(0, Math.max(minX, tx));
+        ty = Math.min(0, Math.max(minY, ty));
+    }
+    function apply() {
+        clamp();
+        layer.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + scale + ')';
+        level.textContent = Math.round(scale * 100) + '%';
+    }
+    function zoomAt(factor, cx, cy) {
+        var next = Math.min(maxScale, Math.max(1, scale * factor));
+        if (next === scale) return;
+        var k = next / scale;
+        tx = cx - (cx - tx) * k;
+        ty = cy - (cy - ty) * k;
+        scale = next;
+        apply();
+    }
+    function centre() { return [stage.clientWidth / 2, stage.clientHeight / 2]; }
+    document.getElementById('zoomIn').addEventListener('click', function () { var c = centre(); zoomAt(1.5, c[0], c[1]); });
+    document.getElementById('zoomOut').addEventListener('click', function () { var c = centre(); zoomAt(1 / 1.5, c[0], c[1]); });
+    document.getElementById('zoomReset').addEventListener('click', function () { scale = 1; tx = 0; ty = 0; apply(); });
+    var fullBtn = document.getElementById('zoomFull');
+    function setFull(on) {
+        if (!viewer) return;
+        viewer.classList.toggle('is-full', on);
+        document.body.classList.toggle('viewer-open', on);
+        fullBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        fullBtn.textContent = on ? 'Close full screen' : 'Full screen';
+        scale = 1; tx = 0; ty = 0; apply();
+    }
+    fullBtn.addEventListener('click', function () { setFull(!viewer.classList.contains('is-full')); });
+    var pt = document.getElementById('panelToggle');
+    pt.addEventListener('change', function () { viewer.classList.toggle('show-panels', pt.checked); });
+
+    stage.addEventListener('wheel', function (ev) {
+        if (!ev.ctrlKey && !ev.metaKey && scale === 1 && ev.deltaY > 0) return;
+        if (!ev.ctrlKey && !ev.metaKey && scale === 1 && Math.abs(ev.deltaX) > Math.abs(ev.deltaY)) return;
+        ev.preventDefault();
+        var r = stage.getBoundingClientRect();
+        zoomAt(ev.deltaY < 0 ? 1.2 : 1 / 1.2, ev.clientX - r.left, ev.clientY - r.top);
+    }, {passive: false});
+    stage.addEventListener('dblclick', function (ev) {
+        var r = stage.getBoundingClientRect();
+        if (scale > 1.01) { scale = 1; tx = 0; ty = 0; apply(); } else { zoomAt(2.5, ev.clientX - r.left, ev.clientY - r.top); }
+    });
+
+    var pointers = {}, last = null, pinch = null, moved = 0, downTarget = null;
+    function pts() { return Object.keys(pointers).map(function (k) { return pointers[k]; }); }
+    stage.addEventListener('pointerdown', function (ev) {
+        stage.setPointerCapture && stage.setPointerCapture(ev.pointerId);
+        pointers[ev.pointerId] = {x: ev.clientX, y: ev.clientY};
+        moved = 0; downTarget = ev.target;
+        var p = pts();
+        if (p.length === 1) { last = {x: ev.clientX, y: ev.clientY}; stage.classList.add('dragging'); }
+        if (p.length === 2) { pinch = {d: Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y)}; }
+    });
+    stage.addEventListener('pointermove', function (ev) {
+        if (!pointers[ev.pointerId]) return;
+        pointers[ev.pointerId] = {x: ev.clientX, y: ev.clientY};
+        var p = pts();
+        if (p.length === 2 && pinch) {
+            var d = Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y);
+            var r = stage.getBoundingClientRect();
+            var mx = (p[0].x + p[1].x) / 2 - r.left, my = (p[0].y + p[1].y) / 2 - r.top;
+            if (pinch.d > 0) zoomAt(d / pinch.d, mx, my);
+            pinch.d = d; moved += 10;
+            return;
+        }
+        if (p.length === 1 && last) {
+            var dx = ev.clientX - last.x, dy = ev.clientY - last.y;
+            moved += Math.abs(dx) + Math.abs(dy);
+            if (scale > 1) { tx += dx; ty += dy; apply(); }
+            last = {x: ev.clientX, y: ev.clientY};
+        }
+    });
+    function up(ev) {
+        var wasClick = moved < 6;
+        delete pointers[ev.pointerId];
+        var p = pts();
+        if (p.length < 2) pinch = null;
+        if (p.length === 1) last = {x: p[0].x, y: p[0].y}; else { last = null; stage.classList.remove('dragging'); }
+        if (wasClick && downTarget && downTarget.closest) {
+            var a = downTarget.closest('.spot');
+            if (a) {
+                var href = a.getAttribute('href');
+                viewer.classList.contains('is-full') && setFull(false);
+                if (href) { history.replaceState(null, '', href); var el = document.getElementById(href.slice(1)); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); }
+            }
+        }
+        downTarget = null;
+    }
+    stage.addEventListener('pointerup', up);
+    stage.addEventListener('pointercancel', function (ev) { delete pointers[ev.pointerId]; pinch = null; last = null; stage.classList.remove('dragging'); });
+    stage.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('.spot')) ev.preventDefault(); });
+    window.addEventListener('resize', apply);
+    apply();
 })();
 </script>
 <script src="stuart.js" data-widget defer></script>

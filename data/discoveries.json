@@ -2307,7 +2307,7 @@
     "reg-fitzmaurice",
     "patricia-andrews"
    ],
-   "headline": "A hand-drawn FitzMaurice family chart was found in a box of Grandma Pat's genealogy research. It runs from Walter FitzOtho, keeper of Windsor Castle, through twenty Lords of Kerry to Pat's father Baron and his brother and sisters. Every one of its 133 new people is now on the tree.",
+   "headline": "A hand-drawn FitzMaurice family chart that Grandma Pat drew up herself from her own genealogy research was found among her papers. It runs from Walter FitzOtho, keeper of Windsor Castle, through twenty Lords of Kerry to Pat's father Baron and his brother and sisters. Every one of its 133 new people is now on the tree.",
    "findType": "record",
    "source": {
     "text": "Grandma Pat's FitzMaurice chart, a hand-lettered family pedigree stamped 'COPY 10-7-05', photographed December 2026",
@@ -2568,6 +2568,25 @@
    },
    "confidence": "unverified",
    "changeNote": "An idea to test, not a finding."
+  },
+  {
+   "found": "2026-12-30",
+   "foundBy": "Stuart - Genealogy British Family",
+   "id": "chart-page-rebuilt-pat-maker",
+   "personIds": [
+    "patricia-andrews"
+   ],
+   "placeIds": [],
+   "headline": "Grandma Pat drew up the large FitzMaurice family chart herself from her own genealogy research, and the chart now has its own page explaining the chart, its main findings and how it compares with the records.",
+   "findType": "correction",
+   "source": {
+    "text": "Family account, Sebastian Belfiore, 30 December 2026; Grandma Pat's FitzMaurice chart, found among her papers",
+    "url": "fitzmaurice-chart.html"
+   },
+   "confidence": "family tradition",
+   "changeNote": "The site now credits Pat as the maker of the chart, on the family's account, and says the chart was found among her papers.",
+   "image": "images/chart/fitzmaurice-chart-thumb.jpg",
+   "imageAlt": "The whole FitzMaurice family chart made by Grandma Pat"
   }
  ]
 }
